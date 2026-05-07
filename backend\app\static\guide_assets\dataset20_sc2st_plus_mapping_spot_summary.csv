@@ -1,0 +1,3180 @@
+﻿spot,label,cells,total_cells,fraction
+Spot_1,Cancer Epithelial,1,2,0.5
+Spot_10,Cancer Epithelial,1,2,0.5
+Spot_100,Myeloid,2,2,1.0
+Spot_1000,CAFs,2,2,1.0
+Spot_1001,Cancer Epithelial,1,2,0.5
+Spot_1002,Normal Epithelial,1,2,0.5
+Spot_1003,Cancer Epithelial,2,2,1.0
+Spot_1004,PVL,2,2,1.0
+Spot_1005,Endothelial,1,2,0.5
+Spot_1006,Normal Epithelial,2,2,1.0
+Spot_1007,Cancer Epithelial,1,2,0.5
+Spot_1008,Cancer Epithelial,1,2,0.5
+Spot_1009,CAFs,2,2,1.0
+Spot_101,CAFs,1,2,0.5
+Spot_1010,CAFs,2,2,1.0
+Spot_1011,Endothelial,1,2,0.5
+Spot_1012,Cancer Epithelial,1,2,0.5
+Spot_1013,Cancer Epithelial,1,2,0.5
+Spot_1014,CAFs,1,2,0.5
+Spot_1015,Cancer Epithelial,1,2,0.5
+Spot_1016,Endothelial,1,2,0.5
+Spot_1017,CAFs,1,2,0.5
+Spot_1018,Endothelial,1,2,0.5
+Spot_1019,Endothelial,1,2,0.5
+Spot_102,Cancer Epithelial,1,2,0.5
+Spot_1020,CAFs,1,2,0.5
+Spot_1021,Endothelial,1,2,0.5
+Spot_1022,Myeloid,2,2,1.0
+Spot_1023,Normal Epithelial,1,2,0.5
+Spot_1024,Cancer Epithelial,1,2,0.5
+Spot_1025,Myeloid,1,2,0.5
+Spot_1026,Myeloid,1,2,0.5
+Spot_1027,Myeloid,2,2,1.0
+Spot_1028,CAFs,1,2,0.5
+Spot_1029,Myeloid,1,2,0.5
+Spot_103,Normal Epithelial,1,2,0.5
+Spot_1030,Cancer Epithelial,1,2,0.5
+Spot_1031,Endothelial,1,2,0.5
+Spot_1032,Endothelial,1,2,0.5
+Spot_1033,Endothelial,1,2,0.5
+Spot_1034,Myeloid,2,2,1.0
+Spot_1035,Cancer Epithelial,2,2,1.0
+Spot_1036,Myeloid,1,2,0.5
+Spot_1037,Endothelial,1,2,0.5
+Spot_1038,Endothelial,1,2,0.5
+Spot_1039,CAFs,2,2,1.0
+Spot_104,Cancer Epithelial,1,2,0.5
+Spot_1040,Myeloid,1,2,0.5
+Spot_1041,B-cells,1,2,0.5
+Spot_1042,B-cells,1,2,0.5
+Spot_1043,Cancer Epithelial,1,2,0.5
+Spot_1044,CAFs,2,2,1.0
+Spot_1045,PVL,2,2,1.0
+Spot_1046,CAFs,2,2,1.0
+Spot_1047,CAFs,1,1,1.0
+Spot_105,Cancer Epithelial,1,2,0.5
+Spot_1050,Endothelial,1,2,0.5
+Spot_106,Cancer Epithelial,2,2,1.0
+Spot_1067,Myeloid,2,2,1.0
+Spot_107,Cancer Epithelial,2,2,1.0
+Spot_1075,CAFs,1,2,0.5
+Spot_1076,Cancer Epithelial,2,2,1.0
+Spot_1077,Endothelial,1,2,0.5
+Spot_1078,Endothelial,2,2,1.0
+Spot_1079,Endothelial,2,2,1.0
+Spot_108,Cancer Epithelial,1,2,0.5
+Spot_1080,Cancer Epithelial,1,2,0.5
+Spot_1081,Endothelial,2,2,1.0
+Spot_1082,Myeloid,1,2,0.5
+Spot_1083,PVL,2,2,1.0
+Spot_1084,PVL,2,2,1.0
+Spot_1085,B-cells,1,2,0.5
+Spot_1086,Normal Epithelial,1,2,0.5
+Spot_1087,Endothelial,2,2,1.0
+Spot_1088,Normal Epithelial,2,2,1.0
+Spot_1089,Normal Epithelial,2,2,1.0
+Spot_109,Cancer Epithelial,1,2,0.5
+Spot_1090,Normal Epithelial,1,2,0.5
+Spot_1091,Cancer Epithelial,1,2,0.5
+Spot_1092,CAFs,1,2,0.5
+Spot_1093,Normal Epithelial,2,2,1.0
+Spot_1094,Cancer Epithelial,1,2,0.5
+Spot_1095,PVL,2,2,1.0
+Spot_1096,CAFs,2,2,1.0
+Spot_1097,Endothelial,2,2,1.0
+Spot_1098,Normal Epithelial,1,2,0.5
+Spot_1099,Normal Epithelial,2,2,1.0
+Spot_11,PVL,2,2,1.0
+Spot_110,Normal Epithelial,2,2,1.0
+Spot_1100,CAFs,2,2,1.0
+Spot_1101,Normal Epithelial,1,2,0.5
+Spot_1102,CAFs,1,2,0.5
+Spot_1103,CAFs,1,2,0.5
+Spot_1104,CAFs,1,2,0.5
+Spot_1105,Endothelial,1,2,0.5
+Spot_1106,CAFs,1,2,0.5
+Spot_1107,Normal Epithelial,1,2,0.5
+Spot_1108,Normal Epithelial,2,2,1.0
+Spot_1109,PVL,2,2,1.0
+Spot_111,CAFs,1,2,0.5
+Spot_1110,Cancer Epithelial,2,2,1.0
+Spot_1111,PVL,2,2,1.0
+Spot_1112,Normal Epithelial,1,2,0.5
+Spot_1113,Normal Epithelial,1,2,0.5
+Spot_1114,Endothelial,2,2,1.0
+Spot_1115,Myeloid,1,2,0.5
+Spot_1116,Endothelial,1,2,0.5
+Spot_1117,CAFs,1,2,0.5
+Spot_1118,PVL,2,2,1.0
+Spot_1119,PVL,2,2,1.0
+Spot_112,Normal Epithelial,1,2,0.5
+Spot_1120,CAFs,1,2,0.5
+Spot_1121,PVL,2,2,1.0
+Spot_1122,CAFs,2,2,1.0
+Spot_1123,CAFs,1,2,0.5
+Spot_1124,PVL,2,2,1.0
+Spot_1125,CAFs,2,2,1.0
+Spot_1126,CAFs,1,2,0.5
+Spot_1127,Normal Epithelial,2,2,1.0
+Spot_1128,Cancer Epithelial,1,2,0.5
+Spot_1129,Cancer Epithelial,1,2,0.5
+Spot_113,Normal Epithelial,1,2,0.5
+Spot_1130,B-cells,1,2,0.5
+Spot_1131,CAFs,1,2,0.5
+Spot_1132,Cancer Epithelial,1,2,0.5
+Spot_1133,CAFs,1,2,0.5
+Spot_1134,Cancer Epithelial,1,2,0.5
+Spot_1135,B-cells,2,2,1.0
+Spot_1136,Cancer Epithelial,1,2,0.5
+Spot_1137,Myeloid,1,2,0.5
+Spot_1138,Endothelial,2,2,1.0
+Spot_1139,Cancer Epithelial,1,2,0.5
+Spot_114,PVL,2,2,1.0
+Spot_1140,Endothelial,2,2,1.0
+Spot_1141,Endothelial,1,2,0.5
+Spot_1142,Cancer Epithelial,1,2,0.5
+Spot_1143,CAFs,2,2,1.0
+Spot_1144,CAFs,1,2,0.5
+Spot_1145,Cancer Epithelial,1,2,0.5
+Spot_1146,Myeloid,1,2,0.5
+Spot_1147,CAFs,1,2,0.5
+Spot_1148,Cancer Epithelial,2,2,1.0
+Spot_1149,CAFs,1,2,0.5
+Spot_115,Normal Epithelial,2,2,1.0
+Spot_1150,Endothelial,2,2,1.0
+Spot_1151,CAFs,1,2,0.5
+Spot_1152,Cancer Epithelial,1,2,0.5
+Spot_1153,Cancer Epithelial,1,2,0.5
+Spot_1154,Cancer Epithelial,1,2,0.5
+Spot_1155,Endothelial,2,2,1.0
+Spot_1156,B-cells,1,2,0.5
+Spot_1157,Endothelial,1,2,0.5
+Spot_1158,CAFs,1,2,0.5
+Spot_1159,PVL,2,2,1.0
+Spot_116,CAFs,1,2,0.5
+Spot_1160,Myeloid,2,2,1.0
+Spot_1161,CAFs,2,2,1.0
+Spot_1162,Myeloid,2,2,1.0
+Spot_1163,Cancer Epithelial,1,2,0.5
+Spot_1164,B-cells,1,2,0.5
+Spot_1165,B-cells,1,2,0.5
+Spot_1166,Cancer Epithelial,2,2,1.0
+Spot_1167,Myeloid,2,2,1.0
+Spot_1168,PVL,1,2,0.5
+Spot_1169,Endothelial,1,2,0.5
+Spot_117,CAFs,1,2,0.5
+Spot_1170,Myeloid,2,2,1.0
+Spot_1171,Cancer Epithelial,1,2,0.5
+Spot_1172,Cancer Epithelial,2,2,1.0
+Spot_1173,CAFs,1,2,0.5
+Spot_1174,CAFs,2,2,1.0
+Spot_1175,Endothelial,1,2,0.5
+Spot_1176,PVL,1,1,1.0
+Spot_1179,B-cells,2,2,1.0
+Spot_118,Cancer Epithelial,2,2,1.0
+Spot_1189,T-cells,1,1,1.0
+Spot_119,CAFs,1,2,0.5
+Spot_1199,Myeloid,2,2,1.0
+Spot_12,Cancer Epithelial,1,2,0.5
+Spot_120,Normal Epithelial,1,2,0.5
+Spot_1201,Myeloid,2,2,1.0
+Spot_1203,Normal Epithelial,1,2,0.5
+Spot_1204,Endothelial,1,2,0.5
+Spot_1205,PVL,2,2,1.0
+Spot_1206,Endothelial,1,2,0.5
+Spot_1207,Cancer Epithelial,1,2,0.5
+Spot_1208,Endothelial,1,2,0.5
+Spot_1209,Endothelial,1,2,0.5
+Spot_121,Cancer Epithelial,1,2,0.5
+Spot_1210,B-cells,1,2,0.5
+Spot_1211,Endothelial,1,2,0.5
+Spot_1212,Cancer Epithelial,1,2,0.5
+Spot_1213,Cancer Epithelial,1,2,0.5
+Spot_1214,Myeloid,1,2,0.5
+Spot_1215,Myeloid,2,2,1.0
+Spot_1216,Normal Epithelial,1,2,0.5
+Spot_1217,Endothelial,1,2,0.5
+Spot_1218,B-cells,1,2,0.5
+Spot_1219,Normal Epithelial,2,2,1.0
+Spot_122,PVL,2,2,1.0
+Spot_1220,Normal Epithelial,1,2,0.5
+Spot_1221,Normal Epithelial,2,2,1.0
+Spot_1222,Normal Epithelial,1,2,0.5
+Spot_1223,Normal Epithelial,2,2,1.0
+Spot_1224,Cancer Epithelial,1,2,0.5
+Spot_1225,Normal Epithelial,2,2,1.0
+Spot_1226,Normal Epithelial,2,2,1.0
+Spot_1227,Cancer Epithelial,1,2,0.5
+Spot_1228,Normal Epithelial,1,2,0.5
+Spot_1229,CAFs,1,2,0.5
+Spot_123,Myeloid,1,2,0.5
+Spot_1230,CAFs,1,2,0.5
+Spot_1231,Endothelial,2,2,1.0
+Spot_1232,Endothelial,2,2,1.0
+Spot_1233,Endothelial,2,2,1.0
+Spot_1234,T-cells,2,2,1.0
+Spot_1235,Cancer Epithelial,1,2,0.5
+Spot_1236,T-cells,2,2,1.0
+Spot_1237,Endothelial,1,2,0.5
+Spot_1238,T-cells,2,2,1.0
+Spot_1239,Normal Epithelial,2,2,1.0
+Spot_124,Myeloid,1,2,0.5
+Spot_1240,Endothelial,1,2,0.5
+Spot_1241,Normal Epithelial,1,2,0.5
+Spot_1242,PVL,2,2,1.0
+Spot_1243,Normal Epithelial,1,2,0.5
+Spot_1244,Myeloid,2,2,1.0
+Spot_1245,CAFs,1,2,0.5
+Spot_1246,PVL,2,2,1.0
+Spot_1247,PVL,2,2,1.0
+Spot_1248,PVL,2,2,1.0
+Spot_1249,PVL,1,2,0.5
+Spot_125,PVL,2,2,1.0
+Spot_1250,CAFs,1,2,0.5
+Spot_1251,PVL,2,2,1.0
+Spot_1252,CAFs,2,2,1.0
+Spot_1253,Cancer Epithelial,1,2,0.5
+Spot_1254,Cancer Epithelial,1,2,0.5
+Spot_1255,Cancer Epithelial,1,2,0.5
+Spot_1256,Cancer Epithelial,1,2,0.5
+Spot_1257,CAFs,1,2,0.5
+Spot_1258,CAFs,2,2,1.0
+Spot_1259,Cancer Epithelial,1,2,0.5
+Spot_126,PVL,2,2,1.0
+Spot_1260,Cancer Epithelial,1,2,0.5
+Spot_1261,CAFs,1,2,0.5
+Spot_1262,CAFs,1,2,0.5
+Spot_1263,CAFs,1,2,0.5
+Spot_1264,Endothelial,1,2,0.5
+Spot_1265,CAFs,2,2,1.0
+Spot_1266,B-cells,1,2,0.5
+Spot_1267,Myeloid,1,2,0.5
+Spot_1268,CAFs,2,2,1.0
+Spot_1269,Cancer Epithelial,1,2,0.5
+Spot_127,Cancer Epithelial,1,2,0.5
+Spot_1270,Myeloid,1,2,0.5
+Spot_1271,Endothelial,1,2,0.5
+Spot_1272,PVL,2,2,1.0
+Spot_1273,Cancer Epithelial,1,2,0.5
+Spot_1274,Normal Epithelial,1,2,0.5
+Spot_1275,PVL,2,2,1.0
+Spot_1276,CAFs,1,2,0.5
+Spot_1277,B-cells,1,2,0.5
+Spot_1278,Cancer Epithelial,1,2,0.5
+Spot_1279,Normal Epithelial,1,2,0.5
+Spot_128,Cancer Epithelial,1,2,0.5
+Spot_1280,Endothelial,1,2,0.5
+Spot_1281,Endothelial,1,2,0.5
+Spot_1282,PVL,2,2,1.0
+Spot_1283,Normal Epithelial,1,2,0.5
+Spot_1284,PVL,1,2,0.5
+Spot_1285,B-cells,2,2,1.0
+Spot_1286,Myeloid,1,2,0.5
+Spot_1287,PVL,2,2,1.0
+Spot_1288,Cancer Epithelial,1,2,0.5
+Spot_1289,CAFs,2,2,1.0
+Spot_129,CAFs,2,2,1.0
+Spot_1290,Myeloid,1,2,0.5
+Spot_1291,Myeloid,2,2,1.0
+Spot_1292,CAFs,2,2,1.0
+Spot_1293,PVL,1,2,0.5
+Spot_1294,CAFs,1,2,0.5
+Spot_1295,B-cells,1,2,0.5
+Spot_1296,Myeloid,1,2,0.5
+Spot_1297,PVL,2,2,1.0
+Spot_1298,Endothelial,2,2,1.0
+Spot_1299,Myeloid,2,2,1.0
+Spot_13,Normal Epithelial,2,2,1.0
+Spot_130,CAFs,2,2,1.0
+Spot_1300,PVL,1,2,0.5
+Spot_1301,CAFs,1,2,0.5
+Spot_1302,Endothelial,1,2,0.5
+Spot_1303,Cancer Epithelial,1,1,1.0
+Spot_1305,B-cells,2,2,1.0
+Spot_1306,Cancer Epithelial,1,2,0.5
+Spot_1307,T-cells,1,1,1.0
+Spot_1309,B-cells,1,2,0.5
+Spot_131,PVL,2,2,1.0
+Spot_1319,CAFs,1,1,1.0
+Spot_132,CAFs,2,2,1.0
+Spot_1321,Myeloid,1,1,1.0
+Spot_1325,Plasmablasts,1,1,1.0
+Spot_133,Normal Epithelial,2,2,1.0
+Spot_1330,PVL,1,2,0.5
+Spot_1331,Endothelial,2,2,1.0
+Spot_1332,Myeloid,1,2,0.5
+Spot_1333,Cancer Epithelial,1,2,0.5
+Spot_1334,B-cells,1,2,0.5
+Spot_1335,Myeloid,1,2,0.5
+Spot_1336,Endothelial,1,2,0.5
+Spot_1337,Cancer Epithelial,1,2,0.5
+Spot_1338,Cancer Epithelial,1,2,0.5
+Spot_1339,Endothelial,1,2,0.5
+Spot_134,Cancer Epithelial,2,2,1.0
+Spot_1340,Endothelial,2,2,1.0
+Spot_1341,Endothelial,1,2,0.5
+Spot_1342,Normal Epithelial,2,2,1.0
+Spot_1343,Myeloid,1,2,0.5
+Spot_1344,Normal Epithelial,2,2,1.0
+Spot_1345,Cancer Epithelial,1,2,0.5
+Spot_1346,Normal Epithelial,1,2,0.5
+Spot_1347,Normal Epithelial,2,2,1.0
+Spot_1348,Normal Epithelial,2,2,1.0
+Spot_1349,Normal Epithelial,2,2,1.0
+Spot_135,Endothelial,2,2,1.0
+Spot_1350,Normal Epithelial,2,2,1.0
+Spot_1351,Cancer Epithelial,1,2,0.5
+Spot_1352,Endothelial,1,2,0.5
+Spot_1353,Normal Epithelial,2,2,1.0
+Spot_1354,Endothelial,1,2,0.5
+Spot_1355,T-cells,2,2,1.0
+Spot_1356,Cancer Epithelial,1,2,0.5
+Spot_1357,Normal Epithelial,2,2,1.0
+Spot_1358,Endothelial,1,2,0.5
+Spot_1359,Normal Epithelial,1,2,0.5
+Spot_136,CAFs,1,2,0.5
+Spot_1360,Endothelial,1,2,0.5
+Spot_1361,Endothelial,1,2,0.5
+Spot_1362,CAFs,1,2,0.5
+Spot_1363,Endothelial,2,2,1.0
+Spot_1364,T-cells,2,2,1.0
+Spot_1365,T-cells,2,2,1.0
+Spot_1366,T-cells,2,2,1.0
+Spot_1367,T-cells,2,2,1.0
+Spot_1368,T-cells,2,2,1.0
+Spot_1369,PVL,1,2,0.5
+Spot_137,Cancer Epithelial,1,2,0.5
+Spot_1370,Endothelial,1,2,0.5
+Spot_1371,Myeloid,2,2,1.0
+Spot_1372,PVL,2,2,1.0
+Spot_1373,PVL,2,2,1.0
+Spot_1374,Cancer Epithelial,1,2,0.5
+Spot_1375,Cancer Epithelial,1,2,0.5
+Spot_1376,Myeloid,2,2,1.0
+Spot_1377,PVL,2,2,1.0
+Spot_1378,Cancer Epithelial,1,2,0.5
+Spot_1379,PVL,2,2,1.0
+Spot_138,Cancer Epithelial,1,2,0.5
+Spot_1380,Myeloid,1,2,0.5
+Spot_1381,PVL,2,2,1.0
+Spot_1382,CAFs,1,2,0.5
+Spot_1383,Endothelial,1,2,0.5
+Spot_1384,CAFs,1,2,0.5
+Spot_1385,Myeloid,1,2,0.5
+Spot_1386,Cancer Epithelial,1,2,0.5
+Spot_1387,Myeloid,1,2,0.5
+Spot_1388,Cancer Epithelial,1,2,0.5
+Spot_1389,Cancer Epithelial,1,2,0.5
+Spot_139,Cancer Epithelial,1,2,0.5
+Spot_1390,CAFs,1,2,0.5
+Spot_1391,Endothelial,1,2,0.5
+Spot_1392,CAFs,1,2,0.5
+Spot_1393,CAFs,2,2,1.0
+Spot_1394,Endothelial,2,2,1.0
+Spot_1395,CAFs,1,2,0.5
+Spot_1396,Myeloid,2,2,1.0
+Spot_1397,Myeloid,2,2,1.0
+Spot_1398,B-cells,1,2,0.5
+Spot_1399,B-cells,2,2,1.0
+Spot_14,PVL,2,2,1.0
+Spot_140,Cancer Epithelial,2,2,1.0
+Spot_1400,Myeloid,1,2,0.5
+Spot_1401,Cancer Epithelial,1,2,0.5
+Spot_1402,Cancer Epithelial,1,2,0.5
+Spot_1403,B-cells,1,2,0.5
+Spot_1404,Cancer Epithelial,2,2,1.0
+Spot_1405,Cancer Epithelial,1,2,0.5
+Spot_1406,Myeloid,1,2,0.5
+Spot_1407,Endothelial,2,2,1.0
+Spot_1408,Cancer Epithelial,1,2,0.5
+Spot_1409,T-cells,2,2,1.0
+Spot_141,Cancer Epithelial,1,2,0.5
+Spot_1410,Cancer Epithelial,1,2,0.5
+Spot_1411,Myeloid,1,2,0.5
+Spot_1412,Cancer Epithelial,1,2,0.5
+Spot_1413,CAFs,1,2,0.5
+Spot_1414,B-cells,1,2,0.5
+Spot_1415,Myeloid,1,2,0.5
+Spot_1416,CAFs,2,2,1.0
+Spot_1417,Myeloid,2,2,1.0
+Spot_1418,CAFs,1,2,0.5
+Spot_1419,CAFs,1,2,0.5
+Spot_142,Cancer Epithelial,1,2,0.5
+Spot_1420,Cancer Epithelial,2,2,1.0
+Spot_1421,Cancer Epithelial,1,2,0.5
+Spot_1422,Cancer Epithelial,1,2,0.5
+Spot_1423,B-cells,1,2,0.5
+Spot_1424,Cancer Epithelial,2,2,1.0
+Spot_1425,Cancer Epithelial,1,2,0.5
+Spot_1426,Myeloid,1,2,0.5
+Spot_1427,Normal Epithelial,1,2,0.5
+Spot_1428,Myeloid,1,2,0.5
+Spot_1429,Cancer Epithelial,1,2,0.5
+Spot_143,Cancer Epithelial,1,2,0.5
+Spot_1430,Endothelial,2,2,1.0
+Spot_1431,CAFs,1,1,1.0
+Spot_1432,Normal Epithelial,1,1,1.0
+Spot_144,Cancer Epithelial,2,2,1.0
+Spot_1440,PVL,2,2,1.0
+Spot_145,PVL,1,2,0.5
+Spot_1456,B-cells,1,1,1.0
+Spot_1459,Myeloid,2,2,1.0
+Spot_146,Cancer Epithelial,2,2,1.0
+Spot_1460,Normal Epithelial,1,2,0.5
+Spot_1461,Myeloid,1,2,0.5
+Spot_1462,Endothelial,1,2,0.5
+Spot_1463,Endothelial,1,2,0.5
+Spot_1464,B-cells,1,2,0.5
+Spot_1465,CAFs,2,2,1.0
+Spot_1466,Myeloid,1,2,0.5
+Spot_1467,Myeloid,2,2,1.0
+Spot_1468,Myeloid,1,2,0.5
+Spot_1469,T-cells,2,2,1.0
+Spot_147,Cancer Epithelial,1,2,0.5
+Spot_1470,Cancer Epithelial,1,2,0.5
+Spot_1471,Normal Epithelial,1,2,0.5
+Spot_1472,Endothelial,1,2,0.5
+Spot_1473,Cancer Epithelial,1,2,0.5
+Spot_1474,Endothelial,1,2,0.5
+Spot_1475,Normal Epithelial,2,2,1.0
+Spot_1476,Cancer Epithelial,1,2,0.5
+Spot_1477,Cancer Epithelial,2,2,1.0
+Spot_1478,Endothelial,1,2,0.5
+Spot_1479,Myeloid,1,2,0.5
+Spot_148,CAFs,1,2,0.5
+Spot_1480,Endothelial,2,2,1.0
+Spot_1481,Endothelial,2,2,1.0
+Spot_1482,Normal Epithelial,1,2,0.5
+Spot_1483,PVL,1,2,0.5
+Spot_1484,Endothelial,1,2,0.5
+Spot_1485,Normal Epithelial,1,2,0.5
+Spot_1486,T-cells,2,2,1.0
+Spot_1487,Endothelial,1,2,0.5
+Spot_1488,T-cells,2,2,1.0
+Spot_1489,Endothelial,2,2,1.0
+Spot_149,Normal Epithelial,2,2,1.0
+Spot_1490,Endothelial,1,2,0.5
+Spot_1491,T-cells,2,2,1.0
+Spot_1492,T-cells,2,2,1.0
+Spot_1493,T-cells,2,2,1.0
+Spot_1494,T-cells,2,2,1.0
+Spot_1495,T-cells,2,2,1.0
+Spot_1496,CAFs,1,2,0.5
+Spot_1497,Endothelial,1,2,0.5
+Spot_1498,T-cells,2,2,1.0
+Spot_1499,Cancer Epithelial,1,2,0.5
+Spot_15,Normal Epithelial,2,2,1.0
+Spot_150,Normal Epithelial,1,2,0.5
+Spot_1500,PVL,1,2,0.5
+Spot_1501,CAFs,1,2,0.5
+Spot_1502,Endothelial,1,2,0.5
+Spot_1503,Myeloid,1,2,0.5
+Spot_1504,PVL,2,2,1.0
+Spot_1505,PVL,2,2,1.0
+Spot_1506,CAFs,1,2,0.5
+Spot_1507,Myeloid,1,2,0.5
+Spot_1508,PVL,2,2,1.0
+Spot_1509,Cancer Epithelial,1,2,0.5
+Spot_151,Cancer Epithelial,2,2,1.0
+Spot_1510,PVL,2,2,1.0
+Spot_1511,Myeloid,2,2,1.0
+Spot_1512,Myeloid,2,2,1.0
+Spot_1513,CAFs,1,2,0.5
+Spot_1514,CAFs,1,2,0.5
+Spot_1515,CAFs,1,2,0.5
+Spot_1516,CAFs,1,2,0.5
+Spot_1517,Myeloid,2,2,1.0
+Spot_1518,CAFs,1,2,0.5
+Spot_1519,Myeloid,2,2,1.0
+Spot_152,Normal Epithelial,1,2,0.5
+Spot_1520,Endothelial,1,2,0.5
+Spot_1521,Myeloid,2,2,1.0
+Spot_1522,CAFs,1,2,0.5
+Spot_1523,Endothelial,2,2,1.0
+Spot_1524,Endothelial,2,2,1.0
+Spot_1525,Cancer Epithelial,1,2,0.5
+Spot_1526,B-cells,1,2,0.5
+Spot_1527,Normal Epithelial,2,2,1.0
+Spot_1528,Cancer Epithelial,1,2,0.5
+Spot_1529,Cancer Epithelial,1,2,0.5
+Spot_153,Normal Epithelial,2,2,1.0
+Spot_1530,PVL,2,2,1.0
+Spot_1531,CAFs,1,2,0.5
+Spot_1532,PVL,2,2,1.0
+Spot_1533,Endothelial,1,2,0.5
+Spot_1534,Myeloid,1,2,0.5
+Spot_1535,B-cells,1,2,0.5
+Spot_1536,Cancer Epithelial,1,2,0.5
+Spot_1537,Cancer Epithelial,1,2,0.5
+Spot_1538,Endothelial,1,2,0.5
+Spot_1539,CAFs,1,2,0.5
+Spot_154,CAFs,1,2,0.5
+Spot_1540,CAFs,1,2,0.5
+Spot_1541,Cancer Epithelial,1,2,0.5
+Spot_1542,PVL,2,2,1.0
+Spot_1543,Myeloid,1,2,0.5
+Spot_1544,CAFs,1,2,0.5
+Spot_1545,Myeloid,1,2,0.5
+Spot_1546,CAFs,1,2,0.5
+Spot_1547,Cancer Epithelial,1,2,0.5
+Spot_1548,Myeloid,2,2,1.0
+Spot_1549,Endothelial,2,2,1.0
+Spot_155,Cancer Epithelial,1,2,0.5
+Spot_1550,Cancer Epithelial,1,2,0.5
+Spot_1551,Myeloid,1,2,0.5
+Spot_1552,Myeloid,2,2,1.0
+Spot_1553,B-cells,1,2,0.5
+Spot_1554,B-cells,1,2,0.5
+Spot_1555,Cancer Epithelial,1,2,0.5
+Spot_1556,Cancer Epithelial,1,2,0.5
+Spot_1557,CAFs,1,2,0.5
+Spot_1558,CAFs,1,1,1.0
+Spot_1559,Myeloid,1,2,0.5
+Spot_156,Normal Epithelial,2,2,1.0
+Spot_1561,T-cells,1,1,1.0
+Spot_1562,Myeloid,2,2,1.0
+Spot_1563,PVL,2,2,1.0
+Spot_1565,CAFs,2,2,1.0
+Spot_1569,PVL,2,2,1.0
+Spot_157,Myeloid,2,2,1.0
+Spot_1574,Plasmablasts,2,2,1.0
+Spot_1577,CAFs,1,2,0.5
+Spot_1578,Plasmablasts,2,2,1.0
+Spot_158,Cancer Epithelial,1,2,0.5
+Spot_1580,Plasmablasts,2,2,1.0
+Spot_1586,CAFs,1,1,1.0
+Spot_1587,Myeloid,1,2,0.5
+Spot_1588,Normal Epithelial,1,2,0.5
+Spot_1589,Endothelial,2,2,1.0
+Spot_159,CAFs,1,2,0.5
+Spot_1590,B-cells,1,2,0.5
+Spot_1591,Endothelial,2,2,1.0
+Spot_1592,Endothelial,2,2,1.0
+Spot_1593,Endothelial,1,2,0.5
+Spot_1594,Endothelial,2,2,1.0
+Spot_1595,Endothelial,1,2,0.5
+Spot_1596,Endothelial,2,2,1.0
+Spot_1597,Endothelial,1,2,0.5
+Spot_1598,Endothelial,2,2,1.0
+Spot_1599,Endothelial,1,2,0.5
+Spot_16,PVL,2,2,1.0
+Spot_160,Cancer Epithelial,1,2,0.5
+Spot_1600,Cancer Epithelial,1,2,0.5
+Spot_1601,Myeloid,2,2,1.0
+Spot_1602,CAFs,1,2,0.5
+Spot_1603,Endothelial,2,2,1.0
+Spot_1604,Cancer Epithelial,1,2,0.5
+Spot_1605,Cancer Epithelial,1,2,0.5
+Spot_1606,B-cells,1,2,0.5
+Spot_1607,Endothelial,1,2,0.5
+Spot_1608,T-cells,2,2,1.0
+Spot_1609,Normal Epithelial,2,2,1.0
+Spot_161,Cancer Epithelial,1,2,0.5
+Spot_1610,Normal Epithelial,2,2,1.0
+Spot_1611,Cancer Epithelial,1,2,0.5
+Spot_1612,Endothelial,1,2,0.5
+Spot_1613,Normal Epithelial,2,2,1.0
+Spot_1614,CAFs,1,2,0.5
+Spot_1615,T-cells,2,2,1.0
+Spot_1616,B-cells,1,2,0.5
+Spot_1617,Endothelial,1,2,0.5
+Spot_1618,Normal Epithelial,1,2,0.5
+Spot_1619,Endothelial,1,2,0.5
+Spot_162,Cancer Epithelial,1,1,1.0
+Spot_1620,Endothelial,1,2,0.5
+Spot_1621,T-cells,2,2,1.0
+Spot_1622,T-cells,2,2,1.0
+Spot_1623,Endothelial,1,2,0.5
+Spot_1624,T-cells,2,2,1.0
+Spot_1625,T-cells,2,2,1.0
+Spot_1626,T-cells,2,2,1.0
+Spot_1627,T-cells,2,2,1.0
+Spot_1628,Endothelial,1,2,0.5
+Spot_1629,T-cells,2,2,1.0
+Spot_1630,B-cells,1,2,0.5
+Spot_1631,Endothelial,2,2,1.0
+Spot_1632,PVL,1,2,0.5
+Spot_1633,Cancer Epithelial,1,2,0.5
+Spot_1634,PVL,1,2,0.5
+Spot_1635,Endothelial,1,2,0.5
+Spot_1636,Endothelial,2,2,1.0
+Spot_1637,Endothelial,2,2,1.0
+Spot_1638,Endothelial,2,2,1.0
+Spot_1639,Endothelial,2,2,1.0
+Spot_1640,Myeloid,2,2,1.0
+Spot_1641,Cancer Epithelial,1,2,0.5
+Spot_1642,CAFs,1,2,0.5
+Spot_1643,Endothelial,1,2,0.5
+Spot_1644,Cancer Epithelial,1,2,0.5
+Spot_1645,Myeloid,2,2,1.0
+Spot_1646,Myeloid,2,2,1.0
+Spot_1647,Myeloid,1,2,0.5
+Spot_1648,CAFs,2,2,1.0
+Spot_1649,Myeloid,2,2,1.0
+Spot_1650,CAFs,1,2,0.5
+Spot_1651,Myeloid,2,2,1.0
+Spot_1652,Myeloid,2,2,1.0
+Spot_1653,Myeloid,1,2,0.5
+Spot_1654,Endothelial,1,2,0.5
+Spot_1655,CAFs,1,2,0.5
+Spot_1656,Myeloid,1,2,0.5
+Spot_1657,Myeloid,2,2,1.0
+Spot_1658,Myeloid,1,2,0.5
+Spot_1659,B-cells,1,2,0.5
+Spot_1660,Endothelial,1,2,0.5
+Spot_1661,Endothelial,1,2,0.5
+Spot_1662,Normal Epithelial,1,2,0.5
+Spot_1663,B-cells,1,2,0.5
+Spot_1664,CAFs,1,2,0.5
+Spot_1665,PVL,1,2,0.5
+Spot_1666,Cancer Epithelial,1,2,0.5
+Spot_1667,Cancer Epithelial,1,2,0.5
+Spot_1668,Myeloid,1,2,0.5
+Spot_1669,CAFs,1,2,0.5
+Spot_1670,B-cells,1,2,0.5
+Spot_1671,Myeloid,2,2,1.0
+Spot_1672,Cancer Epithelial,1,2,0.5
+Spot_1673,Cancer Epithelial,2,2,1.0
+Spot_1674,PVL,2,2,1.0
+Spot_1675,Cancer Epithelial,1,2,0.5
+Spot_1676,B-cells,1,2,0.5
+Spot_1677,B-cells,1,2,0.5
+Spot_1678,Cancer Epithelial,1,2,0.5
+Spot_1679,Myeloid,2,2,1.0
+Spot_1680,CAFs,1,2,0.5
+Spot_1681,B-cells,2,2,1.0
+Spot_1682,Myeloid,1,2,0.5
+Spot_1683,Myeloid,1,2,0.5
+Spot_1684,Myeloid,1,2,0.5
+Spot_1685,Endothelial,1,2,0.5
+Spot_1686,CAFs,1,1,1.0
+Spot_1687,Endothelial,1,1,1.0
+Spot_1689,T-cells,1,1,1.0
+Spot_1691,CAFs,1,1,1.0
+Spot_1695,Myeloid,1,1,1.0
+Spot_1696,Plasmablasts,1,2,0.5
+Spot_1697,CAFs,1,2,0.5
+Spot_1698,Plasmablasts,1,2,0.5
+Spot_17,Cancer Epithelial,1,2,0.5
+Spot_170,Cancer Epithelial,2,2,1.0
+Spot_1702,Plasmablasts,1,1,1.0
+Spot_1705,B-cells,2,2,1.0
+Spot_1709,PVL,1,1,1.0
+Spot_1713,Plasmablasts,2,2,1.0
+Spot_1715,Normal Epithelial,2,2,1.0
+Spot_1716,Endothelial,1,2,0.5
+Spot_1717,Endothelial,2,2,1.0
+Spot_1718,Cancer Epithelial,1,2,0.5
+Spot_1719,T-cells,2,2,1.0
+Spot_1720,B-cells,1,2,0.5
+Spot_1721,PVL,2,2,1.0
+Spot_1722,CAFs,2,2,1.0
+Spot_1723,CAFs,1,2,0.5
+Spot_1724,CAFs,1,2,0.5
+Spot_1725,Cancer Epithelial,1,2,0.5
+Spot_1726,Normal Epithelial,1,2,0.5
+Spot_1727,PVL,1,2,0.5
+Spot_1728,CAFs,2,2,1.0
+Spot_1729,Endothelial,2,2,1.0
+Spot_1730,CAFs,1,2,0.5
+Spot_1731,CAFs,1,2,0.5
+Spot_1732,CAFs,1,2,0.5
+Spot_1733,Cancer Epithelial,1,2,0.5
+Spot_1734,Endothelial,2,2,1.0
+Spot_1735,Endothelial,2,2,1.0
+Spot_1736,Endothelial,1,2,0.5
+Spot_1737,B-cells,1,2,0.5
+Spot_1738,CAFs,1,2,0.5
+Spot_1739,Endothelial,1,2,0.5
+Spot_1740,T-cells,2,2,1.0
+Spot_1741,CAFs,1,2,0.5
+Spot_1742,Normal Epithelial,1,2,0.5
+Spot_1743,Endothelial,1,2,0.5
+Spot_1744,Endothelial,1,2,0.5
+Spot_1745,Endothelial,1,2,0.5
+Spot_1746,B-cells,1,2,0.5
+Spot_1747,CAFs,1,2,0.5
+Spot_1748,Normal Epithelial,1,2,0.5
+Spot_1749,Endothelial,2,2,1.0
+Spot_175,PVL,2,2,1.0
+Spot_1750,T-cells,2,2,1.0
+Spot_1751,T-cells,2,2,1.0
+Spot_1752,T-cells,2,2,1.0
+Spot_1753,Endothelial,1,2,0.5
+Spot_1754,Endothelial,1,2,0.5
+Spot_1755,T-cells,2,2,1.0
+Spot_1756,B-cells,1,2,0.5
+Spot_1757,Endothelial,1,2,0.5
+Spot_1758,T-cells,2,2,1.0
+Spot_1759,Endothelial,1,2,0.5
+Spot_1760,T-cells,2,2,1.0
+Spot_1761,Myeloid,1,2,0.5
+Spot_1762,Cancer Epithelial,1,2,0.5
+Spot_1763,Endothelial,1,2,0.5
+Spot_1764,PVL,1,2,0.5
+Spot_1765,CAFs,1,2,0.5
+Spot_1766,Endothelial,2,2,1.0
+Spot_1767,Myeloid,2,2,1.0
+Spot_1768,B-cells,1,2,0.5
+Spot_1769,Cancer Epithelial,1,2,0.5
+Spot_1770,Myeloid,1,2,0.5
+Spot_1771,Myeloid,2,2,1.0
+Spot_1772,Myeloid,2,2,1.0
+Spot_1773,Myeloid,2,2,1.0
+Spot_1774,CAFs,1,2,0.5
+Spot_1775,Myeloid,2,2,1.0
+Spot_1776,Myeloid,2,2,1.0
+Spot_1777,CAFs,1,2,0.5
+Spot_1778,Myeloid,2,2,1.0
+Spot_1779,CAFs,1,2,0.5
+Spot_1780,B-cells,1,2,0.5
+Spot_1781,CAFs,2,2,1.0
+Spot_1782,CAFs,1,2,0.5
+Spot_1783,Cancer Epithelial,1,2,0.5
+Spot_1784,Endothelial,1,2,0.5
+Spot_1785,Cancer Epithelial,2,2,1.0
+Spot_1786,Myeloid,1,2,0.5
+Spot_1787,Cancer Epithelial,1,2,0.5
+Spot_1788,CAFs,1,2,0.5
+Spot_1789,Cancer Epithelial,2,2,1.0
+Spot_1790,Endothelial,1,2,0.5
+Spot_1791,PVL,1,2,0.5
+Spot_1792,Myeloid,2,2,1.0
+Spot_1793,B-cells,1,2,0.5
+Spot_1794,Myeloid,2,2,1.0
+Spot_1795,Myeloid,1,2,0.5
+Spot_1796,CAFs,1,2,0.5
+Spot_1797,Cancer Epithelial,1,2,0.5
+Spot_1798,Myeloid,2,2,1.0
+Spot_1799,B-cells,1,2,0.5
+Spot_18,CAFs,1,2,0.5
+Spot_1800,Cancer Epithelial,1,2,0.5
+Spot_1801,B-cells,1,2,0.5
+Spot_1802,B-cells,1,2,0.5
+Spot_1803,B-cells,1,2,0.5
+Spot_1804,Myeloid,2,2,1.0
+Spot_1805,Endothelial,1,2,0.5
+Spot_1806,PVL,2,2,1.0
+Spot_1807,Myeloid,1,2,0.5
+Spot_1808,B-cells,1,2,0.5
+Spot_1809,Myeloid,2,2,1.0
+Spot_1810,B-cells,1,2,0.5
+Spot_1811,B-cells,1,2,0.5
+Spot_1812,PVL,1,2,0.5
+Spot_1813,Myeloid,1,2,0.5
+Spot_1814,CAFs,1,1,1.0
+Spot_1815,CAFs,2,2,1.0
+Spot_1817,CAFs,1,1,1.0
+Spot_1818,PVL,1,1,1.0
+Spot_1824,B-cells,1,2,0.5
+Spot_1827,Plasmablasts,2,2,1.0
+Spot_1828,Plasmablasts,2,2,1.0
+Spot_1829,Plasmablasts,2,2,1.0
+Spot_1831,Endothelial,2,2,1.0
+Spot_1832,Endothelial,1,1,1.0
+Spot_1838,PVL,2,2,1.0
+Spot_1843,B-cells,1,2,0.5
+Spot_1844,T-cells,2,2,1.0
+Spot_1845,Cancer Epithelial,1,2,0.5
+Spot_1846,Normal Epithelial,2,2,1.0
+Spot_1847,Endothelial,1,2,0.5
+Spot_1848,Endothelial,1,2,0.5
+Spot_1849,PVL,2,2,1.0
+Spot_1850,Cancer Epithelial,2,2,1.0
+Spot_1851,Endothelial,2,2,1.0
+Spot_1852,Cancer Epithelial,1,2,0.5
+Spot_1853,Endothelial,1,2,0.5
+Spot_1854,Normal Epithelial,2,2,1.0
+Spot_1855,Myeloid,1,2,0.5
+Spot_1856,Normal Epithelial,1,2,0.5
+Spot_1857,Normal Epithelial,1,2,0.5
+Spot_1858,B-cells,1,2,0.5
+Spot_1859,Endothelial,2,2,1.0
+Spot_186,Cancer Epithelial,1,2,0.5
+Spot_1860,CAFs,1,2,0.5
+Spot_1861,Endothelial,1,2,0.5
+Spot_1862,Endothelial,1,2,0.5
+Spot_1863,Endothelial,1,2,0.5
+Spot_1864,CAFs,1,2,0.5
+Spot_1865,Cancer Epithelial,1,2,0.5
+Spot_1866,Myeloid,1,2,0.5
+Spot_1867,Normal Epithelial,1,2,0.5
+Spot_1868,Cancer Epithelial,1,2,0.5
+Spot_1869,PVL,1,2,0.5
+Spot_187,Endothelial,1,2,0.5
+Spot_1870,PVL,2,2,1.0
+Spot_1871,PVL,2,2,1.0
+Spot_1872,Myeloid,2,2,1.0
+Spot_1873,T-cells,2,2,1.0
+Spot_1874,B-cells,1,2,0.5
+Spot_1875,B-cells,1,2,0.5
+Spot_1876,PVL,1,2,0.5
+Spot_1877,Endothelial,2,2,1.0
+Spot_1878,Cancer Epithelial,1,2,0.5
+Spot_1879,Endothelial,1,2,0.5
+Spot_188,CAFs,1,2,0.5
+Spot_1880,T-cells,2,2,1.0
+Spot_1881,T-cells,2,2,1.0
+Spot_1882,T-cells,2,2,1.0
+Spot_1883,B-cells,1,2,0.5
+Spot_1884,T-cells,2,2,1.0
+Spot_1885,T-cells,2,2,1.0
+Spot_1886,T-cells,2,2,1.0
+Spot_1887,T-cells,2,2,1.0
+Spot_1888,Endothelial,1,2,0.5
+Spot_1889,T-cells,2,2,1.0
+Spot_189,Cancer Epithelial,1,2,0.5
+Spot_1890,Endothelial,2,2,1.0
+Spot_1891,B-cells,1,2,0.5
+Spot_1892,PVL,1,2,0.5
+Spot_1893,Myeloid,1,2,0.5
+Spot_1894,Endothelial,2,2,1.0
+Spot_1895,B-cells,1,2,0.5
+Spot_1896,Endothelial,1,2,0.5
+Spot_1897,Endothelial,2,2,1.0
+Spot_1898,Endothelial,1,2,0.5
+Spot_1899,B-cells,1,2,0.5
+Spot_19,CAFs,1,2,0.5
+Spot_190,Endothelial,1,2,0.5
+Spot_1900,Cancer Epithelial,1,2,0.5
+Spot_1901,Myeloid,2,2,1.0
+Spot_1902,Myeloid,2,2,1.0
+Spot_1903,Myeloid,2,2,1.0
+Spot_1904,Myeloid,1,2,0.5
+Spot_1905,Myeloid,2,2,1.0
+Spot_1906,Myeloid,2,2,1.0
+Spot_1907,Myeloid,2,2,1.0
+Spot_1908,Myeloid,2,2,1.0
+Spot_1909,Cancer Epithelial,1,2,0.5
+Spot_191,Cancer Epithelial,1,2,0.5
+Spot_1910,CAFs,1,2,0.5
+Spot_1911,B-cells,1,2,0.5
+Spot_1912,Myeloid,2,2,1.0
+Spot_1913,Myeloid,2,2,1.0
+Spot_1914,Myeloid,1,2,0.5
+Spot_1915,CAFs,1,2,0.5
+Spot_1916,CAFs,1,2,0.5
+Spot_1917,Myeloid,2,2,1.0
+Spot_1918,PVL,2,2,1.0
+Spot_1919,Myeloid,2,2,1.0
+Spot_192,Cancer Epithelial,1,2,0.5
+Spot_1920,Cancer Epithelial,2,2,1.0
+Spot_1921,B-cells,1,2,0.5
+Spot_1922,CAFs,1,2,0.5
+Spot_1923,Myeloid,2,2,1.0
+Spot_1924,Cancer Epithelial,2,2,1.0
+Spot_1925,Endothelial,2,2,1.0
+Spot_1926,PVL,2,2,1.0
+Spot_1927,Myeloid,1,2,0.5
+Spot_1928,B-cells,1,2,0.5
+Spot_1929,Myeloid,1,2,0.5
+Spot_193,CAFs,1,2,0.5
+Spot_1930,Cancer Epithelial,1,2,0.5
+Spot_1931,B-cells,1,2,0.5
+Spot_1932,Myeloid,1,2,0.5
+Spot_1933,Myeloid,1,2,0.5
+Spot_1934,CAFs,1,2,0.5
+Spot_1935,Myeloid,2,2,1.0
+Spot_1936,B-cells,1,2,0.5
+Spot_1937,PVL,2,2,1.0
+Spot_1938,Myeloid,2,2,1.0
+Spot_1939,Myeloid,2,2,1.0
+Spot_194,Cancer Epithelial,1,2,0.5
+Spot_1940,Endothelial,1,2,0.5
+Spot_1941,B-cells,1,2,0.5
+Spot_1942,Myeloid,1,1,1.0
+Spot_1943,CAFs,1,1,1.0
+Spot_1946,Cancer Epithelial,1,1,1.0
+Spot_195,Cancer Epithelial,1,2,0.5
+Spot_1951,B-cells,2,2,1.0
+Spot_1952,Plasmablasts,2,2,1.0
+Spot_1957,B-cells,1,1,1.0
+Spot_1958,Plasmablasts,2,2,1.0
+Spot_1959,PVL,1,2,0.5
+Spot_196,CAFs,1,2,0.5
+Spot_1961,Endothelial,1,1,1.0
+Spot_1963,Plasmablasts,1,1,1.0
+Spot_197,CAFs,1,2,0.5
+Spot_1971,PVL,1,2,0.5
+Spot_1972,Endothelial,1,2,0.5
+Spot_1973,B-cells,2,2,1.0
+Spot_1974,Endothelial,2,2,1.0
+Spot_1975,T-cells,2,2,1.0
+Spot_1976,Endothelial,1,2,0.5
+Spot_1977,CAFs,1,2,0.5
+Spot_1978,Endothelial,2,2,1.0
+Spot_1979,PVL,1,2,0.5
+Spot_198,CAFs,1,2,0.5
+Spot_1980,Cancer Epithelial,1,2,0.5
+Spot_1981,B-cells,1,2,0.5
+Spot_1982,B-cells,1,2,0.5
+Spot_1983,Endothelial,1,2,0.5
+Spot_1984,Endothelial,1,2,0.5
+Spot_1985,Cancer Epithelial,1,2,0.5
+Spot_1986,T-cells,2,2,1.0
+Spot_1987,PVL,1,2,0.5
+Spot_1988,CAFs,1,2,0.5
+Spot_1989,Endothelial,1,2,0.5
+Spot_199,CAFs,1,2,0.5
+Spot_1990,PVL,1,2,0.5
+Spot_1991,T-cells,2,2,1.0
+Spot_1992,Cancer Epithelial,1,2,0.5
+Spot_1993,Endothelial,1,2,0.5
+Spot_1994,T-cells,2,2,1.0
+Spot_1995,Cancer Epithelial,1,2,0.5
+Spot_1996,Endothelial,2,2,1.0
+Spot_1997,T-cells,2,2,1.0
+Spot_1998,Endothelial,1,2,0.5
+Spot_1999,Cancer Epithelial,2,2,1.0
+Spot_2,CAFs,1,2,0.5
+Spot_20,CAFs,1,2,0.5
+Spot_200,CAFs,1,2,0.5
+Spot_2000,Myeloid,1,2,0.5
+Spot_2001,CAFs,1,2,0.5
+Spot_2002,Normal Epithelial,1,2,0.5
+Spot_2003,CAFs,1,2,0.5
+Spot_2004,CAFs,1,2,0.5
+Spot_2005,Cancer Epithelial,1,2,0.5
+Spot_2006,Endothelial,1,2,0.5
+Spot_2007,Endothelial,2,2,1.0
+Spot_2008,Cancer Epithelial,1,2,0.5
+Spot_2009,Endothelial,1,2,0.5
+Spot_201,CAFs,1,2,0.5
+Spot_2010,B-cells,1,2,0.5
+Spot_2011,Plasmablasts,1,2,0.5
+Spot_2012,B-cells,2,2,1.0
+Spot_2013,T-cells,2,2,1.0
+Spot_2014,Endothelial,1,2,0.5
+Spot_2015,T-cells,2,2,1.0
+Spot_2016,Endothelial,1,2,0.5
+Spot_2017,Cancer Epithelial,1,2,0.5
+Spot_2018,T-cells,2,2,1.0
+Spot_2019,Cancer Epithelial,1,2,0.5
+Spot_202,Cancer Epithelial,1,2,0.5
+Spot_2020,Endothelial,2,2,1.0
+Spot_2021,Endothelial,2,2,1.0
+Spot_2022,B-cells,1,2,0.5
+Spot_2023,Endothelial,1,2,0.5
+Spot_2024,CAFs,1,2,0.5
+Spot_2025,Cancer Epithelial,1,2,0.5
+Spot_2026,B-cells,1,2,0.5
+Spot_2027,Cancer Epithelial,1,2,0.5
+Spot_2028,Cancer Epithelial,1,2,0.5
+Spot_2029,B-cells,1,2,0.5
+Spot_203,Normal Epithelial,1,2,0.5
+Spot_2030,B-cells,1,2,0.5
+Spot_2031,B-cells,1,2,0.5
+Spot_2032,Myeloid,2,2,1.0
+Spot_2033,B-cells,1,2,0.5
+Spot_2034,Myeloid,1,2,0.5
+Spot_2035,Myeloid,2,2,1.0
+Spot_2036,Myeloid,2,2,1.0
+Spot_2037,Myeloid,2,2,1.0
+Spot_2038,Plasmablasts,2,2,1.0
+Spot_2039,Myeloid,2,2,1.0
+Spot_204,Normal Epithelial,2,2,1.0
+Spot_2040,Myeloid,2,2,1.0
+Spot_2041,Myeloid,1,2,0.5
+Spot_2042,Myeloid,2,2,1.0
+Spot_2043,CAFs,2,2,1.0
+Spot_2044,Myeloid,2,2,1.0
+Spot_2045,Myeloid,1,2,0.5
+Spot_2046,B-cells,1,2,0.5
+Spot_2047,T-cells,2,2,1.0
+Spot_2048,Myeloid,2,2,1.0
+Spot_2049,Myeloid,1,2,0.5
+Spot_205,Cancer Epithelial,1,2,0.5
+Spot_2050,Myeloid,2,2,1.0
+Spot_2051,Cancer Epithelial,1,2,0.5
+Spot_2052,Myeloid,2,2,1.0
+Spot_2053,B-cells,1,2,0.5
+Spot_2054,Myeloid,1,2,0.5
+Spot_2055,B-cells,1,2,0.5
+Spot_2056,Myeloid,2,2,1.0
+Spot_2057,Cancer Epithelial,1,2,0.5
+Spot_2058,Myeloid,1,2,0.5
+Spot_2059,Endothelial,1,2,0.5
+Spot_206,CAFs,1,2,0.5
+Spot_2060,Cancer Epithelial,1,2,0.5
+Spot_2061,Myeloid,2,2,1.0
+Spot_2062,Cancer Epithelial,1,2,0.5
+Spot_2063,Cancer Epithelial,1,2,0.5
+Spot_2064,B-cells,1,2,0.5
+Spot_2065,B-cells,1,2,0.5
+Spot_2066,Plasmablasts,2,2,1.0
+Spot_2067,B-cells,1,2,0.5
+Spot_2068,Myeloid,2,2,1.0
+Spot_2069,PVL,1,2,0.5
+Spot_207,CAFs,2,2,1.0
+Spot_2070,CAFs,1,2,0.5
+Spot_2071,Myeloid,1,2,0.5
+Spot_2075,T-cells,1,1,1.0
+Spot_2076,Plasmablasts,2,2,1.0
+Spot_2077,B-cells,1,2,0.5
+Spot_2078,Cancer Epithelial,2,2,1.0
+Spot_2079,Normal Epithelial,1,2,0.5
+Spot_208,CAFs,2,2,1.0
+Spot_2080,Plasmablasts,2,2,1.0
+Spot_2081,T-cells,1,1,1.0
+Spot_2082,B-cells,1,2,0.5
+Spot_2083,Myeloid,1,1,1.0
+Spot_2084,Myeloid,2,2,1.0
+Spot_2088,Endothelial,1,2,0.5
+Spot_209,Endothelial,2,2,1.0
+Spot_2093,PVL,1,1,1.0
+Spot_2095,Plasmablasts,1,1,1.0
+Spot_2099,Normal Epithelial,1,2,0.5
+Spot_21,CAFs,1,2,0.5
+Spot_210,CAFs,1,2,0.5
+Spot_2100,Normal Epithelial,2,2,1.0
+Spot_2101,Endothelial,1,2,0.5
+Spot_2102,T-cells,2,2,1.0
+Spot_2103,Endothelial,1,2,0.5
+Spot_2104,Myeloid,1,2,0.5
+Spot_2105,T-cells,2,2,1.0
+Spot_2106,Endothelial,2,2,1.0
+Spot_2107,Endothelial,1,2,0.5
+Spot_2108,CAFs,2,2,1.0
+Spot_2109,T-cells,2,2,1.0
+Spot_211,CAFs,1,2,0.5
+Spot_2110,T-cells,2,2,1.0
+Spot_2111,Endothelial,1,2,0.5
+Spot_2112,Endothelial,1,2,0.5
+Spot_2113,Endothelial,1,2,0.5
+Spot_2114,PVL,1,2,0.5
+Spot_2115,T-cells,2,2,1.0
+Spot_2116,Endothelial,2,2,1.0
+Spot_2117,Endothelial,1,2,0.5
+Spot_2118,B-cells,2,2,1.0
+Spot_2119,Normal Epithelial,1,2,0.5
+Spot_212,Cancer Epithelial,1,2,0.5
+Spot_2120,CAFs,1,2,0.5
+Spot_2121,Normal Epithelial,2,2,1.0
+Spot_2122,Normal Epithelial,1,2,0.5
+Spot_2123,Cancer Epithelial,1,2,0.5
+Spot_2124,Endothelial,1,2,0.5
+Spot_2125,Cancer Epithelial,1,2,0.5
+Spot_2126,Endothelial,1,2,0.5
+Spot_2127,CAFs,1,2,0.5
+Spot_2128,Endothelial,2,2,1.0
+Spot_2129,Cancer Epithelial,1,2,0.5
+Spot_213,Cancer Epithelial,1,2,0.5
+Spot_2130,Cancer Epithelial,1,2,0.5
+Spot_2131,PVL,2,2,1.0
+Spot_2132,Cancer Epithelial,1,2,0.5
+Spot_2133,Endothelial,1,2,0.5
+Spot_2134,Endothelial,2,2,1.0
+Spot_2135,Endothelial,1,2,0.5
+Spot_2136,B-cells,1,2,0.5
+Spot_2137,Endothelial,1,2,0.5
+Spot_2138,B-cells,1,2,0.5
+Spot_2139,B-cells,1,2,0.5
+Spot_214,CAFs,1,2,0.5
+Spot_2140,Normal Epithelial,1,2,0.5
+Spot_2141,Cancer Epithelial,1,2,0.5
+Spot_2142,B-cells,1,2,0.5
+Spot_2143,B-cells,1,2,0.5
+Spot_2144,Cancer Epithelial,1,2,0.5
+Spot_2145,Cancer Epithelial,1,2,0.5
+Spot_2146,B-cells,1,2,0.5
+Spot_2147,Cancer Epithelial,1,2,0.5
+Spot_2148,Cancer Epithelial,1,2,0.5
+Spot_2149,Myeloid,1,2,0.5
+Spot_215,Normal Epithelial,1,2,0.5
+Spot_2150,B-cells,1,2,0.5
+Spot_2151,Normal Epithelial,1,2,0.5
+Spot_2152,B-cells,1,2,0.5
+Spot_2153,B-cells,1,2,0.5
+Spot_2154,T-cells,2,2,1.0
+Spot_2155,Endothelial,1,2,0.5
+Spot_2156,T-cells,2,2,1.0
+Spot_2157,T-cells,2,2,1.0
+Spot_2158,B-cells,1,2,0.5
+Spot_2159,B-cells,1,2,0.5
+Spot_216,CAFs,1,2,0.5
+Spot_2160,B-cells,1,2,0.5
+Spot_2161,B-cells,1,2,0.5
+Spot_2162,Myeloid,2,2,1.0
+Spot_2163,Myeloid,2,2,1.0
+Spot_2164,Normal Epithelial,1,2,0.5
+Spot_2165,Myeloid,2,2,1.0
+Spot_2166,Plasmablasts,1,2,0.5
+Spot_2167,B-cells,2,2,1.0
+Spot_2168,Myeloid,2,2,1.0
+Spot_2169,Myeloid,2,2,1.0
+Spot_217,CAFs,2,2,1.0
+Spot_2170,CAFs,1,2,0.5
+Spot_2171,Myeloid,2,2,1.0
+Spot_2172,Endothelial,1,2,0.5
+Spot_2173,Myeloid,1,2,0.5
+Spot_2174,Myeloid,2,2,1.0
+Spot_2175,Myeloid,1,2,0.5
+Spot_2176,Myeloid,1,2,0.5
+Spot_2177,Plasmablasts,1,2,0.5
+Spot_2178,Cancer Epithelial,1,2,0.5
+Spot_2179,Endothelial,1,2,0.5
+Spot_218,CAFs,1,2,0.5
+Spot_2180,Cancer Epithelial,1,2,0.5
+Spot_2181,CAFs,1,2,0.5
+Spot_2182,CAFs,1,2,0.5
+Spot_2183,Myeloid,1,2,0.5
+Spot_2184,B-cells,1,2,0.5
+Spot_2185,B-cells,1,2,0.5
+Spot_2186,Myeloid,1,2,0.5
+Spot_2187,Myeloid,2,2,1.0
+Spot_2188,Cancer Epithelial,1,2,0.5
+Spot_2189,Plasmablasts,2,2,1.0
+Spot_219,CAFs,1,2,0.5
+Spot_2190,B-cells,1,2,0.5
+Spot_2191,B-cells,1,2,0.5
+Spot_2192,CAFs,2,2,1.0
+Spot_2193,B-cells,1,2,0.5
+Spot_2194,B-cells,1,2,0.5
+Spot_2195,Cancer Epithelial,2,2,1.0
+Spot_2196,Endothelial,2,2,1.0
+Spot_2197,Cancer Epithelial,1,2,0.5
+Spot_2198,B-cells,1,2,0.5
+Spot_2199,Plasmablasts,2,2,1.0
+Spot_22,CAFs,1,2,0.5
+Spot_220,CAFs,1,2,0.5
+Spot_2200,PVL,1,2,0.5
+Spot_2202,Endothelial,1,1,1.0
+Spot_2204,Myeloid,1,2,0.5
+Spot_2206,Myeloid,2,2,1.0
+Spot_2207,Plasmablasts,1,1,1.0
+Spot_2208,Cancer Epithelial,1,2,0.5
+Spot_2209,Plasmablasts,2,2,1.0
+Spot_221,Cancer Epithelial,1,2,0.5
+Spot_2210,Endothelial,1,1,1.0
+Spot_2211,T-cells,2,2,1.0
+Spot_2212,Plasmablasts,2,2,1.0
+Spot_2213,B-cells,1,2,0.5
+Spot_2215,CAFs,1,2,0.5
+Spot_2217,CAFs,1,2,0.5
+Spot_222,Cancer Epithelial,2,2,1.0
+Spot_2221,Plasmablasts,2,2,1.0
+Spot_2224,CAFs,1,1,1.0
+Spot_2227,B-cells,1,2,0.5
+Spot_2228,Endothelial,2,2,1.0
+Spot_2229,Endothelial,1,2,0.5
+Spot_223,Normal Epithelial,1,2,0.5
+Spot_2230,Endothelial,1,2,0.5
+Spot_2231,T-cells,2,2,1.0
+Spot_2232,Endothelial,1,2,0.5
+Spot_2233,T-cells,2,2,1.0
+Spot_2234,Endothelial,1,2,0.5
+Spot_2235,Endothelial,1,2,0.5
+Spot_2236,PVL,1,2,0.5
+Spot_2237,T-cells,2,2,1.0
+Spot_2238,CAFs,1,2,0.5
+Spot_2239,Endothelial,1,2,0.5
+Spot_224,Cancer Epithelial,1,2,0.5
+Spot_2240,CAFs,1,2,0.5
+Spot_2241,Endothelial,2,2,1.0
+Spot_2242,PVL,2,2,1.0
+Spot_2243,Endothelial,1,2,0.5
+Spot_2244,Endothelial,1,2,0.5
+Spot_2245,PVL,1,2,0.5
+Spot_2246,T-cells,2,2,1.0
+Spot_2247,Myeloid,1,2,0.5
+Spot_2248,CAFs,1,2,0.5
+Spot_2249,PVL,2,2,1.0
+Spot_225,CAFs,1,2,0.5
+Spot_2250,Endothelial,1,2,0.5
+Spot_2251,Myeloid,2,2,1.0
+Spot_2252,T-cells,2,2,1.0
+Spot_2253,Myeloid,1,2,0.5
+Spot_2254,Cancer Epithelial,2,2,1.0
+Spot_2255,Cancer Epithelial,1,2,0.5
+Spot_2256,Cancer Epithelial,1,2,0.5
+Spot_2257,Normal Epithelial,1,2,0.5
+Spot_2258,CAFs,1,2,0.5
+Spot_2259,Endothelial,2,2,1.0
+Spot_226,CAFs,1,2,0.5
+Spot_2260,PVL,2,2,1.0
+Spot_2261,CAFs,1,2,0.5
+Spot_2262,CAFs,1,2,0.5
+Spot_2263,B-cells,1,2,0.5
+Spot_2264,Cancer Epithelial,2,2,1.0
+Spot_2265,Cancer Epithelial,1,2,0.5
+Spot_2266,CAFs,1,2,0.5
+Spot_2267,Cancer Epithelial,1,2,0.5
+Spot_2268,Myeloid,2,2,1.0
+Spot_2269,Endothelial,2,2,1.0
+Spot_227,CAFs,1,2,0.5
+Spot_2270,Cancer Epithelial,1,2,0.5
+Spot_2271,T-cells,2,2,1.0
+Spot_2272,Myeloid,2,2,1.0
+Spot_2273,CAFs,1,2,0.5
+Spot_2274,Cancer Epithelial,2,2,1.0
+Spot_2275,B-cells,1,2,0.5
+Spot_2276,Cancer Epithelial,1,2,0.5
+Spot_2277,Cancer Epithelial,1,2,0.5
+Spot_2278,B-cells,2,2,1.0
+Spot_2279,Endothelial,1,2,0.5
+Spot_228,Cancer Epithelial,1,2,0.5
+Spot_2280,Cancer Epithelial,1,2,0.5
+Spot_2281,Normal Epithelial,1,2,0.5
+Spot_2282,Cancer Epithelial,1,2,0.5
+Spot_2283,T-cells,2,2,1.0
+Spot_2284,B-cells,1,2,0.5
+Spot_2285,B-cells,1,2,0.5
+Spot_2286,Endothelial,1,2,0.5
+Spot_2287,Myeloid,2,2,1.0
+Spot_2288,B-cells,1,2,0.5
+Spot_2289,B-cells,2,2,1.0
+Spot_229,Cancer Epithelial,2,2,1.0
+Spot_2290,Plasmablasts,1,2,0.5
+Spot_2291,B-cells,1,2,0.5
+Spot_2292,B-cells,1,2,0.5
+Spot_2293,B-cells,2,2,1.0
+Spot_2294,B-cells,1,2,0.5
+Spot_2295,B-cells,1,2,0.5
+Spot_2296,Myeloid,1,2,0.5
+Spot_2297,Plasmablasts,1,2,0.5
+Spot_2298,Plasmablasts,2,2,1.0
+Spot_2299,CAFs,1,2,0.5
+Spot_23,CAFs,2,2,1.0
+Spot_230,Cancer Epithelial,2,2,1.0
+Spot_2300,B-cells,1,2,0.5
+Spot_2301,Myeloid,1,2,0.5
+Spot_2302,Myeloid,2,2,1.0
+Spot_2303,Myeloid,1,2,0.5
+Spot_2304,Myeloid,1,2,0.5
+Spot_2305,CAFs,1,2,0.5
+Spot_2306,Plasmablasts,2,2,1.0
+Spot_2307,Myeloid,2,2,1.0
+Spot_2308,B-cells,1,2,0.5
+Spot_2309,Myeloid,2,2,1.0
+Spot_231,Cancer Epithelial,2,2,1.0
+Spot_2310,Myeloid,2,2,1.0
+Spot_2311,Myeloid,1,2,0.5
+Spot_2312,CAFs,1,2,0.5
+Spot_2313,Normal Epithelial,1,2,0.5
+Spot_2314,Myeloid,1,2,0.5
+Spot_2316,PVL,1,2,0.5
+Spot_2317,Myeloid,1,2,0.5
+Spot_2318,Myeloid,1,2,0.5
+Spot_2319,B-cells,1,2,0.5
+Spot_232,Endothelial,2,2,1.0
+Spot_2320,B-cells,1,2,0.5
+Spot_2321,Endothelial,1,2,0.5
+Spot_2322,B-cells,1,2,0.5
+Spot_2323,B-cells,1,2,0.5
+Spot_2324,Cancer Epithelial,1,2,0.5
+Spot_2325,Plasmablasts,2,2,1.0
+Spot_2326,Plasmablasts,2,2,1.0
+Spot_2327,T-cells,2,2,1.0
+Spot_2328,B-cells,1,2,0.5
+Spot_2329,Cancer Epithelial,2,2,1.0
+Spot_233,CAFs,2,2,1.0
+Spot_2330,B-cells,2,2,1.0
+Spot_2331,Plasmablasts,2,2,1.0
+Spot_2332,PVL,1,1,1.0
+Spot_2333,Cancer Epithelial,2,2,1.0
+Spot_2334,Cancer Epithelial,1,2,0.5
+Spot_2335,Myeloid,1,2,0.5
+Spot_2336,PVL,2,2,1.0
+Spot_2337,Myeloid,1,1,1.0
+Spot_2338,Endothelial,1,2,0.5
+Spot_234,CAFs,1,2,0.5
+Spot_2341,B-cells,1,2,0.5
+Spot_235,CAFs,2,2,1.0
+Spot_2351,Endothelial,2,2,1.0
+Spot_2354,Plasmablasts,2,2,1.0
+Spot_2355,Endothelial,2,2,1.0
+Spot_2356,Endothelial,2,2,1.0
+Spot_2357,Endothelial,2,2,1.0
+Spot_2358,T-cells,2,2,1.0
+Spot_2359,Endothelial,1,2,0.5
+Spot_236,CAFs,1,2,0.5
+Spot_2360,Endothelial,1,2,0.5
+Spot_2361,Endothelial,2,2,1.0
+Spot_2362,Endothelial,1,2,0.5
+Spot_2363,Endothelial,1,2,0.5
+Spot_2364,Cancer Epithelial,1,2,0.5
+Spot_2365,B-cells,1,2,0.5
+Spot_2366,Endothelial,1,2,0.5
+Spot_2367,Endothelial,1,2,0.5
+Spot_2368,Endothelial,1,2,0.5
+Spot_2369,Cancer Epithelial,1,2,0.5
+Spot_237,CAFs,1,2,0.5
+Spot_2370,Endothelial,1,2,0.5
+Spot_2371,CAFs,1,2,0.5
+Spot_2372,Endothelial,1,2,0.5
+Spot_2373,T-cells,2,2,1.0
+Spot_2374,B-cells,1,2,0.5
+Spot_2375,Endothelial,1,2,0.5
+Spot_2376,PVL,2,2,1.0
+Spot_2377,Endothelial,2,2,1.0
+Spot_2378,Normal Epithelial,1,2,0.5
+Spot_2379,Cancer Epithelial,1,2,0.5
+Spot_238,CAFs,1,2,0.5
+Spot_2380,Cancer Epithelial,1,2,0.5
+Spot_2381,CAFs,1,2,0.5
+Spot_2382,B-cells,1,2,0.5
+Spot_2383,T-cells,2,2,1.0
+Spot_2384,Endothelial,1,2,0.5
+Spot_2385,B-cells,1,2,0.5
+Spot_2386,T-cells,2,2,1.0
+Spot_2387,Cancer Epithelial,2,2,1.0
+Spot_2388,T-cells,2,2,1.0
+Spot_2389,Endothelial,2,2,1.0
+Spot_239,CAFs,2,2,1.0
+Spot_2390,PVL,2,2,1.0
+Spot_2391,PVL,2,2,1.0
+Spot_2392,T-cells,2,2,1.0
+Spot_2393,PVL,2,2,1.0
+Spot_2394,PVL,1,2,0.5
+Spot_2395,B-cells,2,2,1.0
+Spot_2396,Normal Epithelial,1,2,0.5
+Spot_2397,T-cells,2,2,1.0
+Spot_2398,Endothelial,1,2,0.5
+Spot_2399,B-cells,1,2,0.5
+Spot_24,Endothelial,1,2,0.5
+Spot_240,Endothelial,1,2,0.5
+Spot_2400,B-cells,1,2,0.5
+Spot_2401,PVL,2,2,1.0
+Spot_2402,PVL,2,2,1.0
+Spot_2403,Cancer Epithelial,1,2,0.5
+Spot_2404,Cancer Epithelial,1,2,0.5
+Spot_2405,Myeloid,1,2,0.5
+Spot_2406,T-cells,2,2,1.0
+Spot_2407,B-cells,1,2,0.5
+Spot_2408,Cancer Epithelial,1,2,0.5
+Spot_2409,Normal Epithelial,1,2,0.5
+Spot_241,CAFs,2,2,1.0
+Spot_2410,B-cells,1,2,0.5
+Spot_2411,PVL,1,2,0.5
+Spot_2412,B-cells,1,2,0.5
+Spot_2413,Cancer Epithelial,1,2,0.5
+Spot_2414,B-cells,1,2,0.5
+Spot_2415,Normal Epithelial,1,2,0.5
+Spot_2416,Myeloid,1,2,0.5
+Spot_2417,Endothelial,2,2,1.0
+Spot_2418,T-cells,2,2,1.0
+Spot_2419,Endothelial,1,2,0.5
+Spot_242,CAFs,1,2,0.5
+Spot_2420,CAFs,1,2,0.5
+Spot_2421,B-cells,2,2,1.0
+Spot_2422,B-cells,2,2,1.0
+Spot_2423,Endothelial,1,2,0.5
+Spot_2424,B-cells,1,2,0.5
+Spot_2425,Plasmablasts,2,2,1.0
+Spot_2426,B-cells,1,2,0.5
+Spot_2427,B-cells,1,2,0.5
+Spot_2428,B-cells,2,2,1.0
+Spot_2429,B-cells,2,2,1.0
+Spot_243,Cancer Epithelial,1,2,0.5
+Spot_2430,Plasmablasts,1,2,0.5
+Spot_2431,B-cells,2,2,1.0
+Spot_2432,CAFs,1,2,0.5
+Spot_2433,Plasmablasts,2,2,1.0
+Spot_2434,Myeloid,1,2,0.5
+Spot_2435,CAFs,1,2,0.5
+Spot_2436,B-cells,2,2,1.0
+Spot_2437,Myeloid,1,2,0.5
+Spot_2438,B-cells,1,2,0.5
+Spot_2439,Plasmablasts,2,2,1.0
+Spot_244,PVL,2,2,1.0
+Spot_2440,Plasmablasts,2,2,1.0
+Spot_2441,Plasmablasts,2,2,1.0
+Spot_2442,Myeloid,2,2,1.0
+Spot_2443,Plasmablasts,2,2,1.0
+Spot_2444,Myeloid,1,2,0.5
+Spot_2445,Plasmablasts,2,2,1.0
+Spot_2446,Plasmablasts,2,2,1.0
+Spot_2447,Myeloid,1,2,0.5
+Spot_2448,Plasmablasts,2,2,1.0
+Spot_2449,CAFs,1,2,0.5
+Spot_245,PVL,2,2,1.0
+Spot_2450,Myeloid,2,2,1.0
+Spot_2451,B-cells,1,2,0.5
+Spot_2452,Endothelial,1,2,0.5
+Spot_2453,Myeloid,2,2,1.0
+Spot_2454,PVL,1,2,0.5
+Spot_2455,Plasmablasts,2,2,1.0
+Spot_2456,B-cells,1,1,1.0
+Spot_2457,B-cells,1,1,1.0
+Spot_2458,B-cells,1,2,0.5
+Spot_2459,Plasmablasts,2,2,1.0
+Spot_246,CAFs,1,2,0.5
+Spot_2460,Myeloid,2,2,1.0
+Spot_2461,B-cells,1,2,0.5
+Spot_2462,Plasmablasts,2,2,1.0
+Spot_2463,B-cells,2,2,1.0
+Spot_2464,Myeloid,1,1,1.0
+Spot_2465,PVL,2,2,1.0
+Spot_2466,B-cells,1,2,0.5
+Spot_2467,T-cells,1,1,1.0
+Spot_2468,T-cells,1,1,1.0
+Spot_2469,T-cells,1,1,1.0
+Spot_247,Cancer Epithelial,2,2,1.0
+Spot_2470,B-cells,1,2,0.5
+Spot_2472,Plasmablasts,2,2,1.0
+Spot_2477,Plasmablasts,2,2,1.0
+Spot_2478,B-cells,2,2,1.0
+Spot_248,Normal Epithelial,2,2,1.0
+Spot_2482,B-cells,1,2,0.5
+Spot_2483,Endothelial,2,2,1.0
+Spot_2484,CAFs,2,2,1.0
+Spot_2485,Cancer Epithelial,1,2,0.5
+Spot_2486,B-cells,1,2,0.5
+Spot_2487,Cancer Epithelial,1,2,0.5
+Spot_2488,Cancer Epithelial,1,2,0.5
+Spot_2489,Endothelial,1,2,0.5
+Spot_249,CAFs,1,2,0.5
+Spot_2490,B-cells,1,2,0.5
+Spot_2491,Cancer Epithelial,1,2,0.5
+Spot_2492,Cancer Epithelial,1,2,0.5
+Spot_2493,Endothelial,2,2,1.0
+Spot_2494,Normal Epithelial,2,2,1.0
+Spot_2495,B-cells,1,2,0.5
+Spot_2496,B-cells,1,2,0.5
+Spot_2497,T-cells,2,2,1.0
+Spot_2498,PVL,2,2,1.0
+Spot_2499,Endothelial,1,2,0.5
+Spot_25,Cancer Epithelial,1,2,0.5
+Spot_250,Cancer Epithelial,1,2,0.5
+Spot_2500,CAFs,2,2,1.0
+Spot_2501,Cancer Epithelial,1,2,0.5
+Spot_2502,T-cells,2,2,1.0
+Spot_2503,CAFs,1,2,0.5
+Spot_2504,Endothelial,1,2,0.5
+Spot_2505,T-cells,2,2,1.0
+Spot_2506,Cancer Epithelial,1,2,0.5
+Spot_2507,B-cells,1,2,0.5
+Spot_2508,B-cells,1,2,0.5
+Spot_2509,Cancer Epithelial,1,2,0.5
+Spot_251,CAFs,1,2,0.5
+Spot_2510,Cancer Epithelial,1,2,0.5
+Spot_2511,Myeloid,1,2,0.5
+Spot_2512,Cancer Epithelial,1,2,0.5
+Spot_2513,B-cells,1,2,0.5
+Spot_2514,B-cells,1,2,0.5
+Spot_2515,Cancer Epithelial,1,2,0.5
+Spot_2516,T-cells,2,2,1.0
+Spot_2517,B-cells,1,2,0.5
+Spot_2518,Endothelial,2,2,1.0
+Spot_2519,Cancer Epithelial,1,2,0.5
+Spot_252,Normal Epithelial,2,2,1.0
+Spot_2520,Endothelial,1,2,0.5
+Spot_2521,PVL,2,2,1.0
+Spot_2522,Normal Epithelial,1,2,0.5
+Spot_2523,Cancer Epithelial,1,2,0.5
+Spot_2524,B-cells,1,2,0.5
+Spot_2525,B-cells,1,2,0.5
+Spot_2526,B-cells,1,2,0.5
+Spot_2527,Cancer Epithelial,1,2,0.5
+Spot_2528,Endothelial,1,2,0.5
+Spot_2529,Endothelial,2,2,1.0
+Spot_253,CAFs,1,2,0.5
+Spot_2530,Cancer Epithelial,1,2,0.5
+Spot_2531,Cancer Epithelial,1,2,0.5
+Spot_2532,Cancer Epithelial,2,2,1.0
+Spot_2533,Myeloid,1,2,0.5
+Spot_2534,Normal Epithelial,2,2,1.0
+Spot_2535,Cancer Epithelial,2,2,1.0
+Spot_2536,T-cells,2,2,1.0
+Spot_2537,PVL,2,2,1.0
+Spot_2538,B-cells,1,2,0.5
+Spot_2539,B-cells,1,2,0.5
+Spot_254,Normal Epithelial,2,2,1.0
+Spot_2540,T-cells,2,2,1.0
+Spot_2541,T-cells,2,2,1.0
+Spot_2542,Cancer Epithelial,2,2,1.0
+Spot_2543,B-cells,1,2,0.5
+Spot_2544,Cancer Epithelial,1,2,0.5
+Spot_2545,B-cells,1,2,0.5
+Spot_2546,Normal Epithelial,1,2,0.5
+Spot_2547,Endothelial,2,2,1.0
+Spot_2548,B-cells,1,2,0.5
+Spot_2549,Endothelial,1,2,0.5
+Spot_255,Myeloid,2,2,1.0
+Spot_2550,B-cells,1,2,0.5
+Spot_2551,T-cells,2,2,1.0
+Spot_2552,B-cells,1,2,0.5
+Spot_2553,B-cells,2,2,1.0
+Spot_2554,Plasmablasts,1,2,0.5
+Spot_2555,Myeloid,2,2,1.0
+Spot_2556,B-cells,1,2,0.5
+Spot_2557,T-cells,2,2,1.0
+Spot_2558,Plasmablasts,2,2,1.0
+Spot_2559,Myeloid,2,2,1.0
+Spot_256,Cancer Epithelial,1,2,0.5
+Spot_2560,B-cells,1,2,0.5
+Spot_2561,B-cells,1,2,0.5
+Spot_2562,Plasmablasts,2,2,1.0
+Spot_2563,B-cells,1,2,0.5
+Spot_2564,Plasmablasts,2,2,1.0
+Spot_2565,Plasmablasts,2,2,1.0
+Spot_2566,Plasmablasts,2,2,1.0
+Spot_2567,Myeloid,1,2,0.5
+Spot_2568,Plasmablasts,2,2,1.0
+Spot_2569,Plasmablasts,2,2,1.0
+Spot_257,Normal Epithelial,2,2,1.0
+Spot_2570,Plasmablasts,2,2,1.0
+Spot_2571,Cancer Epithelial,1,2,0.5
+Spot_2572,Plasmablasts,2,2,1.0
+Spot_2573,PVL,1,2,0.5
+Spot_2574,Plasmablasts,2,2,1.0
+Spot_2575,Plasmablasts,2,2,1.0
+Spot_2576,Plasmablasts,2,2,1.0
+Spot_2577,Myeloid,1,2,0.5
+Spot_2578,Plasmablasts,2,2,1.0
+Spot_2579,Plasmablasts,2,2,1.0
+Spot_258,Endothelial,2,2,1.0
+Spot_2580,Plasmablasts,2,2,1.0
+Spot_2581,Plasmablasts,2,2,1.0
+Spot_2582,Plasmablasts,2,2,1.0
+Spot_2583,Cancer Epithelial,2,2,1.0
+Spot_2584,Cancer Epithelial,1,2,0.5
+Spot_2585,Plasmablasts,2,2,1.0
+Spot_2586,Cancer Epithelial,1,2,0.5
+Spot_2587,B-cells,2,2,1.0
+Spot_2589,Plasmablasts,1,1,1.0
+Spot_259,Endothelial,1,2,0.5
+Spot_2590,Plasmablasts,2,2,1.0
+Spot_2593,Endothelial,2,2,1.0
+Spot_2594,PVL,1,1,1.0
+Spot_2597,Plasmablasts,2,2,1.0
+Spot_26,Endothelial,1,2,0.5
+Spot_260,Endothelial,1,2,0.5
+Spot_2600,Myeloid,1,2,0.5
+Spot_2602,Plasmablasts,1,2,0.5
+Spot_2603,Myeloid,1,2,0.5
+Spot_2604,B-cells,1,2,0.5
+Spot_2605,Endothelial,2,2,1.0
+Spot_2606,Endothelial,2,2,1.0
+Spot_2609,B-cells,1,2,0.5
+Spot_261,PVL,2,2,1.0
+Spot_2610,Endothelial,1,1,1.0
+Spot_2611,Endothelial,1,2,0.5
+Spot_2612,Endothelial,1,2,0.5
+Spot_2613,Cancer Epithelial,2,2,1.0
+Spot_2614,Endothelial,2,2,1.0
+Spot_2615,Cancer Epithelial,1,2,0.5
+Spot_2616,Endothelial,1,2,0.5
+Spot_2617,B-cells,1,2,0.5
+Spot_2618,Cancer Epithelial,1,2,0.5
+Spot_2619,B-cells,1,2,0.5
+Spot_262,B-cells,1,2,0.5
+Spot_2620,Endothelial,2,2,1.0
+Spot_2621,B-cells,1,2,0.5
+Spot_2622,Cancer Epithelial,2,2,1.0
+Spot_2623,CAFs,1,2,0.5
+Spot_2624,B-cells,1,2,0.5
+Spot_2625,PVL,2,2,1.0
+Spot_2626,B-cells,2,2,1.0
+Spot_2627,Normal Epithelial,1,2,0.5
+Spot_2628,B-cells,1,2,0.5
+Spot_2629,Cancer Epithelial,1,2,0.5
+Spot_263,Endothelial,1,2,0.5
+Spot_2630,B-cells,1,2,0.5
+Spot_2631,Cancer Epithelial,2,2,1.0
+Spot_2632,B-cells,1,2,0.5
+Spot_2633,Endothelial,2,2,1.0
+Spot_2634,CAFs,1,2,0.5
+Spot_2635,PVL,2,2,1.0
+Spot_2636,Cancer Epithelial,1,2,0.5
+Spot_2637,Cancer Epithelial,1,2,0.5
+Spot_2638,Cancer Epithelial,1,2,0.5
+Spot_2639,Myeloid,2,2,1.0
+Spot_264,Normal Epithelial,2,2,1.0
+Spot_2640,B-cells,1,2,0.5
+Spot_2641,CAFs,1,2,0.5
+Spot_2642,Cancer Epithelial,1,2,0.5
+Spot_2643,B-cells,1,2,0.5
+Spot_2644,B-cells,1,2,0.5
+Spot_2645,Cancer Epithelial,1,2,0.5
+Spot_2646,B-cells,1,2,0.5
+Spot_2647,Normal Epithelial,1,2,0.5
+Spot_2648,B-cells,1,2,0.5
+Spot_2649,T-cells,2,2,1.0
+Spot_265,B-cells,1,2,0.5
+Spot_2650,T-cells,2,2,1.0
+Spot_2651,Endothelial,2,2,1.0
+Spot_2652,Endothelial,2,2,1.0
+Spot_2653,B-cells,1,2,0.5
+Spot_2654,T-cells,2,2,1.0
+Spot_2655,T-cells,2,2,1.0
+Spot_2656,Cancer Epithelial,2,2,1.0
+Spot_2657,B-cells,1,2,0.5
+Spot_2658,B-cells,1,2,0.5
+Spot_2659,Cancer Epithelial,1,2,0.5
+Spot_266,CAFs,1,2,0.5
+Spot_2660,Cancer Epithelial,1,2,0.5
+Spot_2661,Cancer Epithelial,1,2,0.5
+Spot_2662,Cancer Epithelial,2,2,1.0
+Spot_2663,Cancer Epithelial,1,2,0.5
+Spot_2664,B-cells,1,2,0.5
+Spot_2665,Endothelial,1,2,0.5
+Spot_2666,B-cells,1,2,0.5
+Spot_2667,CAFs,1,2,0.5
+Spot_2668,Normal Epithelial,1,2,0.5
+Spot_2669,Plasmablasts,2,2,1.0
+Spot_267,Cancer Epithelial,2,2,1.0
+Spot_2670,Endothelial,1,2,0.5
+Spot_2671,Cancer Epithelial,1,2,0.5
+Spot_2672,B-cells,1,2,0.5
+Spot_2673,Normal Epithelial,1,2,0.5
+Spot_2674,Plasmablasts,2,2,1.0
+Spot_2675,B-cells,1,2,0.5
+Spot_2676,B-cells,1,2,0.5
+Spot_2677,Endothelial,1,2,0.5
+Spot_2678,Myeloid,1,2,0.5
+Spot_2679,Myeloid,1,2,0.5
+Spot_268,B-cells,1,2,0.5
+Spot_2680,Normal Epithelial,1,2,0.5
+Spot_2681,B-cells,1,2,0.5
+Spot_2682,Plasmablasts,2,2,1.0
+Spot_2683,Plasmablasts,2,2,1.0
+Spot_2684,Plasmablasts,2,2,1.0
+Spot_2685,T-cells,2,2,1.0
+Spot_2686,Plasmablasts,2,2,1.0
+Spot_2687,Plasmablasts,2,2,1.0
+Spot_2688,B-cells,1,2,0.5
+Spot_2689,B-cells,2,2,1.0
+Spot_269,Normal Epithelial,1,2,0.5
+Spot_2690,Plasmablasts,2,2,1.0
+Spot_2691,Plasmablasts,2,2,1.0
+Spot_2692,Plasmablasts,2,2,1.0
+Spot_2693,Plasmablasts,2,2,1.0
+Spot_2694,Plasmablasts,2,2,1.0
+Spot_2695,Plasmablasts,2,2,1.0
+Spot_2696,Plasmablasts,2,2,1.0
+Spot_2697,Plasmablasts,2,2,1.0
+Spot_2698,Plasmablasts,2,2,1.0
+Spot_2699,Plasmablasts,2,2,1.0
+Spot_27,Myeloid,2,2,1.0
+Spot_270,Myeloid,2,2,1.0
+Spot_2700,Plasmablasts,2,2,1.0
+Spot_2701,Plasmablasts,2,2,1.0
+Spot_2702,Plasmablasts,2,2,1.0
+Spot_2703,Plasmablasts,2,2,1.0
+Spot_2704,Plasmablasts,2,2,1.0
+Spot_2705,Plasmablasts,2,2,1.0
+Spot_2706,Plasmablasts,2,2,1.0
+Spot_2707,Endothelial,1,2,0.5
+Spot_2708,Plasmablasts,2,2,1.0
+Spot_2709,Plasmablasts,2,2,1.0
+Spot_271,Cancer Epithelial,2,2,1.0
+Spot_2710,Plasmablasts,2,2,1.0
+Spot_2711,Endothelial,1,2,0.5
+Spot_2712,Plasmablasts,2,2,1.0
+Spot_2713,B-cells,1,2,0.5
+Spot_2714,Myeloid,2,2,1.0
+Spot_2715,B-cells,1,2,0.5
+Spot_2716,PVL,2,2,1.0
+Spot_2717,Plasmablasts,1,1,1.0
+Spot_2718,Endothelial,1,2,0.5
+Spot_2719,CAFs,2,2,1.0
+Spot_272,PVL,2,2,1.0
+Spot_2720,CAFs,1,2,0.5
+Spot_2721,Myeloid,1,1,1.0
+Spot_2723,Plasmablasts,2,2,1.0
+Spot_2724,Myeloid,1,2,0.5
+Spot_2725,Plasmablasts,1,1,1.0
+Spot_2726,CAFs,1,2,0.5
+Spot_2727,PVL,2,2,1.0
+Spot_2728,Endothelial,1,2,0.5
+Spot_2729,Myeloid,2,2,1.0
+Spot_273,Normal Epithelial,1,2,0.5
+Spot_2730,T-cells,1,1,1.0
+Spot_2731,Myeloid,2,2,1.0
+Spot_2733,Myeloid,1,1,1.0
+Spot_2734,Endothelial,2,2,1.0
+Spot_2735,B-cells,1,2,0.5
+Spot_2736,Endothelial,1,2,0.5
+Spot_2739,Normal Epithelial,1,2,0.5
+Spot_274,Myeloid,1,2,0.5
+Spot_2740,Normal Epithelial,1,2,0.5
+Spot_2741,PVL,1,2,0.5
+Spot_2742,Cancer Epithelial,1,2,0.5
+Spot_2743,Endothelial,1,2,0.5
+Spot_2744,Myeloid,1,2,0.5
+Spot_2745,Cancer Epithelial,1,2,0.5
+Spot_2746,B-cells,2,2,1.0
+Spot_2747,Cancer Epithelial,1,2,0.5
+Spot_2748,Normal Epithelial,2,2,1.0
+Spot_2749,Endothelial,1,2,0.5
+Spot_275,CAFs,1,2,0.5
+Spot_2750,Endothelial,2,2,1.0
+Spot_2751,Endothelial,2,2,1.0
+Spot_2752,Cancer Epithelial,1,2,0.5
+Spot_2753,CAFs,1,2,0.5
+Spot_2754,T-cells,2,2,1.0
+Spot_2755,Cancer Epithelial,1,2,0.5
+Spot_2756,Endothelial,1,2,0.5
+Spot_2757,CAFs,1,2,0.5
+Spot_2758,Endothelial,1,2,0.5
+Spot_2759,B-cells,1,2,0.5
+Spot_276,CAFs,1,2,0.5
+Spot_2760,Myeloid,2,2,1.0
+Spot_2761,B-cells,1,2,0.5
+Spot_2762,Cancer Epithelial,1,2,0.5
+Spot_2763,Myeloid,2,2,1.0
+Spot_2764,Endothelial,1,2,0.5
+Spot_2765,Cancer Epithelial,1,2,0.5
+Spot_2766,CAFs,1,2,0.5
+Spot_2767,Myeloid,1,2,0.5
+Spot_2768,Myeloid,1,2,0.5
+Spot_2769,Normal Epithelial,1,2,0.5
+Spot_277,CAFs,1,2,0.5
+Spot_2770,Endothelial,1,2,0.5
+Spot_2771,Myeloid,2,2,1.0
+Spot_2772,T-cells,2,2,1.0
+Spot_2773,CAFs,1,2,0.5
+Spot_2774,Normal Epithelial,2,2,1.0
+Spot_2775,B-cells,1,2,0.5
+Spot_2776,Myeloid,2,2,1.0
+Spot_2777,Endothelial,2,2,1.0
+Spot_2778,Myeloid,1,2,0.5
+Spot_2779,B-cells,1,2,0.5
+Spot_278,CAFs,1,2,0.5
+Spot_2780,B-cells,1,2,0.5
+Spot_2781,Endothelial,1,2,0.5
+Spot_2782,Cancer Epithelial,1,2,0.5
+Spot_2783,PVL,1,2,0.5
+Spot_2784,B-cells,2,2,1.0
+Spot_2785,Cancer Epithelial,1,2,0.5
+Spot_2786,Normal Epithelial,1,2,0.5
+Spot_2787,B-cells,2,2,1.0
+Spot_2788,B-cells,1,2,0.5
+Spot_2789,Cancer Epithelial,2,2,1.0
+Spot_2790,PVL,1,2,0.5
+Spot_2791,B-cells,2,2,1.0
+Spot_2792,Cancer Epithelial,2,2,1.0
+Spot_2793,Cancer Epithelial,1,2,0.5
+Spot_2794,Normal Epithelial,1,2,0.5
+Spot_2795,Cancer Epithelial,2,2,1.0
+Spot_2796,CAFs,1,2,0.5
+Spot_2797,Myeloid,1,2,0.5
+Spot_2798,Myeloid,1,2,0.5
+Spot_2799,Cancer Epithelial,2,2,1.0
+Spot_28,Normal Epithelial,2,2,1.0
+Spot_2800,Cancer Epithelial,1,2,0.5
+Spot_2801,Plasmablasts,2,2,1.0
+Spot_2802,B-cells,1,2,0.5
+Spot_2803,Myeloid,2,2,1.0
+Spot_2804,T-cells,2,2,1.0
+Spot_2805,B-cells,1,2,0.5
+Spot_2806,B-cells,1,2,0.5
+Spot_2807,B-cells,1,2,0.5
+Spot_2808,Cancer Epithelial,1,2,0.5
+Spot_2809,Endothelial,1,2,0.5
+Spot_281,Cancer Epithelial,2,2,1.0
+Spot_2810,Cancer Epithelial,1,2,0.5
+Spot_2811,Plasmablasts,2,2,1.0
+Spot_2812,B-cells,1,2,0.5
+Spot_2813,T-cells,2,2,1.0
+Spot_2814,B-cells,2,2,1.0
+Spot_2815,B-cells,1,2,0.5
+Spot_2816,Cancer Epithelial,1,2,0.5
+Spot_2817,Myeloid,1,2,0.5
+Spot_2818,CAFs,1,2,0.5
+Spot_2819,B-cells,1,2,0.5
+Spot_2820,Plasmablasts,2,2,1.0
+Spot_2821,Plasmablasts,2,2,1.0
+Spot_2822,CAFs,1,2,0.5
+Spot_2823,B-cells,1,2,0.5
+Spot_2824,B-cells,1,2,0.5
+Spot_2825,Plasmablasts,2,2,1.0
+Spot_2826,Plasmablasts,2,2,1.0
+Spot_2827,Plasmablasts,2,2,1.0
+Spot_2828,Plasmablasts,2,2,1.0
+Spot_2829,Plasmablasts,2,2,1.0
+Spot_283,Normal Epithelial,1,1,1.0
+Spot_2830,Plasmablasts,2,2,1.0
+Spot_2831,Plasmablasts,2,2,1.0
+Spot_2832,Plasmablasts,2,2,1.0
+Spot_2833,Plasmablasts,2,2,1.0
+Spot_2834,Plasmablasts,2,2,1.0
+Spot_2835,Plasmablasts,2,2,1.0
+Spot_2836,Plasmablasts,2,2,1.0
+Spot_2837,Plasmablasts,2,2,1.0
+Spot_2838,Plasmablasts,2,2,1.0
+Spot_2839,Plasmablasts,2,2,1.0
+Spot_2840,Plasmablasts,2,2,1.0
+Spot_2841,Plasmablasts,2,2,1.0
+Spot_2842,Cancer Epithelial,1,2,0.5
+Spot_2843,CAFs,1,2,0.5
+Spot_2844,Plasmablasts,2,2,1.0
+Spot_2845,Endothelial,1,2,0.5
+Spot_2846,Plasmablasts,2,2,1.0
+Spot_2847,CAFs,2,2,1.0
+Spot_2848,Plasmablasts,2,2,1.0
+Spot_2849,T-cells,1,1,1.0
+Spot_2850,T-cells,2,2,1.0
+Spot_2851,T-cells,2,2,1.0
+Spot_2853,B-cells,1,2,0.5
+Spot_2854,Myeloid,2,2,1.0
+Spot_2855,Plasmablasts,2,2,1.0
+Spot_2857,Myeloid,2,2,1.0
+Spot_2858,Endothelial,1,1,1.0
+Spot_2859,B-cells,1,2,0.5
+Spot_286,Normal Epithelial,2,2,1.0
+Spot_2860,Myeloid,1,1,1.0
+Spot_2861,Plasmablasts,2,2,1.0
+Spot_2862,Myeloid,1,2,0.5
+Spot_2863,B-cells,1,2,0.5
+Spot_2864,Plasmablasts,1,1,1.0
+Spot_2865,Myeloid,1,1,1.0
+Spot_2867,Myeloid,1,2,0.5
+Spot_2868,Normal Epithelial,1,2,0.5
+Spot_2869,Normal Epithelial,1,2,0.5
+Spot_2870,Normal Epithelial,1,2,0.5
+Spot_2871,Cancer Epithelial,2,2,1.0
+Spot_2872,PVL,2,2,1.0
+Spot_2873,PVL,1,2,0.5
+Spot_2874,CAFs,1,2,0.5
+Spot_2875,Normal Epithelial,2,2,1.0
+Spot_2876,Cancer Epithelial,1,2,0.5
+Spot_2877,B-cells,1,2,0.5
+Spot_2878,Cancer Epithelial,1,2,0.5
+Spot_2879,Cancer Epithelial,1,2,0.5
+Spot_288,Normal Epithelial,1,1,1.0
+Spot_2880,Cancer Epithelial,2,2,1.0
+Spot_2881,Cancer Epithelial,1,2,0.5
+Spot_2882,Endothelial,2,2,1.0
+Spot_2883,Endothelial,1,2,0.5
+Spot_2884,B-cells,1,2,0.5
+Spot_2885,B-cells,1,2,0.5
+Spot_2886,B-cells,1,2,0.5
+Spot_2887,Endothelial,1,2,0.5
+Spot_2888,T-cells,2,2,1.0
+Spot_2889,Endothelial,1,2,0.5
+Spot_2890,Normal Epithelial,2,2,1.0
+Spot_2891,CAFs,2,2,1.0
+Spot_2892,T-cells,2,2,1.0
+Spot_2893,Cancer Epithelial,1,2,0.5
+Spot_2894,PVL,1,2,0.5
+Spot_2895,Normal Epithelial,1,2,0.5
+Spot_2896,T-cells,2,2,1.0
+Spot_2897,Myeloid,2,2,1.0
+Spot_2898,CAFs,1,2,0.5
+Spot_2899,PVL,1,2,0.5
+Spot_29,Endothelial,1,2,0.5
+Spot_290,Myeloid,1,1,1.0
+Spot_2900,Endothelial,1,2,0.5
+Spot_2901,B-cells,1,2,0.5
+Spot_2902,T-cells,2,2,1.0
+Spot_2903,Myeloid,1,2,0.5
+Spot_2904,Cancer Epithelial,1,2,0.5
+Spot_2905,Cancer Epithelial,2,2,1.0
+Spot_2906,B-cells,1,2,0.5
+Spot_2907,PVL,1,2,0.5
+Spot_2908,B-cells,1,2,0.5
+Spot_2909,B-cells,1,2,0.5
+Spot_2910,Endothelial,2,2,1.0
+Spot_2911,Endothelial,1,2,0.5
+Spot_2912,Endothelial,1,2,0.5
+Spot_2913,B-cells,1,2,0.5
+Spot_2914,PVL,1,2,0.5
+Spot_2915,Endothelial,1,2,0.5
+Spot_2916,Cancer Epithelial,1,2,0.5
+Spot_2917,B-cells,1,2,0.5
+Spot_2918,Cancer Epithelial,2,2,1.0
+Spot_2919,Myeloid,1,2,0.5
+Spot_292,Normal Epithelial,2,2,1.0
+Spot_2920,Myeloid,2,2,1.0
+Spot_2921,Plasmablasts,2,2,1.0
+Spot_2922,Cancer Epithelial,1,2,0.5
+Spot_2923,B-cells,1,2,0.5
+Spot_2924,Endothelial,1,2,0.5
+Spot_2925,B-cells,2,2,1.0
+Spot_2926,B-cells,1,2,0.5
+Spot_2927,Cancer Epithelial,1,2,0.5
+Spot_2928,Myeloid,2,2,1.0
+Spot_2929,Cancer Epithelial,1,2,0.5
+Spot_2930,Cancer Epithelial,2,2,1.0
+Spot_2931,B-cells,1,2,0.5
+Spot_2932,B-cells,1,2,0.5
+Spot_2933,B-cells,2,2,1.0
+Spot_2934,CAFs,1,2,0.5
+Spot_2935,Endothelial,1,2,0.5
+Spot_2936,CAFs,1,2,0.5
+Spot_2937,Normal Epithelial,1,2,0.5
+Spot_2938,Myeloid,1,2,0.5
+Spot_2939,Cancer Epithelial,1,2,0.5
+Spot_2940,Myeloid,1,2,0.5
+Spot_2941,Plasmablasts,2,2,1.0
+Spot_2942,T-cells,2,2,1.0
+Spot_2943,CAFs,1,2,0.5
+Spot_2944,Myeloid,1,2,0.5
+Spot_2945,Cancer Epithelial,1,2,0.5
+Spot_2946,Myeloid,1,2,0.5
+Spot_2947,Plasmablasts,2,2,1.0
+Spot_2948,CAFs,2,2,1.0
+Spot_2949,Plasmablasts,2,2,1.0
+Spot_2950,Endothelial,1,2,0.5
+Spot_2951,Plasmablasts,2,2,1.0
+Spot_2952,Cancer Epithelial,1,2,0.5
+Spot_2953,Plasmablasts,2,2,1.0
+Spot_2954,PVL,1,2,0.5
+Spot_2955,Cancer Epithelial,1,2,0.5
+Spot_2956,Plasmablasts,2,2,1.0
+Spot_2957,Plasmablasts,2,2,1.0
+Spot_2958,Plasmablasts,2,2,1.0
+Spot_2959,B-cells,1,2,0.5
+Spot_2960,B-cells,1,2,0.5
+Spot_2961,Plasmablasts,2,2,1.0
+Spot_2962,Plasmablasts,2,2,1.0
+Spot_2963,Plasmablasts,2,2,1.0
+Spot_2964,Plasmablasts,2,2,1.0
+Spot_2965,Plasmablasts,2,2,1.0
+Spot_2966,Plasmablasts,2,2,1.0
+Spot_2967,Plasmablasts,2,2,1.0
+Spot_2968,Plasmablasts,2,2,1.0
+Spot_2969,Endothelial,1,2,0.5
+Spot_2970,Myeloid,1,2,0.5
+Spot_2971,Endothelial,1,2,0.5
+Spot_2972,CAFs,1,2,0.5
+Spot_2973,Plasmablasts,2,2,1.0
+Spot_2974,Myeloid,1,2,0.5
+Spot_2975,PVL,2,2,1.0
+Spot_2976,Myeloid,1,2,0.5
+Spot_2977,B-cells,1,2,0.5
+Spot_2978,Myeloid,1,2,0.5
+Spot_2979,T-cells,2,2,1.0
+Spot_2980,Endothelial,1,2,0.5
+Spot_2984,Myeloid,2,2,1.0
+Spot_2985,Endothelial,2,2,1.0
+Spot_2987,Cancer Epithelial,1,1,1.0
+Spot_2988,Plasmablasts,1,1,1.0
+Spot_2994,Cancer Epithelial,1,2,0.5
+Spot_2995,Normal Epithelial,2,2,1.0
+Spot_2996,PVL,1,1,1.0
+Spot_2997,Cancer Epithelial,1,2,0.5
+Spot_2998,Normal Epithelial,2,2,1.0
+Spot_2999,Normal Epithelial,2,2,1.0
+Spot_3,PVL,2,2,1.0
+Spot_30,CAFs,1,2,0.5
+Spot_3000,CAFs,1,2,0.5
+Spot_3001,Normal Epithelial,1,2,0.5
+Spot_3002,CAFs,1,2,0.5
+Spot_3003,T-cells,2,2,1.0
+Spot_3004,Cancer Epithelial,2,2,1.0
+Spot_3005,Cancer Epithelial,1,2,0.5
+Spot_3006,CAFs,1,2,0.5
+Spot_3007,Normal Epithelial,2,2,1.0
+Spot_3008,Endothelial,1,2,0.5
+Spot_3009,B-cells,1,2,0.5
+Spot_3010,T-cells,2,2,1.0
+Spot_3011,PVL,1,2,0.5
+Spot_3012,B-cells,1,2,0.5
+Spot_3013,Endothelial,2,2,1.0
+Spot_3014,Cancer Epithelial,1,2,0.5
+Spot_3015,Cancer Epithelial,1,2,0.5
+Spot_3016,Endothelial,1,2,0.5
+Spot_3017,Endothelial,2,2,1.0
+Spot_3018,Myeloid,1,2,0.5
+Spot_3019,CAFs,1,2,0.5
+Spot_3020,Cancer Epithelial,1,2,0.5
+Spot_3021,B-cells,1,2,0.5
+Spot_3022,Normal Epithelial,1,2,0.5
+Spot_3023,B-cells,1,2,0.5
+Spot_3024,Normal Epithelial,1,2,0.5
+Spot_3025,PVL,1,2,0.5
+Spot_3026,CAFs,1,2,0.5
+Spot_3027,Endothelial,1,2,0.5
+Spot_3028,B-cells,1,2,0.5
+Spot_3029,B-cells,1,2,0.5
+Spot_3030,Myeloid,2,2,1.0
+Spot_3031,Endothelial,1,2,0.5
+Spot_3032,T-cells,2,2,1.0
+Spot_3033,Endothelial,1,2,0.5
+Spot_3034,B-cells,1,2,0.5
+Spot_3035,Cancer Epithelial,1,2,0.5
+Spot_3036,B-cells,1,2,0.5
+Spot_3037,Endothelial,1,2,0.5
+Spot_3038,CAFs,1,2,0.5
+Spot_3039,B-cells,2,2,1.0
+Spot_3040,T-cells,2,2,1.0
+Spot_3041,Endothelial,1,2,0.5
+Spot_3042,Cancer Epithelial,1,2,0.5
+Spot_3043,B-cells,1,2,0.5
+Spot_3044,Endothelial,2,2,1.0
+Spot_3045,T-cells,2,2,1.0
+Spot_3046,Cancer Epithelial,1,2,0.5
+Spot_3047,Endothelial,1,2,0.5
+Spot_3048,B-cells,1,2,0.5
+Spot_3049,CAFs,1,2,0.5
+Spot_3050,B-cells,1,2,0.5
+Spot_3051,Cancer Epithelial,1,2,0.5
+Spot_3052,CAFs,1,2,0.5
+Spot_3053,Endothelial,2,2,1.0
+Spot_3054,B-cells,1,2,0.5
+Spot_3055,B-cells,2,2,1.0
+Spot_3056,Myeloid,1,2,0.5
+Spot_3057,B-cells,1,2,0.5
+Spot_3058,Endothelial,1,2,0.5
+Spot_3059,T-cells,2,2,1.0
+Spot_3060,B-cells,1,2,0.5
+Spot_3061,B-cells,1,2,0.5
+Spot_3062,B-cells,1,2,0.5
+Spot_3063,B-cells,1,2,0.5
+Spot_3064,CAFs,1,2,0.5
+Spot_3065,Myeloid,1,2,0.5
+Spot_3066,B-cells,2,2,1.0
+Spot_3067,T-cells,2,2,1.0
+Spot_3068,Cancer Epithelial,1,2,0.5
+Spot_3069,CAFs,1,2,0.5
+Spot_3070,Endothelial,1,2,0.5
+Spot_3071,CAFs,1,2,0.5
+Spot_3072,Endothelial,1,2,0.5
+Spot_3073,Plasmablasts,2,2,1.0
+Spot_3074,Endothelial,1,2,0.5
+Spot_3075,PVL,2,2,1.0
+Spot_3076,B-cells,1,2,0.5
+Spot_3077,CAFs,1,2,0.5
+Spot_3078,B-cells,1,2,0.5
+Spot_3079,T-cells,2,2,1.0
+Spot_308,CAFs,1,2,0.5
+Spot_3080,Myeloid,1,2,0.5
+Spot_3081,Plasmablasts,1,2,0.5
+Spot_3082,Endothelial,1,2,0.5
+Spot_3083,Plasmablasts,2,2,1.0
+Spot_3084,PVL,1,2,0.5
+Spot_3085,Cancer Epithelial,1,2,0.5
+Spot_3086,PVL,2,2,1.0
+Spot_3087,Myeloid,2,2,1.0
+Spot_3088,B-cells,1,1,1.0
+Spot_3089,CAFs,1,2,0.5
+Spot_309,PVL,2,2,1.0
+Spot_3090,Plasmablasts,2,2,1.0
+Spot_3091,Plasmablasts,2,2,1.0
+Spot_3092,Plasmablasts,2,2,1.0
+Spot_3093,PVL,1,2,0.5
+Spot_3094,Plasmablasts,2,2,1.0
+Spot_3095,Plasmablasts,2,2,1.0
+Spot_3096,T-cells,2,2,1.0
+Spot_3097,Plasmablasts,1,2,0.5
+Spot_3098,PVL,2,2,1.0
+Spot_3099,Myeloid,1,2,0.5
+Spot_31,Normal Epithelial,1,2,0.5
+Spot_310,CAFs,1,2,0.5
+Spot_3100,B-cells,1,2,0.5
+Spot_3101,CAFs,1,2,0.5
+Spot_3102,Myeloid,2,2,1.0
+Spot_3103,PVL,1,2,0.5
+Spot_3104,Endothelial,1,2,0.5
+Spot_3105,Plasmablasts,2,2,1.0
+Spot_3106,Myeloid,2,2,1.0
+Spot_3107,Myeloid,2,2,1.0
+Spot_3108,PVL,2,2,1.0
+Spot_3109,Cancer Epithelial,1,1,1.0
+Spot_311,Cancer Epithelial,1,2,0.5
+Spot_3110,Endothelial,2,2,1.0
+Spot_3112,Myeloid,1,1,1.0
+Spot_3116,CAFs,1,1,1.0
+Spot_312,CAFs,1,2,0.5
+Spot_313,PVL,2,2,1.0
+Spot_3130,Cancer Epithelial,1,1,1.0
+Spot_3134,Normal Epithelial,2,2,1.0
+Spot_3136,CAFs,1,2,0.5
+Spot_3138,Myeloid,1,2,0.5
+Spot_3139,Endothelial,1,2,0.5
+Spot_314,Cancer Epithelial,1,2,0.5
+Spot_3140,B-cells,2,2,1.0
+Spot_3141,PVL,1,2,0.5
+Spot_3142,T-cells,2,2,1.0
+Spot_3143,Endothelial,1,2,0.5
+Spot_3144,T-cells,2,2,1.0
+Spot_3145,Endothelial,1,2,0.5
+Spot_3146,Endothelial,1,2,0.5
+Spot_3147,B-cells,1,2,0.5
+Spot_3148,Cancer Epithelial,2,2,1.0
+Spot_3149,Endothelial,2,2,1.0
+Spot_315,Cancer Epithelial,1,2,0.5
+Spot_3150,Myeloid,1,2,0.5
+Spot_3151,B-cells,1,2,0.5
+Spot_3152,B-cells,1,2,0.5
+Spot_3153,B-cells,1,2,0.5
+Spot_3154,Endothelial,1,2,0.5
+Spot_3155,Cancer Epithelial,2,2,1.0
+Spot_3156,Cancer Epithelial,1,2,0.5
+Spot_3157,Cancer Epithelial,1,2,0.5
+Spot_3158,Cancer Epithelial,1,2,0.5
+Spot_3159,CAFs,1,2,0.5
+Spot_316,Normal Epithelial,1,2,0.5
+Spot_3160,Endothelial,1,2,0.5
+Spot_3161,T-cells,2,2,1.0
+Spot_3162,B-cells,2,2,1.0
+Spot_3163,B-cells,2,2,1.0
+Spot_3164,B-cells,2,2,1.0
+Spot_3165,Cancer Epithelial,2,2,1.0
+Spot_3166,CAFs,2,2,1.0
+Spot_3167,T-cells,2,2,1.0
+Spot_3168,Cancer Epithelial,1,2,0.5
+Spot_3169,B-cells,1,2,0.5
+Spot_317,CAFs,1,2,0.5
+Spot_3170,CAFs,1,2,0.5
+Spot_3171,T-cells,2,2,1.0
+Spot_3172,B-cells,1,2,0.5
+Spot_3173,Cancer Epithelial,1,2,0.5
+Spot_3174,B-cells,1,2,0.5
+Spot_3175,Cancer Epithelial,2,2,1.0
+Spot_3176,B-cells,1,2,0.5
+Spot_3177,T-cells,2,2,1.0
+Spot_3178,B-cells,1,2,0.5
+Spot_3179,B-cells,1,2,0.5
+Spot_318,PVL,2,2,1.0
+Spot_3180,Cancer Epithelial,2,2,1.0
+Spot_3181,B-cells,1,2,0.5
+Spot_3182,Myeloid,1,2,0.5
+Spot_3183,Endothelial,1,2,0.5
+Spot_3184,Endothelial,1,2,0.5
+Spot_3185,PVL,1,2,0.5
+Spot_3186,B-cells,2,2,1.0
+Spot_3187,B-cells,1,2,0.5
+Spot_3188,Cancer Epithelial,1,2,0.5
+Spot_3189,Cancer Epithelial,1,2,0.5
+Spot_319,Normal Epithelial,1,2,0.5
+Spot_3190,Cancer Epithelial,1,2,0.5
+Spot_3191,Cancer Epithelial,1,2,0.5
+Spot_3192,B-cells,2,2,1.0
+Spot_3193,B-cells,1,2,0.5
+Spot_3194,Myeloid,2,2,1.0
+Spot_3195,PVL,2,2,1.0
+Spot_3196,B-cells,1,2,0.5
+Spot_3197,B-cells,1,2,0.5
+Spot_3198,B-cells,1,2,0.5
+Spot_3199,T-cells,2,2,1.0
+Spot_32,Endothelial,1,2,0.5
+Spot_320,Endothelial,1,2,0.5
+Spot_3200,Myeloid,1,2,0.5
+Spot_3201,B-cells,2,2,1.0
+Spot_3202,Plasmablasts,2,2,1.0
+Spot_3203,Cancer Epithelial,1,2,0.5
+Spot_3204,Plasmablasts,1,2,0.5
+Spot_3205,Plasmablasts,2,2,1.0
+Spot_3206,Plasmablasts,2,2,1.0
+Spot_3207,B-cells,1,2,0.5
+Spot_3208,Myeloid,2,2,1.0
+Spot_3209,Endothelial,1,2,0.5
+Spot_321,Cancer Epithelial,1,2,0.5
+Spot_3210,PVL,2,2,1.0
+Spot_3213,CAFs,1,2,0.5
+Spot_3215,Plasmablasts,2,2,1.0
+Spot_3216,Myeloid,1,2,0.5
+Spot_3218,Myeloid,1,2,0.5
+Spot_3219,Endothelial,1,2,0.5
+Spot_322,Cancer Epithelial,1,2,0.5
+Spot_3220,B-cells,1,1,1.0
+Spot_3221,Cancer Epithelial,1,2,0.5
+Spot_3222,Plasmablasts,1,2,0.5
+Spot_3223,PVL,1,2,0.5
+Spot_3224,Myeloid,2,2,1.0
+Spot_3225,CAFs,1,2,0.5
+Spot_3226,PVL,1,2,0.5
+Spot_3227,Plasmablasts,2,2,1.0
+Spot_3229,PVL,1,1,1.0
+Spot_323,Cancer Epithelial,2,2,1.0
+Spot_3231,Myeloid,1,2,0.5
+Spot_3232,Plasmablasts,2,2,1.0
+Spot_3233,B-cells,1,2,0.5
+Spot_3235,PVL,1,1,1.0
+Spot_3236,CAFs,1,2,0.5
+Spot_3237,Myeloid,1,1,1.0
+Spot_3239,Plasmablasts,1,1,1.0
+Spot_324,Normal Epithelial,1,2,0.5
+Spot_3240,Plasmablasts,2,2,1.0
+Spot_3244,Myeloid,1,2,0.5
+Spot_3247,Myeloid,2,2,1.0
+Spot_325,CAFs,2,2,1.0
+Spot_3251,Normal Epithelial,2,2,1.0
+Spot_3254,B-cells,1,2,0.5
+Spot_3255,Normal Epithelial,2,2,1.0
+Spot_3256,Myeloid,1,2,0.5
+Spot_3258,PVL,2,2,1.0
+Spot_326,Cancer Epithelial,1,2,0.5
+Spot_3261,Cancer Epithelial,1,1,1.0
+Spot_3262,CAFs,1,1,1.0
+Spot_3263,Cancer Epithelial,1,1,1.0
+Spot_3264,Cancer Epithelial,2,2,1.0
+Spot_3265,T-cells,1,1,1.0
+Spot_3266,Normal Epithelial,1,1,1.0
+Spot_3267,Normal Epithelial,1,1,1.0
+Spot_3269,T-cells,1,1,1.0
+Spot_327,CAFs,1,2,0.5
+Spot_3270,B-cells,1,2,0.5
+Spot_3271,B-cells,1,2,0.5
+Spot_3272,Normal Epithelial,2,2,1.0
+Spot_3273,B-cells,1,2,0.5
+Spot_3274,T-cells,1,1,1.0
+Spot_3275,Myeloid,1,2,0.5
+Spot_3276,Endothelial,1,2,0.5
+Spot_3277,Myeloid,1,2,0.5
+Spot_3278,B-cells,1,2,0.5
+Spot_3279,Myeloid,1,2,0.5
+Spot_328,CAFs,2,2,1.0
+Spot_3280,Cancer Epithelial,1,2,0.5
+Spot_3281,Myeloid,2,2,1.0
+Spot_3282,Cancer Epithelial,1,2,0.5
+Spot_3283,CAFs,1,2,0.5
+Spot_3284,PVL,2,2,1.0
+Spot_3285,Endothelial,1,2,0.5
+Spot_3286,Endothelial,1,2,0.5
+Spot_3287,Cancer Epithelial,1,2,0.5
+Spot_3288,Cancer Epithelial,1,2,0.5
+Spot_3289,Cancer Epithelial,1,2,0.5
+Spot_329,Cancer Epithelial,1,2,0.5
+Spot_3290,Normal Epithelial,2,2,1.0
+Spot_3291,Endothelial,1,2,0.5
+Spot_3292,B-cells,1,2,0.5
+Spot_3293,Cancer Epithelial,1,2,0.5
+Spot_3294,Cancer Epithelial,1,2,0.5
+Spot_3295,Normal Epithelial,2,2,1.0
+Spot_3296,B-cells,2,2,1.0
+Spot_3297,Endothelial,1,2,0.5
+Spot_3298,T-cells,2,2,1.0
+Spot_3299,Cancer Epithelial,1,2,0.5
+Spot_33,PVL,2,2,1.0
+Spot_330,Normal Epithelial,1,2,0.5
+Spot_3300,Cancer Epithelial,1,2,0.5
+Spot_3301,B-cells,1,2,0.5
+Spot_3302,Normal Epithelial,1,2,0.5
+Spot_3303,B-cells,1,2,0.5
+Spot_3304,Normal Epithelial,1,2,0.5
+Spot_3305,B-cells,1,2,0.5
+Spot_3306,B-cells,2,2,1.0
+Spot_3307,Cancer Epithelial,1,2,0.5
+Spot_3308,Myeloid,1,2,0.5
+Spot_3309,B-cells,1,2,0.5
+Spot_331,CAFs,1,2,0.5
+Spot_3310,Endothelial,1,2,0.5
+Spot_3311,B-cells,2,2,1.0
+Spot_3312,Myeloid,1,2,0.5
+Spot_3313,Endothelial,1,2,0.5
+Spot_3314,Cancer Epithelial,1,2,0.5
+Spot_3315,Myeloid,1,2,0.5
+Spot_3316,B-cells,1,2,0.5
+Spot_3317,Cancer Epithelial,1,2,0.5
+Spot_3318,B-cells,1,2,0.5
+Spot_3319,B-cells,1,2,0.5
+Spot_332,Normal Epithelial,1,2,0.5
+Spot_3320,Cancer Epithelial,1,2,0.5
+Spot_3321,Plasmablasts,2,2,1.0
+Spot_3322,B-cells,2,2,1.0
+Spot_3323,Normal Epithelial,1,2,0.5
+Spot_3324,Plasmablasts,2,2,1.0
+Spot_3325,Plasmablasts,2,2,1.0
+Spot_3326,Plasmablasts,2,2,1.0
+Spot_3327,Plasmablasts,2,2,1.0
+Spot_3328,Myeloid,1,2,0.5
+Spot_3329,Plasmablasts,2,2,1.0
+Spot_333,Normal Epithelial,2,2,1.0
+Spot_3330,Plasmablasts,2,2,1.0
+Spot_3331,Endothelial,2,2,1.0
+Spot_3332,Endothelial,2,2,1.0
+Spot_3333,Endothelial,2,2,1.0
+Spot_3335,Endothelial,1,2,0.5
+Spot_3336,B-cells,1,2,0.5
+Spot_3337,PVL,1,2,0.5
+Spot_334,Normal Epithelial,2,2,1.0
+Spot_3340,Plasmablasts,2,2,1.0
+Spot_3341,CAFs,1,1,1.0
+Spot_3343,CAFs,1,2,0.5
+Spot_3344,T-cells,2,2,1.0
+Spot_3345,Myeloid,2,2,1.0
+Spot_3346,CAFs,1,1,1.0
+Spot_3347,T-cells,1,1,1.0
+Spot_3348,B-cells,1,2,0.5
+Spot_3349,B-cells,1,2,0.5
+Spot_335,Normal Epithelial,1,2,0.5
+Spot_3350,Myeloid,1,2,0.5
+Spot_3351,Plasmablasts,1,1,1.0
+Spot_3352,Myeloid,2,2,1.0
+Spot_3353,Endothelial,2,2,1.0
+Spot_3354,Plasmablasts,1,1,1.0
+Spot_3355,Plasmablasts,2,2,1.0
+Spot_3356,Myeloid,1,1,1.0
+Spot_336,CAFs,1,2,0.5
+Spot_3360,CAFs,1,1,1.0
+Spot_3361,Plasmablasts,1,1,1.0
+Spot_3363,Plasmablasts,2,2,1.0
+Spot_3364,T-cells,1,1,1.0
+Spot_3365,Plasmablasts,2,2,1.0
+Spot_3366,CAFs,1,2,0.5
+Spot_3368,Myeloid,1,1,1.0
+Spot_3369,PVL,2,2,1.0
+Spot_337,CAFs,1,2,0.5
+Spot_338,CAFs,1,2,0.5
+Spot_3380,Normal Epithelial,1,1,1.0
+Spot_3389,Normal Epithelial,1,2,0.5
+Spot_339,Cancer Epithelial,1,2,0.5
+Spot_3391,CAFs,1,1,1.0
+Spot_3395,PVL,2,2,1.0
+Spot_3397,B-cells,1,2,0.5
+Spot_3398,B-cells,1,2,0.5
+Spot_3399,B-cells,2,2,1.0
+Spot_34,Endothelial,2,2,1.0
+Spot_340,Normal Epithelial,2,2,1.0
+Spot_3400,Normal Epithelial,2,2,1.0
+Spot_3402,Endothelial,1,2,0.5
+Spot_3404,Endothelial,2,2,1.0
+Spot_3405,B-cells,1,1,1.0
+Spot_3406,B-cells,1,1,1.0
+Spot_3407,Normal Epithelial,1,1,1.0
+Spot_3409,Endothelial,2,2,1.0
+Spot_341,CAFs,2,2,1.0
+Spot_3410,T-cells,2,2,1.0
+Spot_3411,Myeloid,2,2,1.0
+Spot_3412,Myeloid,2,2,1.0
+Spot_3413,Endothelial,1,2,0.5
+Spot_3414,Myeloid,1,2,0.5
+Spot_3415,B-cells,1,2,0.5
+Spot_3416,B-cells,1,2,0.5
+Spot_3417,B-cells,1,2,0.5
+Spot_3418,Endothelial,1,2,0.5
+Spot_3419,PVL,1,2,0.5
+Spot_342,Cancer Epithelial,1,2,0.5
+Spot_3420,Myeloid,2,2,1.0
+Spot_3421,B-cells,1,2,0.5
+Spot_3422,B-cells,1,2,0.5
+Spot_3423,B-cells,1,2,0.5
+Spot_3424,Myeloid,2,2,1.0
+Spot_3425,B-cells,1,2,0.5
+Spot_3426,B-cells,1,2,0.5
+Spot_3427,B-cells,1,2,0.5
+Spot_3428,B-cells,1,2,0.5
+Spot_3429,B-cells,1,2,0.5
+Spot_343,CAFs,1,2,0.5
+Spot_3430,B-cells,1,2,0.5
+Spot_3431,Cancer Epithelial,1,2,0.5
+Spot_3432,Myeloid,1,2,0.5
+Spot_3433,T-cells,2,2,1.0
+Spot_3434,T-cells,2,2,1.0
+Spot_3435,Cancer Epithelial,1,2,0.5
+Spot_3436,Endothelial,1,2,0.5
+Spot_3437,B-cells,1,2,0.5
+Spot_3438,B-cells,2,2,1.0
+Spot_3439,B-cells,1,2,0.5
+Spot_344,PVL,2,2,1.0
+Spot_3440,B-cells,2,2,1.0
+Spot_3441,Myeloid,1,2,0.5
+Spot_3442,B-cells,2,2,1.0
+Spot_3443,B-cells,1,2,0.5
+Spot_3444,Myeloid,2,2,1.0
+Spot_3445,Cancer Epithelial,2,2,1.0
+Spot_3446,B-cells,1,2,0.5
+Spot_3447,Endothelial,1,2,0.5
+Spot_3448,CAFs,1,2,0.5
+Spot_3449,B-cells,2,2,1.0
+Spot_345,CAFs,2,2,1.0
+Spot_3450,Endothelial,1,2,0.5
+Spot_3451,B-cells,2,2,1.0
+Spot_3452,Myeloid,1,2,0.5
+Spot_3453,Plasmablasts,2,2,1.0
+Spot_3454,Endothelial,1,2,0.5
+Spot_3455,B-cells,2,2,1.0
+Spot_3456,Myeloid,1,2,0.5
+Spot_3457,Plasmablasts,1,2,0.5
+Spot_3458,Cancer Epithelial,1,2,0.5
+Spot_3459,PVL,2,2,1.0
+Spot_346,CAFs,2,2,1.0
+Spot_3460,Plasmablasts,1,1,1.0
+Spot_3461,PVL,1,1,1.0
+Spot_3464,Myeloid,2,2,1.0
+Spot_3466,Plasmablasts,1,1,1.0
+Spot_347,Cancer Epithelial,2,2,1.0
+Spot_3471,Plasmablasts,1,1,1.0
+Spot_3473,B-cells,2,2,1.0
+Spot_3474,PVL,2,2,1.0
+Spot_3476,Plasmablasts,2,2,1.0
+Spot_3477,B-cells,2,2,1.0
+Spot_3478,Plasmablasts,1,1,1.0
+Spot_3479,Plasmablasts,1,1,1.0
+Spot_348,CAFs,1,2,0.5
+Spot_3480,Myeloid,1,1,1.0
+Spot_3481,T-cells,1,1,1.0
+Spot_3482,Myeloid,1,2,0.5
+Spot_3483,B-cells,1,2,0.5
+Spot_3484,Plasmablasts,1,1,1.0
+Spot_349,CAFs,1,2,0.5
+Spot_3491,B-cells,1,1,1.0
+Spot_3494,Plasmablasts,1,1,1.0
+Spot_3496,Plasmablasts,2,2,1.0
+Spot_35,CAFs,1,2,0.5
+Spot_350,CAFs,2,2,1.0
+Spot_351,Cancer Epithelial,2,2,1.0
+Spot_352,CAFs,2,2,1.0
+Spot_3523,T-cells,1,1,1.0
+Spot_3524,Normal Epithelial,2,2,1.0
+Spot_3526,Myeloid,2,2,1.0
+Spot_3527,PVL,2,2,1.0
+Spot_3528,B-cells,1,2,0.5
+Spot_353,Cancer Epithelial,2,2,1.0
+Spot_3539,Myeloid,1,1,1.0
+Spot_354,Cancer Epithelial,2,2,1.0
+Spot_3544,Myeloid,1,1,1.0
+Spot_3546,T-cells,2,2,1.0
+Spot_3547,PVL,2,2,1.0
+Spot_3549,B-cells,1,2,0.5
+Spot_355,Cancer Epithelial,2,2,1.0
+Spot_3550,PVL,2,2,1.0
+Spot_3551,B-cells,1,2,0.5
+Spot_3553,B-cells,1,2,0.5
+Spot_3555,Myeloid,1,2,0.5
+Spot_3556,Cancer Epithelial,2,2,1.0
+Spot_3557,B-cells,1,2,0.5
+Spot_3558,B-cells,1,2,0.5
+Spot_3559,Cancer Epithelial,2,2,1.0
+Spot_356,Cancer Epithelial,2,2,1.0
+Spot_3560,Endothelial,1,2,0.5
+Spot_3561,Endothelial,2,2,1.0
+Spot_3562,Cancer Epithelial,1,2,0.5
+Spot_3563,B-cells,1,2,0.5
+Spot_3564,Plasmablasts,2,2,1.0
+Spot_3565,Cancer Epithelial,1,2,0.5
+Spot_3566,CAFs,2,2,1.0
+Spot_3567,B-cells,1,2,0.5
+Spot_3569,Cancer Epithelial,1,2,0.5
+Spot_357,CAFs,1,2,0.5
+Spot_3571,CAFs,1,2,0.5
+Spot_3573,T-cells,2,2,1.0
+Spot_3575,Endothelial,1,2,0.5
+Spot_3576,Endothelial,1,2,0.5
+Spot_3577,T-cells,1,1,1.0
+Spot_3578,B-cells,1,2,0.5
+Spot_3579,T-cells,1,1,1.0
+Spot_358,CAFs,2,2,1.0
+Spot_3581,CAFs,1,2,0.5
+Spot_3584,CAFs,1,1,1.0
+Spot_3585,B-cells,1,1,1.0
+Spot_3586,CAFs,1,1,1.0
+Spot_3587,Endothelial,1,2,0.5
+Spot_3588,Myeloid,2,2,1.0
+Spot_3589,Plasmablasts,2,2,1.0
+Spot_359,CAFs,2,2,1.0
+Spot_3592,Myeloid,1,2,0.5
+Spot_3594,Plasmablasts,1,1,1.0
+Spot_3595,CAFs,1,1,1.0
+Spot_3599,CAFs,2,2,1.0
+Spot_36,Cancer Epithelial,1,2,0.5
+Spot_360,Cancer Epithelial,2,2,1.0
+Spot_3603,B-cells,1,2,0.5
+Spot_361,Normal Epithelial,2,2,1.0
+Spot_3611,Plasmablasts,1,1,1.0
+Spot_3613,Plasmablasts,1,1,1.0
+Spot_3614,CAFs,1,1,1.0
+Spot_3618,T-cells,1,1,1.0
+Spot_3619,Plasmablasts,2,2,1.0
+Spot_362,Cancer Epithelial,1,2,0.5
+Spot_3620,T-cells,1,1,1.0
+Spot_3622,T-cells,1,1,1.0
+Spot_3623,Plasmablasts,1,1,1.0
+Spot_3626,Plasmablasts,1,1,1.0
+Spot_363,CAFs,1,2,0.5
+Spot_364,Cancer Epithelial,2,2,1.0
+Spot_3642,PVL,2,2,1.0
+Spot_365,CAFs,2,2,1.0
+Spot_3650,Normal Epithelial,1,1,1.0
+Spot_3651,PVL,2,2,1.0
+Spot_3655,B-cells,1,2,0.5
+Spot_3659,B-cells,2,2,1.0
+Spot_366,CAFs,1,2,0.5
+Spot_3661,CAFs,1,2,0.5
+Spot_3665,Endothelial,2,2,1.0
+Spot_3667,Endothelial,1,2,0.5
+Spot_367,CAFs,1,2,0.5
+Spot_3677,PVL,1,1,1.0
+Spot_3678,Endothelial,1,2,0.5
+Spot_3679,B-cells,1,1,1.0
+Spot_368,PVL,2,2,1.0
+Spot_3680,Cancer Epithelial,1,1,1.0
+Spot_3681,Myeloid,2,2,1.0
+Spot_3682,Endothelial,2,2,1.0
+Spot_3686,Endothelial,1,2,0.5
+Spot_3687,T-cells,2,2,1.0
+Spot_369,Endothelial,1,2,0.5
+Spot_3690,Myeloid,1,2,0.5
+Spot_3691,CAFs,2,2,1.0
+Spot_3692,CAFs,1,1,1.0
+Spot_3693,CAFs,1,1,1.0
+Spot_3699,PVL,2,2,1.0
+Spot_37,CAFs,1,2,0.5
+Spot_370,Normal Epithelial,2,2,1.0
+Spot_3700,Plasmablasts,2,2,1.0
+Spot_3701,Cancer Epithelial,1,2,0.5
+Spot_3702,CAFs,1,2,0.5
+Spot_3703,B-cells,1,1,1.0
+Spot_3704,B-cells,1,2,0.5
+Spot_3705,B-cells,1,2,0.5
+Spot_3706,PVL,1,1,1.0
+Spot_371,CAFs,2,2,1.0
+Spot_3710,CAFs,1,2,0.5
+Spot_3713,CAFs,1,1,1.0
+Spot_3715,CAFs,1,2,0.5
+Spot_372,CAFs,1,2,0.5
+Spot_3721,B-cells,1,1,1.0
+Spot_373,B-cells,1,2,0.5
+Spot_374,Endothelial,2,2,1.0
+Spot_3740,Plasmablasts,1,1,1.0
+Spot_3743,Plasmablasts,1,1,1.0
+Spot_3745,T-cells,1,1,1.0
+Spot_3749,Plasmablasts,1,1,1.0
+Spot_375,CAFs,1,2,0.5
+Spot_3752,Plasmablasts,2,2,1.0
+Spot_3755,Plasmablasts,1,1,1.0
+Spot_376,Myeloid,2,2,1.0
+Spot_377,Normal Epithelial,1,2,0.5
+Spot_3771,Myeloid,2,2,1.0
+Spot_3772,CAFs,1,2,0.5
+Spot_3773,CAFs,1,1,1.0
+Spot_378,B-cells,1,2,0.5
+Spot_379,PVL,1,2,0.5
+Spot_3790,Myeloid,1,1,1.0
+Spot_3795,Endothelial,1,1,1.0
+Spot_3796,T-cells,1,1,1.0
+Spot_3798,CAFs,1,1,1.0
+Spot_3799,B-cells,2,2,1.0
+Spot_38,Cancer Epithelial,1,2,0.5
+Spot_380,Cancer Epithelial,1,2,0.5
+Spot_3802,CAFs,1,1,1.0
+Spot_3807,T-cells,2,2,1.0
+Spot_381,CAFs,1,2,0.5
+Spot_3812,Endothelial,1,1,1.0
+Spot_3814,CAFs,1,2,0.5
+Spot_3815,Myeloid,2,2,1.0
+Spot_3816,T-cells,2,2,1.0
+Spot_3817,Myeloid,2,2,1.0
+Spot_3819,T-cells,2,2,1.0
+Spot_382,CAFs,1,2,0.5
+Spot_3821,B-cells,1,2,0.5
+Spot_3824,PVL,2,2,1.0
+Spot_3825,Normal Epithelial,2,2,1.0
+Spot_3827,Cancer Epithelial,1,2,0.5
+Spot_3828,Myeloid,1,1,1.0
+Spot_383,Cancer Epithelial,1,2,0.5
+Spot_3834,B-cells,2,2,1.0
+Spot_3835,Myeloid,1,1,1.0
+Spot_3837,B-cells,1,1,1.0
+Spot_3838,Endothelial,1,1,1.0
+Spot_384,B-cells,1,2,0.5
+Spot_3845,B-cells,2,2,1.0
+Spot_3849,Endothelial,1,2,0.5
+Spot_385,PVL,2,2,1.0
+Spot_3852,B-cells,1,1,1.0
+Spot_386,B-cells,1,2,0.5
+Spot_387,Cancer Epithelial,2,2,1.0
+Spot_388,Endothelial,1,2,0.5
+Spot_389,Endothelial,1,2,0.5
+Spot_39,Normal Epithelial,2,2,1.0
+Spot_390,Cancer Epithelial,1,2,0.5
+Spot_391,Endothelial,1,2,0.5
+Spot_3911,T-cells,1,1,1.0
+Spot_392,Cancer Epithelial,1,2,0.5
+Spot_3922,Myeloid,1,2,0.5
+Spot_3928,T-cells,1,1,1.0
+Spot_393,CAFs,1,2,0.5
+Spot_3930,B-cells,2,2,1.0
+Spot_3933,Myeloid,2,2,1.0
+Spot_3937,B-cells,1,1,1.0
+Spot_394,Cancer Epithelial,1,2,0.5
+Spot_3941,CAFs,2,2,1.0
+Spot_3945,Myeloid,1,1,1.0
+Spot_395,Cancer Epithelial,1,2,0.5
+Spot_3951,CAFs,1,1,1.0
+Spot_3955,B-cells,1,1,1.0
+Spot_3959,B-cells,1,2,0.5
+Spot_396,Cancer Epithelial,2,2,1.0
+Spot_3960,B-cells,2,2,1.0
+Spot_3961,T-cells,2,2,1.0
+Spot_397,CAFs,2,2,1.0
+Spot_398,CAFs,1,2,0.5
+Spot_399,CAFs,2,2,1.0
+Spot_3992,Myeloid,1,1,1.0
+Spot_3997,Plasmablasts,2,2,1.0
+Spot_4,CAFs,1,2,0.5
+Spot_40,Normal Epithelial,2,2,1.0
+Spot_400,CAFs,1,2,0.5
+Spot_4007,Plasmablasts,1,1,1.0
+Spot_401,CAFs,1,2,0.5
+Spot_402,Cancer Epithelial,1,2,0.5
+Spot_403,CAFs,2,2,1.0
+Spot_404,Normal Epithelial,1,2,0.5
+Spot_405,Cancer Epithelial,1,1,1.0
+Spot_4066,B-cells,1,1,1.0
+Spot_407,T-cells,1,1,1.0
+Spot_4074,Cancer Epithelial,1,1,1.0
+Spot_4085,PVL,1,2,0.5
+Spot_4087,Endothelial,1,1,1.0
+Spot_41,Endothelial,1,2,0.5
+Spot_410,Cancer Epithelial,2,2,1.0
+Spot_4102,T-cells,2,2,1.0
+Spot_413,Myeloid,1,2,0.5
+Spot_414,PVL,2,2,1.0
+Spot_417,CAFs,1,2,0.5
+Spot_4177,T-cells,2,2,1.0
+Spot_418,Cancer Epithelial,1,2,0.5
+Spot_42,Cancer Epithelial,2,2,1.0
+Spot_4200,Myeloid,2,2,1.0
+Spot_4202,Endothelial,2,2,1.0
+Spot_4206,T-cells,1,1,1.0
+Spot_4220,B-cells,2,2,1.0
+Spot_4224,T-cells,2,2,1.0
+Spot_4229,Cancer Epithelial,1,2,0.5
+Spot_4242,Plasmablasts,1,1,1.0
+Spot_4252,Plasmablasts,1,1,1.0
+Spot_43,Endothelial,1,2,0.5
+Spot_4323,PVL,1,1,1.0
+Spot_4325,PVL,2,2,1.0
+Spot_4328,T-cells,2,2,1.0
+Spot_4332,Plasmablasts,1,1,1.0
+Spot_4334,Cancer Epithelial,1,2,0.5
+Spot_4335,PVL,1,1,1.0
+Spot_4342,PVL,1,1,1.0
+Spot_4345,Myeloid,1,1,1.0
+Spot_436,CAFs,2,2,1.0
+Spot_437,Cancer Epithelial,1,2,0.5
+Spot_438,Cancer Epithelial,1,2,0.5
+Spot_439,CAFs,2,2,1.0
+Spot_44,Cancer Epithelial,1,2,0.5
+Spot_440,CAFs,2,2,1.0
+Spot_441,Cancer Epithelial,1,2,0.5
+Spot_442,Endothelial,2,2,1.0
+Spot_443,Normal Epithelial,2,2,1.0
+Spot_444,PVL,2,2,1.0
+Spot_4448,PVL,1,1,1.0
+Spot_445,Cancer Epithelial,1,2,0.5
+Spot_4451,PVL,1,1,1.0
+Spot_4454,Myeloid,1,2,0.5
+Spot_4456,B-cells,2,2,1.0
+Spot_4459,Plasmablasts,2,2,1.0
+Spot_446,Cancer Epithelial,1,2,0.5
+Spot_4465,PVL,2,2,1.0
+Spot_447,Endothelial,1,2,0.5
+Spot_4470,B-cells,1,2,0.5
+Spot_448,Cancer Epithelial,1,2,0.5
+Spot_4483,Myeloid,1,1,1.0
+Spot_449,CAFs,1,2,0.5
+Spot_45,Normal Epithelial,1,2,0.5
+Spot_450,Normal Epithelial,2,2,1.0
+Spot_4506,Endothelial,1,1,1.0
+Spot_451,CAFs,1,2,0.5
+Spot_452,PVL,2,2,1.0
+Spot_453,Normal Epithelial,2,2,1.0
+Spot_454,Normal Epithelial,1,2,0.5
+Spot_455,PVL,2,2,1.0
+Spot_456,CAFs,2,2,1.0
+Spot_457,Cancer Epithelial,1,2,0.5
+Spot_4575,Normal Epithelial,1,2,0.5
+Spot_4577,CAFs,1,1,1.0
+Spot_458,Normal Epithelial,2,2,1.0
+Spot_459,Cancer Epithelial,1,2,0.5
+Spot_46,Cancer Epithelial,1,2,0.5
+Spot_460,Normal Epithelial,2,2,1.0
+Spot_4604,Cancer Epithelial,1,2,0.5
+Spot_4605,Plasmablasts,2,2,1.0
+Spot_461,CAFs,1,2,0.5
+Spot_462,Normal Epithelial,2,2,1.0
+Spot_463,CAFs,2,2,1.0
+Spot_464,CAFs,2,2,1.0
+Spot_465,CAFs,1,2,0.5
+Spot_466,Normal Epithelial,2,2,1.0
+Spot_467,Normal Epithelial,2,2,1.0
+Spot_468,Normal Epithelial,2,2,1.0
+Spot_469,CAFs,1,2,0.5
+Spot_47,Normal Epithelial,2,2,1.0
+Spot_470,CAFs,1,2,0.5
+Spot_471,Normal Epithelial,2,2,1.0
+Spot_472,CAFs,1,2,0.5
+Spot_473,CAFs,2,2,1.0
+Spot_474,Cancer Epithelial,1,2,0.5
+Spot_475,CAFs,1,2,0.5
+Spot_476,CAFs,2,2,1.0
+Spot_477,Cancer Epithelial,2,2,1.0
+Spot_478,Cancer Epithelial,2,2,1.0
+Spot_479,CAFs,2,2,1.0
+Spot_48,B-cells,1,2,0.5
+Spot_480,CAFs,1,2,0.5
+Spot_481,Cancer Epithelial,2,2,1.0
+Spot_482,Cancer Epithelial,2,2,1.0
+Spot_483,CAFs,1,2,0.5
+Spot_484,Cancer Epithelial,2,2,1.0
+Spot_485,Cancer Epithelial,2,2,1.0
+Spot_486,CAFs,2,2,1.0
+Spot_487,CAFs,1,2,0.5
+Spot_488,Cancer Epithelial,2,2,1.0
+Spot_489,CAFs,2,2,1.0
+Spot_49,CAFs,1,2,0.5
+Spot_490,Cancer Epithelial,1,2,0.5
+Spot_491,CAFs,1,2,0.5
+Spot_492,CAFs,2,2,1.0
+Spot_493,CAFs,2,2,1.0
+Spot_494,CAFs,1,2,0.5
+Spot_495,CAFs,2,2,1.0
+Spot_496,CAFs,1,2,0.5
+Spot_497,Cancer Epithelial,1,2,0.5
+Spot_498,CAFs,2,2,1.0
+Spot_499,CAFs,1,2,0.5
+Spot_5,Cancer Epithelial,1,2,0.5
+Spot_50,Normal Epithelial,1,2,0.5
+Spot_500,CAFs,2,2,1.0
+Spot_501,Normal Epithelial,1,2,0.5
+Spot_502,Cancer Epithelial,1,2,0.5
+Spot_503,B-cells,2,2,1.0
+Spot_504,Cancer Epithelial,1,2,0.5
+Spot_505,Cancer Epithelial,1,2,0.5
+Spot_506,Cancer Epithelial,2,2,1.0
+Spot_507,Myeloid,2,2,1.0
+Spot_508,Endothelial,1,2,0.5
+Spot_509,Cancer Epithelial,1,2,0.5
+Spot_51,Cancer Epithelial,1,2,0.5
+Spot_510,Cancer Epithelial,1,2,0.5
+Spot_511,CAFs,2,2,1.0
+Spot_512,Endothelial,1,2,0.5
+Spot_513,Myeloid,1,2,0.5
+Spot_514,Cancer Epithelial,1,2,0.5
+Spot_515,Endothelial,1,2,0.5
+Spot_516,CAFs,1,2,0.5
+Spot_517,Endothelial,1,2,0.5
+Spot_518,Myeloid,1,2,0.5
+Spot_519,CAFs,1,2,0.5
+Spot_52,Cancer Epithelial,1,2,0.5
+Spot_520,Normal Epithelial,2,2,1.0
+Spot_521,CAFs,1,2,0.5
+Spot_522,CAFs,1,2,0.5
+Spot_523,Endothelial,2,2,1.0
+Spot_524,Cancer Epithelial,2,2,1.0
+Spot_525,Myeloid,2,2,1.0
+Spot_526,CAFs,2,2,1.0
+Spot_527,CAFs,2,2,1.0
+Spot_528,CAFs,2,2,1.0
+Spot_529,CAFs,2,2,1.0
+Spot_53,Cancer Epithelial,1,2,0.5
+Spot_530,CAFs,2,2,1.0
+Spot_531,CAFs,1,2,0.5
+Spot_532,CAFs,1,2,0.5
+Spot_533,CAFs,1,2,0.5
+Spot_54,Endothelial,1,2,0.5
+Spot_542,Cancer Epithelial,1,1,1.0
+Spot_543,PVL,1,1,1.0
+Spot_55,Cancer Epithelial,2,2,1.0
+Spot_56,PVL,2,2,1.0
+Spot_563,Cancer Epithelial,1,2,0.5
+Spot_564,Normal Epithelial,1,2,0.5
+Spot_565,CAFs,2,2,1.0
+Spot_566,Normal Epithelial,2,2,1.0
+Spot_567,Myeloid,1,2,0.5
+Spot_568,Endothelial,1,2,0.5
+Spot_569,Endothelial,1,2,0.5
+Spot_57,Normal Epithelial,2,2,1.0
+Spot_570,Cancer Epithelial,1,2,0.5
+Spot_571,CAFs,1,2,0.5
+Spot_572,CAFs,1,2,0.5
+Spot_573,Endothelial,2,2,1.0
+Spot_574,Endothelial,1,2,0.5
+Spot_575,CAFs,2,2,1.0
+Spot_576,Normal Epithelial,2,2,1.0
+Spot_577,CAFs,1,2,0.5
+Spot_578,Endothelial,1,2,0.5
+Spot_579,Normal Epithelial,2,2,1.0
+Spot_58,Cancer Epithelial,1,2,0.5
+Spot_580,Normal Epithelial,2,2,1.0
+Spot_581,Normal Epithelial,2,2,1.0
+Spot_582,Normal Epithelial,1,2,0.5
+Spot_583,CAFs,1,2,0.5
+Spot_584,Normal Epithelial,2,2,1.0
+Spot_585,Normal Epithelial,2,2,1.0
+Spot_586,Normal Epithelial,1,2,0.5
+Spot_587,CAFs,2,2,1.0
+Spot_588,CAFs,2,2,1.0
+Spot_589,CAFs,1,2,0.5
+Spot_59,CAFs,1,2,0.5
+Spot_590,CAFs,1,2,0.5
+Spot_591,CAFs,2,2,1.0
+Spot_592,CAFs,2,2,1.0
+Spot_593,Normal Epithelial,2,2,1.0
+Spot_594,CAFs,2,2,1.0
+Spot_595,Cancer Epithelial,2,2,1.0
+Spot_596,CAFs,2,2,1.0
+Spot_597,Cancer Epithelial,1,2,0.5
+Spot_598,PVL,2,2,1.0
+Spot_599,CAFs,1,2,0.5
+Spot_6,PVL,2,2,1.0
+Spot_60,Normal Epithelial,2,2,1.0
+Spot_600,CAFs,2,2,1.0
+Spot_601,CAFs,2,2,1.0
+Spot_602,CAFs,2,2,1.0
+Spot_603,CAFs,2,2,1.0
+Spot_604,CAFs,2,2,1.0
+Spot_605,CAFs,2,2,1.0
+Spot_606,Cancer Epithelial,2,2,1.0
+Spot_607,Cancer Epithelial,2,2,1.0
+Spot_608,CAFs,1,2,0.5
+Spot_609,Normal Epithelial,2,2,1.0
+Spot_61,Normal Epithelial,1,2,0.5
+Spot_610,CAFs,1,2,0.5
+Spot_611,CAFs,2,2,1.0
+Spot_612,Cancer Epithelial,1,2,0.5
+Spot_613,Cancer Epithelial,2,2,1.0
+Spot_614,Cancer Epithelial,2,2,1.0
+Spot_615,Cancer Epithelial,1,2,0.5
+Spot_616,CAFs,2,2,1.0
+Spot_617,Cancer Epithelial,2,2,1.0
+Spot_618,Cancer Epithelial,2,2,1.0
+Spot_619,CAFs,1,2,0.5
+Spot_62,Cancer Epithelial,2,2,1.0
+Spot_620,CAFs,1,2,0.5
+Spot_621,CAFs,1,2,0.5
+Spot_622,Cancer Epithelial,1,2,0.5
+Spot_623,Normal Epithelial,1,2,0.5
+Spot_624,Normal Epithelial,1,2,0.5
+Spot_625,Myeloid,1,2,0.5
+Spot_626,CAFs,1,2,0.5
+Spot_627,CAFs,2,2,1.0
+Spot_628,PVL,1,2,0.5
+Spot_629,Normal Epithelial,2,2,1.0
+Spot_63,Normal Epithelial,2,2,1.0
+Spot_630,CAFs,2,2,1.0
+Spot_631,Cancer Epithelial,1,2,0.5
+Spot_632,Cancer Epithelial,2,2,1.0
+Spot_633,Endothelial,1,2,0.5
+Spot_634,CAFs,1,2,0.5
+Spot_635,Cancer Epithelial,1,2,0.5
+Spot_636,Cancer Epithelial,2,2,1.0
+Spot_637,Normal Epithelial,1,2,0.5
+Spot_638,CAFs,2,2,1.0
+Spot_639,CAFs,2,2,1.0
+Spot_64,Cancer Epithelial,1,2,0.5
+Spot_640,Endothelial,2,2,1.0
+Spot_641,CAFs,1,2,0.5
+Spot_642,CAFs,2,2,1.0
+Spot_643,CAFs,2,2,1.0
+Spot_644,Endothelial,1,2,0.5
+Spot_645,Myeloid,1,2,0.5
+Spot_646,Cancer Epithelial,1,2,0.5
+Spot_647,Endothelial,2,2,1.0
+Spot_648,PVL,2,2,1.0
+Spot_649,CAFs,2,2,1.0
+Spot_65,Normal Epithelial,2,2,1.0
+Spot_650,Cancer Epithelial,1,2,0.5
+Spot_651,Endothelial,2,2,1.0
+Spot_652,Endothelial,1,2,0.5
+Spot_653,Endothelial,2,2,1.0
+Spot_654,CAFs,2,2,1.0
+Spot_655,CAFs,2,2,1.0
+Spot_656,CAFs,2,2,1.0
+Spot_657,CAFs,2,2,1.0
+Spot_658,CAFs,2,2,1.0
+Spot_659,CAFs,1,2,0.5
+Spot_66,CAFs,2,2,1.0
+Spot_660,CAFs,1,2,0.5
+Spot_661,CAFs,2,2,1.0
+Spot_663,CAFs,1,1,1.0
+Spot_667,CAFs,1,1,1.0
+Spot_669,Myeloid,1,2,0.5
+Spot_67,CAFs,2,2,1.0
+Spot_670,CAFs,1,1,1.0
+Spot_672,CAFs,1,1,1.0
+Spot_673,PVL,1,1,1.0
+Spot_679,PVL,1,1,1.0
+Spot_68,Normal Epithelial,2,2,1.0
+Spot_680,Myeloid,2,2,1.0
+Spot_69,Cancer Epithelial,2,2,1.0
+Spot_691,CAFs,1,2,0.5
+Spot_692,Cancer Epithelial,2,2,1.0
+Spot_693,CAFs,2,2,1.0
+Spot_694,PVL,2,2,1.0
+Spot_695,CAFs,1,2,0.5
+Spot_696,Endothelial,1,2,0.5
+Spot_697,Endothelial,1,2,0.5
+Spot_698,CAFs,1,2,0.5
+Spot_699,Cancer Epithelial,1,2,0.5
+Spot_7,Cancer Epithelial,1,2,0.5
+Spot_70,CAFs,1,2,0.5
+Spot_700,Endothelial,2,2,1.0
+Spot_701,CAFs,1,2,0.5
+Spot_702,Cancer Epithelial,1,2,0.5
+Spot_703,CAFs,1,2,0.5
+Spot_704,Normal Epithelial,2,2,1.0
+Spot_705,CAFs,2,2,1.0
+Spot_706,Normal Epithelial,2,2,1.0
+Spot_707,PVL,2,2,1.0
+Spot_708,Normal Epithelial,2,2,1.0
+Spot_709,CAFs,1,2,0.5
+Spot_71,PVL,2,2,1.0
+Spot_710,Cancer Epithelial,1,2,0.5
+Spot_711,Myeloid,1,2,0.5
+Spot_712,Normal Epithelial,2,2,1.0
+Spot_713,Normal Epithelial,2,2,1.0
+Spot_714,CAFs,1,2,0.5
+Spot_715,Normal Epithelial,1,2,0.5
+Spot_716,Cancer Epithelial,2,2,1.0
+Spot_717,CAFs,2,2,1.0
+Spot_718,CAFs,1,2,0.5
+Spot_719,Normal Epithelial,2,2,1.0
+Spot_72,CAFs,1,2,0.5
+Spot_720,CAFs,1,2,0.5
+Spot_721,Cancer Epithelial,1,2,0.5
+Spot_722,Normal Epithelial,2,2,1.0
+Spot_723,Normal Epithelial,1,2,0.5
+Spot_724,CAFs,1,2,0.5
+Spot_725,CAFs,2,2,1.0
+Spot_726,CAFs,2,2,1.0
+Spot_727,CAFs,2,2,1.0
+Spot_728,PVL,2,2,1.0
+Spot_729,CAFs,1,2,0.5
+Spot_73,PVL,1,2,0.5
+Spot_730,Normal Epithelial,1,2,0.5
+Spot_731,PVL,2,2,1.0
+Spot_732,CAFs,1,2,0.5
+Spot_733,CAFs,2,2,1.0
+Spot_734,CAFs,1,2,0.5
+Spot_735,CAFs,2,2,1.0
+Spot_736,CAFs,2,2,1.0
+Spot_737,Normal Epithelial,2,2,1.0
+Spot_738,CAFs,1,2,0.5
+Spot_739,CAFs,1,2,0.5
+Spot_74,Cancer Epithelial,1,2,0.5
+Spot_740,CAFs,1,2,0.5
+Spot_741,CAFs,2,2,1.0
+Spot_742,CAFs,2,2,1.0
+Spot_743,CAFs,1,2,0.5
+Spot_744,CAFs,2,2,1.0
+Spot_745,CAFs,1,2,0.5
+Spot_746,Endothelial,2,2,1.0
+Spot_747,Cancer Epithelial,2,2,1.0
+Spot_748,Normal Epithelial,1,2,0.5
+Spot_749,Cancer Epithelial,1,2,0.5
+Spot_75,CAFs,1,2,0.5
+Spot_750,CAFs,1,2,0.5
+Spot_751,B-cells,1,2,0.5
+Spot_752,CAFs,2,2,1.0
+Spot_753,Cancer Epithelial,1,2,0.5
+Spot_754,Cancer Epithelial,1,2,0.5
+Spot_755,CAFs,2,2,1.0
+Spot_756,CAFs,1,2,0.5
+Spot_757,Cancer Epithelial,1,2,0.5
+Spot_758,Cancer Epithelial,1,2,0.5
+Spot_759,Endothelial,2,2,1.0
+Spot_76,Endothelial,1,2,0.5
+Spot_760,CAFs,1,2,0.5
+Spot_761,CAFs,1,2,0.5
+Spot_762,Cancer Epithelial,1,2,0.5
+Spot_763,Cancer Epithelial,1,2,0.5
+Spot_764,CAFs,2,2,1.0
+Spot_765,Cancer Epithelial,1,2,0.5
+Spot_766,PVL,1,2,0.5
+Spot_767,CAFs,2,2,1.0
+Spot_768,Cancer Epithelial,1,2,0.5
+Spot_769,Endothelial,2,2,1.0
+Spot_77,CAFs,2,2,1.0
+Spot_770,Myeloid,2,2,1.0
+Spot_771,Endothelial,2,2,1.0
+Spot_772,Endothelial,1,2,0.5
+Spot_773,CAFs,1,2,0.5
+Spot_774,Normal Epithelial,1,2,0.5
+Spot_775,CAFs,1,2,0.5
+Spot_776,Endothelial,2,2,1.0
+Spot_777,B-cells,1,2,0.5
+Spot_778,B-cells,1,2,0.5
+Spot_779,CAFs,1,2,0.5
+Spot_78,Cancer Epithelial,1,2,0.5
+Spot_780,CAFs,1,2,0.5
+Spot_781,CAFs,2,2,1.0
+Spot_782,Cancer Epithelial,1,2,0.5
+Spot_783,Endothelial,1,2,0.5
+Spot_784,CAFs,1,2,0.5
+Spot_785,Cancer Epithelial,1,2,0.5
+Spot_786,CAFs,2,2,1.0
+Spot_787,CAFs,2,2,1.0
+Spot_788,CAFs,2,2,1.0
+Spot_789,CAFs,2,2,1.0
+Spot_79,CAFs,1,2,0.5
+Spot_790,CAFs,1,2,0.5
+Spot_796,CAFs,2,2,1.0
+Spot_797,Endothelial,1,1,1.0
+Spot_798,CAFs,2,2,1.0
+Spot_799,CAFs,1,1,1.0
+Spot_8,Cancer Epithelial,1,2,0.5
+Spot_80,CAFs,1,2,0.5
+Spot_801,Myeloid,1,1,1.0
+Spot_802,Myeloid,1,1,1.0
+Spot_804,Myeloid,1,1,1.0
+Spot_81,CAFs,1,2,0.5
+Spot_818,Endothelial,1,2,0.5
+Spot_819,PVL,1,2,0.5
+Spot_82,CAFs,1,2,0.5
+Spot_820,Endothelial,1,2,0.5
+Spot_821,T-cells,2,2,1.0
+Spot_822,T-cells,2,2,1.0
+Spot_823,PVL,2,2,1.0
+Spot_824,CAFs,1,2,0.5
+Spot_825,Normal Epithelial,1,2,0.5
+Spot_826,Cancer Epithelial,1,2,0.5
+Spot_827,CAFs,1,2,0.5
+Spot_828,PVL,1,2,0.5
+Spot_829,Cancer Epithelial,1,2,0.5
+Spot_83,Cancer Epithelial,1,2,0.5
+Spot_830,PVL,2,2,1.0
+Spot_831,Normal Epithelial,2,2,1.0
+Spot_832,Myeloid,1,2,0.5
+Spot_833,Cancer Epithelial,1,2,0.5
+Spot_834,PVL,1,2,0.5
+Spot_835,Myeloid,1,2,0.5
+Spot_836,Myeloid,1,2,0.5
+Spot_837,PVL,2,2,1.0
+Spot_838,Normal Epithelial,1,2,0.5
+Spot_839,Normal Epithelial,1,2,0.5
+Spot_84,CAFs,1,2,0.5
+Spot_840,CAFs,2,2,1.0
+Spot_841,Normal Epithelial,2,2,1.0
+Spot_842,Cancer Epithelial,1,2,0.5
+Spot_843,Normal Epithelial,1,2,0.5
+Spot_844,Cancer Epithelial,1,2,0.5
+Spot_845,Myeloid,1,2,0.5
+Spot_846,CAFs,1,2,0.5
+Spot_847,CAFs,2,2,1.0
+Spot_848,Endothelial,1,2,0.5
+Spot_849,Cancer Epithelial,1,2,0.5
+Spot_85,CAFs,1,2,0.5
+Spot_850,PVL,2,2,1.0
+Spot_851,CAFs,2,2,1.0
+Spot_852,CAFs,2,2,1.0
+Spot_853,Normal Epithelial,1,2,0.5
+Spot_854,CAFs,2,2,1.0
+Spot_855,CAFs,1,2,0.5
+Spot_856,PVL,2,2,1.0
+Spot_857,Normal Epithelial,1,2,0.5
+Spot_858,Cancer Epithelial,1,2,0.5
+Spot_859,Cancer Epithelial,2,2,1.0
+Spot_86,PVL,2,2,1.0
+Spot_860,PVL,2,2,1.0
+Spot_861,CAFs,1,2,0.5
+Spot_862,PVL,2,2,1.0
+Spot_863,CAFs,2,2,1.0
+Spot_864,PVL,2,2,1.0
+Spot_865,CAFs,1,2,0.5
+Spot_866,CAFs,1,2,0.5
+Spot_867,CAFs,1,2,0.5
+Spot_868,CAFs,1,2,0.5
+Spot_869,CAFs,1,2,0.5
+Spot_87,CAFs,1,2,0.5
+Spot_870,CAFs,2,2,1.0
+Spot_871,PVL,2,2,1.0
+Spot_872,Cancer Epithelial,1,2,0.5
+Spot_873,Cancer Epithelial,1,2,0.5
+Spot_874,CAFs,1,2,0.5
+Spot_875,Cancer Epithelial,1,2,0.5
+Spot_876,B-cells,1,2,0.5
+Spot_877,PVL,2,2,1.0
+Spot_878,CAFs,2,2,1.0
+Spot_879,CAFs,1,2,0.5
+Spot_88,PVL,2,2,1.0
+Spot_880,Endothelial,2,2,1.0
+Spot_881,CAFs,1,2,0.5
+Spot_882,PVL,2,2,1.0
+Spot_883,Myeloid,1,2,0.5
+Spot_884,Myeloid,1,2,0.5
+Spot_885,Cancer Epithelial,1,2,0.5
+Spot_886,CAFs,1,2,0.5
+Spot_887,Cancer Epithelial,1,2,0.5
+Spot_888,Normal Epithelial,1,2,0.5
+Spot_889,CAFs,1,2,0.5
+Spot_89,PVL,2,2,1.0
+Spot_890,CAFs,1,2,0.5
+Spot_891,Endothelial,1,2,0.5
+Spot_892,CAFs,2,2,1.0
+Spot_893,Cancer Epithelial,1,2,0.5
+Spot_894,Endothelial,1,2,0.5
+Spot_895,Cancer Epithelial,1,2,0.5
+Spot_896,Normal Epithelial,2,2,1.0
+Spot_897,CAFs,1,2,0.5
+Spot_898,Myeloid,2,2,1.0
+Spot_899,Cancer Epithelial,1,2,0.5
+Spot_9,CAFs,1,2,0.5
+Spot_90,B-cells,1,2,0.5
+Spot_900,Endothelial,1,2,0.5
+Spot_901,Myeloid,2,2,1.0
+Spot_902,CAFs,1,2,0.5
+Spot_903,Myeloid,2,2,1.0
+Spot_904,Cancer Epithelial,1,2,0.5
+Spot_905,Normal Epithelial,2,2,1.0
+Spot_906,Endothelial,1,2,0.5
+Spot_907,Cancer Epithelial,1,2,0.5
+Spot_908,CAFs,1,2,0.5
+Spot_909,CAFs,1,2,0.5
+Spot_91,CAFs,1,2,0.5
+Spot_910,Endothelial,1,2,0.5
+Spot_911,B-cells,1,2,0.5
+Spot_912,Cancer Epithelial,1,2,0.5
+Spot_913,CAFs,2,2,1.0
+Spot_914,PVL,2,2,1.0
+Spot_915,CAFs,1,2,0.5
+Spot_916,CAFs,2,2,1.0
+Spot_917,CAFs,1,2,0.5
+Spot_918,CAFs,1,2,0.5
+Spot_919,CAFs,1,2,0.5
+Spot_92,CAFs,1,2,0.5
+Spot_921,CAFs,1,2,0.5
+Spot_925,CAFs,2,2,1.0
+Spot_926,CAFs,2,2,1.0
+Spot_927,CAFs,2,2,1.0
+Spot_93,CAFs,2,2,1.0
+Spot_930,CAFs,1,1,1.0
+Spot_94,CAFs,2,2,1.0
+Spot_940,PVL,1,2,0.5
+Spot_947,Endothelial,1,2,0.5
+Spot_948,Endothelial,2,2,1.0
+Spot_949,B-cells,1,2,0.5
+Spot_95,Endothelial,2,2,1.0
+Spot_950,Endothelial,1,2,0.5
+Spot_951,T-cells,2,2,1.0
+Spot_952,Normal Epithelial,1,2,0.5
+Spot_953,CAFs,1,2,0.5
+Spot_954,CAFs,1,2,0.5
+Spot_955,Endothelial,1,2,0.5
+Spot_956,PVL,2,2,1.0
+Spot_957,CAFs,1,2,0.5
+Spot_958,Cancer Epithelial,2,2,1.0
+Spot_959,Normal Epithelial,2,2,1.0
+Spot_96,Cancer Epithelial,1,2,0.5
+Spot_960,T-cells,2,2,1.0
+Spot_961,Normal Epithelial,2,2,1.0
+Spot_962,Endothelial,1,2,0.5
+Spot_963,Cancer Epithelial,1,2,0.5
+Spot_964,Normal Epithelial,1,2,0.5
+Spot_965,CAFs,1,2,0.5
+Spot_966,Normal Epithelial,2,2,1.0
+Spot_967,Endothelial,1,2,0.5
+Spot_968,Normal Epithelial,2,2,1.0
+Spot_969,CAFs,1,2,0.5
+Spot_97,CAFs,1,2,0.5
+Spot_970,Normal Epithelial,2,2,1.0
+Spot_971,CAFs,1,2,0.5
+Spot_972,Normal Epithelial,2,2,1.0
+Spot_973,PVL,2,2,1.0
+Spot_974,T-cells,2,2,1.0
+Spot_975,Cancer Epithelial,1,2,0.5
+Spot_976,CAFs,1,2,0.5
+Spot_977,PVL,2,2,1.0
+Spot_978,CAFs,1,2,0.5
+Spot_979,CAFs,1,2,0.5
+Spot_98,PVL,2,2,1.0
+Spot_980,Cancer Epithelial,1,2,0.5
+Spot_981,CAFs,1,2,0.5
+Spot_982,CAFs,2,2,1.0
+Spot_983,Normal Epithelial,1,2,0.5
+Spot_984,CAFs,1,2,0.5
+Spot_985,Endothelial,1,2,0.5
+Spot_986,CAFs,2,2,1.0
+Spot_987,CAFs,1,2,0.5
+Spot_988,CAFs,1,2,0.5
+Spot_989,CAFs,1,2,0.5
+Spot_99,Endothelial,1,2,0.5
+Spot_990,Normal Epithelial,1,2,0.5
+Spot_991,Myeloid,1,2,0.5
+Spot_992,PVL,2,2,1.0
+Spot_993,PVL,1,2,0.5
+Spot_994,PVL,2,2,1.0
+Spot_995,CAFs,1,2,0.5
+Spot_996,PVL,2,2,1.0
+Spot_997,CAFs,2,2,1.0
+Spot_998,CAFs,2,2,1.0
+Spot_999,CAFs,2,2,1.0

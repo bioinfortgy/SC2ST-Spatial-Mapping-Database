@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Single-Cell Spatial Mapping Database</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand-lockup">
+          <div class="brand-mark">
+            <img class="brand-logo" src="/static/assets/sc2st_db_mark.svg" alt="SC2ST-DB logo mark" />
+          </div>
+          <div>
+            <p class="eyebrow">Bioinformatics Resource Portal</p>
+            <h1>Single-Cell Spatial Mapping Database</h1>
+            <p class="header-copy">
+              A bioinformatics-focused portal for paired h5ad storage, single-cell spatial
+              mapping, communication analysis, and case-study-driven interpretation.
+            </p>
+          </div>
+        </div>
+
+        <nav class="top-nav">
+          <button class="nav-chip active" data-view="home">Home</button>
+          <button class="nav-chip" data-view="guide">Guide</button>
+          <button class="nav-chip" data-view="case-study">CRC Case Study</button>
+          <button class="nav-chip" data-view="datasets">Datasets</button>
+          <button class="nav-chip" data-view="mapping">Spatial Mapping</button>
+          <button class="nav-chip" data-view="results">Results</button>
+        </nav>
+
+        <div class="header-tools">
+          <div class="runtime-badge">
+            <span>Runtime</span>
+            <strong id="runtimeStatus">Loading</strong>
+            <small id="dependencySummary"></small>
+          </div>
+          <button class="secondary-button" id="reindexBtn">Reindex Database</button>
+        </div>
+      </header>
+
+      <main class="view-stack">
+        <section class="page-view active" data-view-panel="home">
+          <div class="grid">
+            <section class="card span-3 bio-hero-card">
+              <div class="bio-hero-layout">
+                <div class="bio-hero-copy">
+                  <p class="section-kicker">Single-cell to Space</p>
+                  <h2>A bioinformatics portal for dataset storage, spatial mapping, and biological interpretation</h2>
+                  <p class="lead-copy hero-lead">
+                    This platform is designed around single-cell spatial mapping and combines database
+                    management, dual-model inference, result visualization, communication analysis,
+                    and CRC case-study storytelling in one place.
+                  </p>
+                  <div class="hero-pill-row">
+                    <span class="hero-pill">Paired h5ad repository</span>
+                    <span class="hero-pill">SC2ST + SC2ST-plus</span>
+                    <span class="hero-pill">Gene pattern & communication</span>
+                    <span class="hero-pill">Case-study ready</span>
+                  </div>
+                  <div class="action-row">
+                    <button class="ghost-action" data-jump-view="datasets">Browse Datasets</button>
+                    <button class="ghost-action" data-jump-view="mapping">Launch Mapping</button>
+                    <button class="ghost-action" data-jump-view="case-study">Open CRC Case</button>
+                    <button class="ghost-action" data-jump-view="results">Review Results</button>
+                  </div>
+                </div>
+                <div class="bio-hero-visual">
+                  <div class="hero-visual-glow"></div>
+                  <div class="hero-signal-grid">
+                    <article class="signal-mini-card">
+                      <span class="signal-mini-label">DATA</span>
+                      <strong>scRNA + Spatial</strong>
+                      <p>Store, index, and distribute paired h5ad datasets for reproducible analysis.</p>
+                    </article>
+                    <article class="signal-mini-card">
+                      <span class="signal-mini-label">MODEL</span>
+                      <strong>SC2ST Model Family</strong>
+                      <p>Run both the baseline SC2ST mapper and the enhanced SC2ST-plus mapper on the same data.</p>
+                    </article>
+                    <article class="signal-mini-card">
+                      <span class="signal-mini-label">ANALYSIS</span>
+                      <strong>Communication Aware</strong>
+                      <p>Inspect mapped gene patterns, cell communication, and interpretable outputs.</p>
+                    </article>
+                    <article class="signal-mini-card">
+                      <span class="signal-mini-label">CASE</span>
+                      <strong>CRC Tumor Microenvironment</strong>
+                      <p>Present real case studies as database-native stories for translational interpretation.</p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="card span-3 workflow-spotlight-card workflow-spotlight-priority">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Workflow Overview</p>
+                  <h2>How the database and mapping models work together</h2>
+                </div>
+              </div>
+              <div class="workflow-spotlight-layout workflow-spotlight-layout-wide">
+                <div class="workflow-figure-wrap workflow-figure-wrap-priority">
+                  <img
+                    class="workflow-overview-image"
+                    src="/static/assets/home_workflow_overview.svg"
+                    alt="Single-cell spatial mapping database workflow"
+                    loading="eager"
+                  />
+                </div>
+                <div class="workflow-story-panel">
+                  <article class="story-item">
+                    <div class="story-index">01</div>
+                    <div>
+                      <h3>Data layer</h3>
+                      <p>Paired single-cell and spatial transcriptomics datasets are stored as h5ad files with searchable metadata, coordinate information, and downloadable source files.</p>
+                    </div>
+                  </article>
+                  <article class="story-item">
+                    <div class="story-index">02</div>
+                    <div>
+                      <h3>Model layer</h3>
+                      <p>The same repository can be used with both the baseline SC2ST mapper and the enhanced SC2ST-plus mapper, enabling direct comparison of mapping behavior.</p>
+                    </div>
+                  </article>
+                  <article class="story-item">
+                    <div class="story-index">03</div>
+                    <div>
+                      <h3>Analysis layer</h3>
+                      <p>Each run returns mapped h5ad files, spatial cell-type views, gene-pattern summaries, communication outputs, and interpretable artifacts.</p>
+                    </div>
+                  </article>
+                  <article class="story-item">
+                    <div class="story-index">04</div>
+                    <div>
+                      <h3>Application layer</h3>
+                      <p>The platform is designed to support tumor microenvironment research workflows, including CRC case studies and downstream biological reporting.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <section class="card span-2 snapshot-card">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Repository Snapshot</p>
+                  <h2>Live database overview</h2>
+                </div>
+              </div>
+              <div class="overview-grid" id="overviewGrid"></div>
+            </section>
+
+            <section class="card span-1 runtime-home-card">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Workspace</p>
+                  <h2>Current runtime</h2>
+                </div>
+              </div>
+              <div id="runtimeCard" class="detail-panel empty-state">
+                Runtime information will appear here.
+              </div>
+            </section>
+
+            <section class="card span-3 model-showcase-card">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Models</p>
+                  <h2>Mapping models available in the portal</h2>
+                </div>
+              </div>
+              <div id="homeModelShowcase" class="model-showcase-grid"></div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Navigation</p>
+                  <h2>Portal modules</h2>
+                </div>
+              </div>
+              <div class="portal-grid">
+                <article class="portal-card portal-card-rich">
+                  <div class="portal-card-icon">01</div>
+                  <div class="mini-card-title">Guide</div>
+                  <p>Learn the operating logic of the database through a worked example and annotated output panels.</p>
+                  <button class="small-button" data-jump-view="guide">Open Guide</button>
+                </article>
+                <article class="portal-card portal-card-rich">
+                  <div class="portal-card-icon">02</div>
+                  <div class="mini-card-title">CRC Case Study</div>
+                  <p>Review the spatial localization and communication narrative of the focus TAM subtype in colorectal cancer.</p>
+                  <button class="small-button" data-jump-view="case-study">Open Case Study</button>
+                </article>
+                <article class="portal-card portal-card-rich">
+                  <div class="portal-card-icon">03</div>
+                  <div class="mini-card-title">Datasets</div>
+                  <p>Browse single-cell and spatial transcriptomics datasets, inspect metadata, and download source files.</p>
+                  <button class="small-button" data-jump-view="datasets">Browse Datasets</button>
+                </article>
+                <article class="portal-card portal-card-rich">
+                  <div class="portal-card-icon">04</div>
+                  <div class="mini-card-title">Spatial Mapping</div>
+                  <p>Select curated data or upload your own paired h5ad files to start a mapping task.</p>
+                  <button class="small-button" data-jump-view="mapping">Start Mapping</button>
+                </article>
+                <article class="portal-card portal-card-rich">
+                  <div class="portal-card-icon">05</div>
+                  <div class="mini-card-title">Results</div>
+                  <p>Inspect current-session runs, image outputs, CSV previews, and downloadable result artifacts.</p>
+                  <button class="small-button" data-jump-view="results">Open Results</button>
+                </article>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" data-view-panel="guide">
+          <div class="grid">
+            <section class="card span-3 guide-hero-card">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Documentation</p>
+                  <h2>Database usage guide</h2>
+                </div>
+              </div>
+              <p class="lead-copy">
+                This guide uses `dataset20` as a worked example and connects the `Datasets`,
+                `Spatial Mapping`, and `Results` pages into one practical workflow. The goal is
+                to show what to inspect at each step and how to interpret the output figures.
+              </p>
+              <div class="action-row">
+                <a class="ghost-action doc-link-button" href="/static/docs/Database_Usage_Guide.docx" target="_blank" rel="noreferrer">Download User Guide</a>
+                <a class="ghost-action doc-link-button" href="/static/docs/SC2ST_plus_Model_Description.docx" target="_blank" rel="noreferrer">Download Model Guide</a>
+              </div>
+            </section>
+
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Example</p>
+                  <h2>Worked Dataset</h2>
+                </div>
+              </div>
+              <div class="detail-panel">
+                <article class="mini-card">
+                  <div class="mini-card-title">Dataset</div>
+                  <div>`dataset20`</div>
+                  <div class="cell-note">Human breast cancer, 10X Visium</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Matrices</div>
+                  <div>Spatial spots: 4784</div>
+                  <div class="cell-note">scRNA cells: 6161</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Annotation</div>
+                  <div>`celltype_final`</div>
+                  <div class="cell-note">The example result page uses this column to color mapped cells and cell communication outputs.</div>
+                </article>
+              </div>
+            </section>
+
+            <section class="card span-2">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Steps</p>
+                  <h2>Step-by-step workflow</h2>
+                </div>
+              </div>
+              <div class="guide-step-grid">
+                <article class="workflow-card">
+                  <div class="workflow-index">01</div>
+                  <h3>Open `Datasets`</h3>
+                  <p>Find `dataset20` in the `Datasets` page and confirm the species, tissue, platform, and the availability of both scRNA and spatial h5ad files.</p>
+                </article>
+                <article class="workflow-card">
+                  <div class="workflow-index">02</div>
+                  <h3>Inspect Details</h3>
+                  <p>Use the detail panel to inspect annotation columns, coordinate columns, and download links before starting a mapping task.</p>
+                </article>
+                <article class="workflow-card">
+                  <div class="workflow-index">03</div>
+                  <h3>Go To `Spatial Mapping`</h3>
+                  <p>Select a model in the `Spatial Mapping` page. A practical path is to run baseline SC2ST first and then compare it with SC2ST-plus.</p>
+                </article>
+                <article class="workflow-card">
+                  <div class="workflow-index">04</div>
+                  <h3>Submit The Run</h3>
+                  <p>Set `epochs`, `batch_size`, and `learning rate`, then click `Start Mapping`. Run records are visible only within the current browser session.</p>
+                </article>
+                <article class="workflow-card">
+                  <div class="workflow-index">05</div>
+                  <h3>Read `Results`</h3>
+                  <p>The results page provides mapped h5ad files, spatial cell-type distributions, important gene-expression patterns, communication analysis, and interpretability outputs.</p>
+                </article>
+                <article class="workflow-card">
+                  <div class="workflow-index">06</div>
+                  <h3>Interpret Outputs</h3>
+                  <p>Check whether tissue contours are reasonable, whether cell types form interpretable spatial regions, and whether gene patterns and communication signals match biological expectations.</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Example Results</p>
+                  <h2>How To Read The Output Panels</h2>
+                </div>
+              </div>
+              <div class="guide-figure-grid">
+                <article class="image-card guide-image-card">
+                  <img src="/static/guide_assets/dataset20_sc2st_plus_mapping.png" alt="SC2ST-plus mapping example" loading="lazy" />
+                  <div class="image-card-footer">
+                    <strong>Mapped Cell Types</strong>
+                    <div class="cell-note">Start with the tissue outline and ask whether mapped cell types occupy biologically reasonable regions of the section.</div>
+                  </div>
+                </article>
+                <article class="image-card guide-image-card">
+                  <img src="/static/guide_assets/dataset20_gene_b2m.png" alt="Gene expression example" loading="lazy" />
+                  <div class="image-card-footer">
+                    <strong>Important Gene Pattern</strong>
+                    <div class="cell-note">Mapped gene-expression panels help test whether biologically important genes retain meaningful spatial structure after projection.</div>
+                  </div>
+                </article>
+                <article class="image-card guide-image-card">
+                  <img src="/static/guide_assets/dataset20_communication_heatmap.png" alt="Communication heatmap example" loading="lazy" />
+                  <div class="image-card-footer">
+                    <strong>Cell Communication</strong>
+                    <div class="cell-note">Communication plots identify which cell-type pairs show the strongest interaction signals and whether those interactions are spatially concentrated.</div>
+                  </div>
+                </article>
+                <article class="image-card guide-image-card">
+                  <img src="/static/guide_assets/dataset20_interpretability_attention.png" alt="Interpretability attention example" loading="lazy" />
+                  <div class="image-card-footer">
+                    <strong>Interpretability</strong>
+                    <div class="cell-note">Interpretability views reveal which spatial regions receive stronger model attention and help explain the model's tissue-level focus.</div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Practical Tips</p>
+                  <h2>Recommended Operating Order</h2>
+                </div>
+              </div>
+              <div class="detail-grid">
+                <article class="mini-card">
+                  <div class="mini-card-title">First check</div>
+                  <div>Datasets page</div>
+                  <div class="cell-note">Confirm that files, coordinate columns, and annotation columns are all present before running a model.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Then run</div>
+                  <div>Spatial Mapping page</div>
+                  <div class="cell-note">Run a first pass with default settings, then refine `epoch` and `batch size` based on the output quality.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Finally inspect</div>
+                  <div>Results page</div>
+                  <div class="cell-note">Read results in the order of mapped cells, gene expression, communication, and interpretability for the clearest interpretation flow.</div>
+                </article>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" data-view-panel="case-study">
+          <div class="grid">
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Case Study</p>
+                  <h2>CRC Tumor Microenvironment Storyline</h2>
+                </div>
+              </div>
+              <div id="caseStudyHeader" class="detail-panel empty-state">
+                The CRC case-study summary will appear here.
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Overview</p>
+                  <h2>Key Metrics And Findings</h2>
+                </div>
+              </div>
+              <div id="caseMetricGrid" class="overview-grid"></div>
+              <div id="caseFindings" class="detail-grid"></div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Narrative</p>
+                  <h2>Case Storyline</h2>
+                </div>
+              </div>
+              <div id="caseStorySections" class="detail-grid"></div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Cross-Platform</p>
+                  <h2>Spatial Mapping Summary</h2>
+                </div>
+              </div>
+              <div class="table-shell">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sample</th>
+                      <th>Platform</th>
+                      <th>Focus-positive spots</th>
+                      <th>Positive rate</th>
+                      <th>rho(Myeloids)</th>
+                      <th>rho(Stromal)</th>
+                      <th>rho(APOC1 TAM)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="caseSampleTableBody"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Communication</p>
+                  <h2>Focus TAM With CAF / T Cell</h2>
+                </div>
+              </div>
+              <div id="caseCommunicationNotes" class="detail-grid"></div>
+              <div class="subsection">
+                <h3>Neighbor Enrichment</h3>
+                <div class="table-shell">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Partner</th>
+                        <th>Mean enrichment</th>
+                        <th>Min enrichment</th>
+                        <th>Max enrichment</th>
+                      </tr>
+                    </thead>
+                    <tbody id="caseNeighborTableBody"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="subsection">
+                <h3>Top Ligand-Receptor Pairs</h3>
+                <div class="table-shell">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Interaction</th>
+                        <th>Ligand-Receptor</th>
+                        <th>Score</th>
+                      </tr>
+                    </thead>
+                    <tbody id="caseLrTableBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Figures</p>
+                  <h2>Case Figure Gallery</h2>
+                </div>
+              </div>
+              <div id="caseFigureGroups" class="stack"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" data-view-panel="datasets">
+          <div class="grid">
+            <section class="card span-3 section-banner-card">
+              <div class="section-banner-layout">
+                <div>
+                  <p class="section-kicker">Catalog</p>
+                  <h2>Dataset browser</h2>
+                  <p class="lead-copy">
+                    Explore paired single-cell and spatial transcriptomics datasets, inspect
+                    annotation and coordinate metadata, and download source files for analysis or mapping.
+                  </p>
+                </div>
+                <div class="hero-pill-row">
+                  <span class="hero-pill">Species metadata</span>
+                  <span class="hero-pill">Tissue metadata</span>
+                  <span class="hero-pill">Platform metadata</span>
+                  <span class="hero-pill">Direct file download</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="card span-2">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Catalog</p>
+                  <h2>Dataset Browser</h2>
+                </div>
+                <div class="pagination-shell" id="datasetPaginationTop"></div>
+              </div>
+
+              <div class="toolbar">
+                <label class="select-label">
+                  Search dataset
+                  <input id="datasetSearch" type="search" placeholder="Dataset name, source, annotation" />
+                </label>
+                <label class="select-label">
+                  Source
+                  <select id="datasetSourceFilter">
+                    <option value="all">All datasets</option>
+                    <option value="curated">Curated only</option>
+                    <option value="upload">User uploads</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="table-shell">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Name</th>
+                      <th>Source</th>
+                      <th>Species</th>
+                      <th>Tissue</th>
+                      <th>Platform</th>
+                      <th>scRNA</th>
+                      <th>Spatial</th>
+                    </tr>
+                  </thead>
+                  <tbody id="datasetTableBody"></tbody>
+                </table>
+              </div>
+              <div class="pagination-shell" id="datasetPaginationBottom"></div>
+            </section>
+
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">What You Can Inspect</p>
+                  <h2>Metadata guide</h2>
+                </div>
+              </div>
+              <div class="detail-panel">
+                <article class="mini-card">
+                  <div class="mini-card-title">Species</div>
+                  <div class="cell-note">Useful for distinguishing human, mouse, or other organism-specific reference atlases.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Tissue</div>
+                  <div class="cell-note">Helps users choose datasets that match the anatomical context of their own study.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Platform</div>
+                  <div class="cell-note">Important for understanding spot size, coordinate structure, and downstream compatibility.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Annotations</div>
+                  <div class="cell-note">Inspect available cell-type columns before selecting a dataset for spatial mapping.</div>
+                </article>
+              </div>
+            </section>
+
+            <section class="card span-3 dataset-detail-card">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Detail</p>
+                  <h2>Dataset Detail</h2>
+                </div>
+              </div>
+              <div id="datasetDetail" class="detail-panel empty-state">
+                Select a dataset to inspect matrices, annotations, coordinates, and file downloads.
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" data-view-panel="mapping">
+          <div class="grid">
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Upload</p>
+                  <h2>Upload Dataset Pair</h2>
+                </div>
+              </div>
+              <form id="uploadForm" class="stacked-form">
+                <label>
+                  Dataset name
+                  <input type="text" name="name" placeholder="Mouse cortex pilot" required />
+                </label>
+                <label>
+                  Description
+                  <textarea name="description" rows="3" placeholder="Source tissue, platform, notes"></textarea>
+                </label>
+                <label>
+                  scRNA h5ad
+                  <input type="file" name="scrna_file" accept=".h5ad" required />
+                </label>
+                <label>
+                  Spatial h5ad
+                  <input type="file" name="spatial_file" accept=".h5ad" required />
+                </label>
+                <button type="submit">Upload Dataset</button>
+              </form>
+              <div class="form-status" id="uploadStatus"></div>
+            </section>
+
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Run</p>
+                  <h2>Launch Mapping</h2>
+                </div>
+              </div>
+              <form id="runForm" class="stacked-form">
+                <label>
+                  Model
+                  <select name="model_id" id="runModelSelect" required></select>
+                </label>
+                <label>
+                  Dataset
+                  <select name="dataset_id" id="runDatasetSelect" required></select>
+                </label>
+                <label>
+                  Epochs
+                  <input type="number" name="epochs" value="20" min="1" />
+                </label>
+                <label>
+                  Batch size
+                  <input type="number" name="batch_size" value="128" min="1" />
+                </label>
+                <label>
+                  Learning rate
+                  <input type="number" name="lr" value="0.0002" step="0.0001" min="0" />
+                </label>
+                <button type="submit">Start Mapping</button>
+              </form>
+              <div class="form-status" id="runStatus"></div>
+            </section>
+
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Outputs</p>
+                  <h2>Result Scope</h2>
+                </div>
+              </div>
+              <div class="detail-panel">
+                <article class="mini-card">
+                  <div class="mini-card-title">Mapped output</div>
+                  <div class="cell-note">Result h5ad plus mapped preview figures are created for each submitted run.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Gene summary</div>
+                  <div class="cell-note">Important genes are summarized in CSV form and plotted directly on mapped coordinates.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Communication</div>
+                  <div class="cell-note">Cell-type interaction tables, spatial communication plots, and ligand-receptor summaries are generated after mapping.</div>
+                </article>
+                <article class="mini-card">
+                  <div class="mini-card-title">Deep model analysis</div>
+                  <div class="cell-note">SC2ST-plus runs also generate interpretability outputs for direct result-page review.</div>
+                </article>
+              </div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Models</p>
+                  <h2>Available Mapping Models</h2>
+                </div>
+              </div>
+              <div id="modelChooser" class="portal-grid"></div>
+            </section>
+
+            <section class="card span-3">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Repository</p>
+                  <h2>Select A Provided Dataset</h2>
+                </div>
+                <div class="pagination-shell" id="mappingPagination"></div>
+              </div>
+              <div class="toolbar">
+                <label class="select-label">
+                  Search dataset
+                  <input id="mappingSearch" type="search" placeholder="Find curated or uploaded datasets" />
+                </label>
+              </div>
+              <div id="datasetChooser" class="card-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" data-view-panel="results">
+          <div class="grid">
+            <section class="card span-3 section-banner-card">
+              <div class="section-banner-layout">
+                <div>
+                  <p class="section-kicker">Results Workspace</p>
+                  <h2>Current-session result review</h2>
+                  <p class="lead-copy">
+                    This page is designed for reviewing mapped outputs generated in the current
+                    browser session, including downloadable files, figure previews, CSV summaries,
+                    and interactive communication views.
+                  </p>
+                </div>
+                <div class="hero-pill-row">
+                  <span class="hero-pill">Mapped h5ad</span>
+                  <span class="hero-pill">Gene-pattern preview</span>
+                  <span class="hero-pill">Communication filters</span>
+                  <span class="hero-pill">Session-isolated runs</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="card span-1">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Session</p>
+                  <h2>Current Session Runs</h2>
+                </div>
+                <div class="pagination-shell" id="runPaginationTop"></div>
+              </div>
+              <p class="section-note">
+                Only runs created in the current browser session are listed here.
+              </p>
+              <div id="runList" class="stack"></div>
+              <div class="pagination-shell" id="runPaginationBottom"></div>
+            </section>
+
+            <section class="card span-2">
+              <div class="section-header">
+                <div>
+                  <p class="section-kicker">Result</p>
+                  <h2>Mapping Result</h2>
+                </div>
+              </div>
+              <div id="runDetail" class="detail-panel empty-state">
+                Start a mapping task to inspect mapped outputs, CSV previews, and communication filters.
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

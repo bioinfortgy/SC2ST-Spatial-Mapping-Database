@@ -1,0 +1,1041 @@
+:root {
+  --bg: #eef7f5;
+  --paper: rgba(251, 255, 254, 0.9);
+  --paper-strong: #ffffff;
+  --ink: #11232d;
+  --muted: #5b7078;
+  --accent: #157a6e;
+  --accent-deep: #114b5f;
+  --accent-soft: #4aa38f;
+  --signal: #d96c4f;
+  --line: rgba(21, 90, 94, 0.12);
+  --shadow: 0 22px 52px rgba(16, 63, 72, 0.11);
+  --radius: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Aptos", "Segoe UI Variable Text", "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(74, 163, 143, 0.2), transparent 28%),
+    radial-gradient(circle at 82% 10%, rgba(17, 75, 95, 0.12), transparent 24%),
+    radial-gradient(circle at 72% 88%, rgba(217, 108, 79, 0.12), transparent 22%),
+    linear-gradient(180deg, #f8fcfb 0%, #edf7f4 54%, #e4f0ee 100%);
+}
+
+.page-shell {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.site-header,
+.card,
+.metric-card,
+.mini-card,
+.detail-card,
+.workflow-card,
+.portal-card,
+.image-card,
+.runtime-badge,
+.preview-block {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  backdrop-filter: blur(12px);
+}
+
+.site-header {
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 1.6fr 1.3fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 22px 24px;
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at left top, rgba(74, 163, 143, 0.12), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 66px;
+  height: 66px;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(241, 249, 247, 0.96));
+  box-shadow: 0 14px 30px rgba(17, 75, 95, 0.12);
+  border: 1px solid rgba(21, 90, 94, 0.12);
+  overflow: hidden;
+}
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  display: block;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.76rem;
+}
+
+.site-header h1,
+.section-header h2,
+.workflow-card h3,
+.subsection h3,
+.preview-header h3 {
+  margin: 0;
+  font-family: "Bahnschrift", "Aptos Display", "Trebuchet MS", sans-serif;
+}
+
+.site-header h1 {
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  line-height: 1.05;
+}
+
+.header-copy,
+.lead-copy,
+.cell-note,
+.metric-subtext,
+.section-note {
+  color: var(--muted);
+}
+
+.header-copy {
+  margin: 8px 0 0;
+  max-width: 60ch;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-chip,
+.pager-button,
+.small-button,
+.ghost-action,
+a.doc-link-button,
+button {
+  font: inherit;
+}
+
+.nav-chip {
+  border: 1px solid rgba(92, 62, 42, 0.12);
+  border-radius: 999px;
+  padding: 11px 18px;
+  background: rgba(255, 255, 255, 0.76);
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.16s ease, background 0.16s ease, color 0.16s ease;
+}
+
+.nav-chip.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(17, 75, 95, 0.18);
+}
+
+.header-tools {
+  display: grid;
+  gap: 10px;
+  justify-items: end;
+}
+
+.runtime-badge {
+  display: grid;
+  gap: 4px;
+  min-width: 210px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  text-align: right;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(240, 249, 247, 0.92));
+}
+
+.runtime-badge span,
+.metric-label,
+.mini-card-title,
+.workflow-index {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.runtime-badge strong {
+  font-size: 1.15rem;
+}
+
+.runtime-badge small {
+  color: var(--muted);
+}
+
+.view-stack {
+  margin-top: 22px;
+}
+
+.page-view {
+  display: none;
+}
+
+.page-view.active {
+  display: block;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.span-1 {
+  grid-column: span 1;
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+.span-3 {
+  grid-column: span 3;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.lead-copy {
+  margin: 0;
+  font-size: 1.03rem;
+  max-width: 62ch;
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.ghost-action,
+button,
+.pager-button,
+.small-button,
+a.doc-link-button {
+  border: none;
+  border-radius: 18px;
+  padding: 13px 18px;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(17, 75, 95, 0.18);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ghost-action {
+  background: rgba(255, 247, 240, 0.95);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+button:hover,
+.pager-button:hover,
+.small-button:hover,
+.ghost-action:hover,
+a.doc-link-button:hover {
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  background: rgba(255, 247, 240, 0.95);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.overview-grid,
+.workflow-grid,
+.detail-grid,
+.card-grid,
+.image-grid,
+.portal-grid,
+.guide-step-grid,
+.guide-figure-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.overview-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.workflow-grid,
+.portal-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.guide-step-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.detail-grid,
+.card-grid,
+.image-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.guide-figure-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.compact-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.metric-card,
+.mini-card,
+.detail-card,
+.workflow-card,
+.portal-card,
+.preview-block {
+  padding: 18px;
+  border-radius: 22px;
+}
+
+.metric-value {
+  margin-top: 10px;
+  font-size: clamp(1.6rem, 2vw, 2.45rem);
+  font-weight: 700;
+}
+
+.detail-panel,
+.stack,
+.stacked-form,
+.subsection {
+  display: grid;
+  gap: 14px;
+}
+
+.case-download-row {
+  line-height: 1.8;
+}
+
+.case-note-card {
+  min-height: 100%;
+}
+
+.case-figure-section {
+  gap: 16px;
+}
+
+.empty-state {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+}
+
+.inline-empty {
+  min-height: 120px;
+}
+
+.toolbar,
+.preview-toolbar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.two-column-toolbar {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stacked-form label,
+.select-label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(17, 75, 95, 0.14);
+  background: var(--paper-strong);
+  color: var(--ink);
+}
+
+.small-button,
+.pager-button {
+  padding: 10px 12px;
+  box-shadow: none;
+}
+
+.pager-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  transform: none;
+}
+
+.pagination-shell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pager-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.table-shell {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+tbody tr {
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+
+tbody tr:hover {
+  background: rgba(21, 122, 110, 0.05);
+}
+
+.selected-row {
+  background: rgba(21, 122, 110, 0.08);
+}
+
+.empty-table {
+  color: var(--muted);
+  text-align: center;
+}
+
+.clickable-card {
+  cursor: pointer;
+}
+
+.selected-card,
+.clickable-card:hover,
+.portal-card:hover {
+  border-color: rgba(21, 122, 110, 0.4);
+  transform: translateY(-1px);
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(21, 122, 110, 0.1);
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.inline-link {
+  color: var(--accent-deep);
+  text-decoration: none;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
+.mono {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.86rem;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.preview-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.preview-meta {
+  display: grid;
+  gap: 6px;
+  justify-items: end;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.network-shell {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at top left, rgba(21, 122, 110, 0.08), transparent 36%),
+    linear-gradient(180deg, rgba(255, 252, 248, 0.92), rgba(239, 248, 245, 0.92));
+}
+
+.network-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.legend-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(21, 122, 110, 0.08);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.legend-pill-active {
+  color: var(--ink);
+  background: rgba(21, 122, 110, 0.16);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.preview-shell {
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(255, 252, 248, 0.7);
+}
+
+.image-card {
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: 0 18px 32px rgba(93, 62, 40, 0.1);
+}
+
+.image-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background: #f2ece5;
+}
+
+.guide-image-card img {
+  height: 360px;
+  object-fit: contain;
+  background: linear-gradient(180deg, #fffdf9, #f5ede4);
+}
+
+.guide-hero-card .lead-copy {
+  max-width: 78ch;
+}
+
+.image-card-footer {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px 14px;
+}
+
+.form-status {
+  min-height: 1.4em;
+  color: var(--muted);
+}
+
+.bio-hero-card {
+  background:
+    radial-gradient(circle at top left, rgba(74, 163, 143, 0.14), transparent 28%),
+    radial-gradient(circle at 80% 20%, rgba(17, 75, 95, 0.1), transparent 24%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(241, 250, 247, 0.94));
+}
+
+.bio-hero-layout,
+.workflow-spotlight-layout {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.bio-hero-copy {
+  display: grid;
+  gap: 16px;
+}
+
+.hero-lead {
+  max-width: 68ch;
+  font-size: 1.06rem;
+}
+
+.hero-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: rgba(21, 122, 110, 0.1);
+  color: var(--accent-deep);
+  border: 1px solid rgba(21, 122, 110, 0.12);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.bio-hero-visual {
+  position: relative;
+  min-height: 292px;
+  display: grid;
+  place-items: center;
+}
+
+.hero-visual-glow {
+  position: absolute;
+  inset: 10% 6%;
+  border-radius: 34px;
+  background:
+    radial-gradient(circle at 24% 24%, rgba(74, 163, 143, 0.32), transparent 24%),
+    radial-gradient(circle at 78% 24%, rgba(17, 75, 95, 0.24), transparent 22%),
+    radial-gradient(circle at 72% 76%, rgba(217, 108, 79, 0.18), transparent 18%),
+    linear-gradient(135deg, rgba(234, 247, 244, 0.96), rgba(255, 255, 255, 0.6));
+  filter: blur(2px);
+}
+
+.hero-signal-grid {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.signal-mini-card,
+.model-showcase-card-item {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 16px 34px rgba(16, 63, 72, 0.08);
+}
+
+.signal-mini-card {
+  min-height: 128px;
+  display: grid;
+  gap: 8px;
+}
+
+.signal-mini-card strong,
+.model-showcase-card-item strong {
+  font-family: "Bahnschrift", "Aptos Display", "Trebuchet MS", sans-serif;
+  font-size: 1.08rem;
+}
+
+.signal-mini-card p,
+.model-showcase-card-item p,
+.story-item p,
+.portal-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.62;
+}
+
+.signal-mini-label {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(17, 75, 95, 0.08);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.snapshot-card,
+.runtime-home-card,
+.workflow-spotlight-card,
+.model-showcase-card,
+.guide-hero-card,
+.section-banner-card,
+.dataset-detail-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(246, 252, 250, 0.94));
+}
+
+.workflow-spotlight-layout {
+  align-items: stretch;
+}
+
+.workflow-spotlight-layout-wide {
+  grid-template-columns: minmax(0, 1.16fr) minmax(320px, 0.84fr);
+}
+
+.workflow-spotlight-priority {
+  background:
+    radial-gradient(circle at top left, rgba(74, 163, 143, 0.12), transparent 26%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(244, 252, 249, 0.95));
+}
+
+.workflow-figure-wrap {
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(242, 250, 248, 0.94));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.workflow-figure-wrap-priority {
+  padding: 8px;
+}
+
+.workflow-overview-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.section-banner-card {
+  background:
+    radial-gradient(circle at top left, rgba(74, 163, 143, 0.1), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.97), rgba(241, 250, 247, 0.94));
+}
+
+.section-banner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: 20px;
+  align-items: center;
+}
+
+.guide-hero-card,
+.dataset-detail-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(243, 250, 247, 0.94));
+}
+
+.dataset-detail-card .detail-panel,
+.guide-hero-card .detail-panel {
+  gap: 14px;
+}
+
+.workflow-story-panel {
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+
+.story-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 16px 18px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.story-item h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.story-index,
+.portal-card-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  box-shadow: 0 12px 24px rgba(17, 75, 95, 0.16);
+}
+
+.model-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.model-showcase-card-item {
+  min-height: 208px;
+  display: grid;
+  gap: 12px;
+}
+
+.model-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.model-version {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(21, 122, 110, 0.08);
+  color: var(--accent-deep);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.model-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.model-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(17, 75, 95, 0.08);
+  color: var(--accent-deep);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.model-link-row {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.portal-card-rich {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(243, 250, 247, 0.94));
+}
+
+.portal-card-rich .small-button {
+  justify-self: start;
+}
+
+.portal-card-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.inline-link {
+  color: var(--accent-deep);
+  text-decoration: none;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
+.selected-card,
+.clickable-card:hover,
+.portal-card:hover {
+  border-color: rgba(21, 122, 110, 0.32);
+  transform: translateY(-1px);
+}
+
+.pill {
+  background: rgba(21, 122, 110, 0.1);
+  color: var(--accent);
+}
+
+.selected-row {
+  background: rgba(21, 122, 110, 0.08);
+}
+
+tbody tr:hover {
+  background: rgba(21, 122, 110, 0.05);
+}
+
+@media (max-width: 1280px) {
+  .site-header {
+    grid-template-columns: 1fr;
+  }
+
+  .header-tools {
+    justify-items: stretch;
+  }
+
+  .runtime-badge {
+    text-align: left;
+  }
+
+  .workflow-grid,
+  .portal-grid,
+  .guide-step-grid,
+  .guide-figure-grid,
+  .overview-grid,
+  .detail-grid,
+  .card-grid,
+  .image-grid,
+  .model-showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bio-hero-layout,
+  .workflow-spotlight-layout,
+  .section-banner-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 980px) {
+  .grid,
+  .workflow-grid,
+  .portal-grid,
+  .guide-step-grid,
+  .guide-figure-grid,
+  .overview-grid,
+  .detail-grid,
+  .card-grid,
+  .image-grid,
+  .model-showcase-grid,
+  .compact-grid,
+  .toolbar,
+  .preview-toolbar,
+  .hero-signal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .span-1,
+  .span-2,
+  .span-3 {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    padding: 14px;
+  }
+
+  .site-header,
+  .card {
+    padding: 18px;
+  }
+
+  .brand-lockup {
+    align-items: flex-start;
+  }
+
+  .brand-mark {
+    width: 54px;
+    height: 54px;
+    border-radius: 18px;
+  }
+
+  .top-nav {
+    justify-content: flex-start;
+  }
+
+  .nav-chip {
+    flex: 1 1 calc(50% - 8px);
+    text-align: center;
+  }
+
+  .story-item {
+    grid-template-columns: 1fr;
+  }
+}

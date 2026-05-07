@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Logs and runtime state
+*.log
+*.err.log
+storage/*
+!storage/.gitkeep
+instance/*
+!instance/.gitkeep
+
+# Local data and large biological files
+data/*
+!data/.gitkeep
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.zarr/
+*.rds
+*.RData
+*.mtx
+*.tar
+*.tar.gz
+*.zip
+
+# Generated outputs
+outputs/
+results/
+runs/
+uploads/
+tmp/
+temp/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
